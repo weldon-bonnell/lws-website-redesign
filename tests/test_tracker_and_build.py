@@ -152,16 +152,60 @@ class TestTrackerAndBuild(unittest.TestCase):
                         f"Broken internal link {href!r} on {html_file.relative_to(dist_dir)}",
                     )
 
-            # Check relocated page metadata bar on Housing
+            # Check collapsible relocated page metadata bar on Housing
             housing_html = dist_dir / "community/get-ready-for-med-school/housing/index.html"
             self.assertTrue(housing_html.exists())
             hsoup = BeautifulSoup(housing_html.read_text(encoding="utf-8"), "html.parser")
-            meta_bar = hsoup.select_one(".l1-meta-bar")
-            self.assertIsNotNone(meta_bar)
+            meta_bar = hsoup.select_one("details.l1-meta-bar")
+            self.assertIsNotNone(meta_bar, "Metadata box should be a collapsible <details class='l1-meta-bar'>")
+            self.assertFalse(meta_bar.has_attr("open"), "Metadata box should be collapsed by default")
+            summary = meta_bar.find("summary")
+            self.assertIsNotNone(summary)
+            self.assertIn("P-05", summary.get_text(" ", strip=True))
             meta_text = meta_bar.get_text(" ", strip=True)
             self.assertIn("P-05", meta_text)
             self.assertIn("Financial Guidance > Housing", meta_text)
             self.assertIsNotNone(meta_bar.find("a", href=LWS_ROOT_URL + "financial-guidance/housing/"))
+
+            # Verify replicated Memorial University Faculty of Medicine Stratum chrome
+            outer = hsoup.find(id="outer-container")
+            self.assertIsNotNone(outer, "Missing MUN #outer-container wrapper")
+            outer_classes = set(outer.get("class") or [])
+            for required_cls in ("Blue-2727", "production-medicine-facultyof", "number-of-menu-items-7"):
+                self.assertIn(required_cls, outer_classes)
+
+            # Official MUN Stratum stylesheets linked
+            css_hrefs = [link.get("href", "") for link in hsoup.find_all("link", rel="stylesheet")]
+            self.assertTrue(any("mun.ca/appinclude/stratum/css/app.css" in h for h in css_hrefs))
+            self.assertTrue(any("mun.ca/appinclude/stratum/css/bottom.css" in h for h in css_hrefs))
+            self.assertTrue(any("medicine/facultyof/resources/css/site.css" in h for h in css_hrefs))
+
+            # Masthead, Faculty of Medicine banner, 7-tab top nav with Administrative Departments active
+            self.assertIsNotNone(hsoup.find(id="masthead"))
+            site_title = hsoup.find(id="site-title-desktop")
+            self.assertIsNotNone(site_title)
+            self.assertIn("Faculty of Medicine", site_title.get_text(" ", strip=True))
+            top_items = hsoup.select("#top-menu > ul > li")
+            self.assertEqual(len(top_items), 7)
+            active_tab = hsoup.select_one("#top-menu > ul > li > span.currentbranch0 > a")
+            self.assertIsNotNone(active_tab)
+            self.assertEqual(active_tab.get_text(" ", strip=True), "Administrative Departments")
+            for a in hsoup.select("#top-menu a[href], #masthead a[href], footer#footer a[href]"):
+                self.assertTrue(
+                    a["href"].startswith(("https://", "http://", "mailto:", "#")),
+                    f"MUN global chrome link must be absolute, got {a['href']!r}",
+                )
+
+            # MUN breadcrumbs include Faculty of Medicine home icon + Administrative Departments + LWS
+            bc_items = [li.get_text(" ", strip=True) for li in hsoup.select("ul.breadcrumb > li")]
+            self.assertIn("Administrative Departments", bc_items)
+            self.assertIn("Learner Well-Being and Success", bc_items)
+            self.assertEqual(bc_items[-1], "Housing")
+
+            # MUN left sidebar + mobile sub-menu + footer
+            self.assertIsNotNone(hsoup.select_one("#left-menu span.currentbranch0"))
+            self.assertIsNotNone(hsoup.find(id="sub-menu"))
+            self.assertIsNotNone(hsoup.find("footer", id="footer"))
 
             # Check mobile-first in-page child navigation on parent hub
             get_ready_html = dist_dir / "community/get-ready-for-med-school/index.html"

@@ -46,3 +46,16 @@
   - Added `.github/workflows/deploy-pages.yml` to run all 13 automated tests, build `/dist/`, and deploy to GitHub Pages automatically on every push to `main`.
   - Verified live GitHub Pages deployment (`HTTP 200`, `noindex, nofollow`, `LAYER 1 STRUCTURE PREVIEW` banner, and `robots.txt` `Disallow: /`) at `https://weldon-bonnell.github.io/lws-website-redesign/` and `/_audit/`.
 - **Current Status:** Active in **Phase 1 — Gate 1 (Layer 1 Review)**; colleagues reviewing live `v0.1` preview + Google Sheets workbook (`LWS_Layer1_Restructuring_Review.xlsx`).
+
+## 2026-12-17 — MUN Faculty of Medicine Stratum Chrome Replication (`v0.1.1`)
+
+- **Replicated Official MUN FoM Stratum Frame (`scripts/build_site.py` `v0.1.1`):**
+  - Linked live MUN Stratum stylesheets (`app.css`, `bottom.css`, and Faculty of Medicine `site.css` — with CORS-enabled `.woff2` Avenir, Icomoon, Glyphicons, and FontAwesome fonts) and favicons directly from `www.mun.ca` so the draft preview matches Memorial's live Faculty of Medicine appearance without redistributing licensed commercial fonts into a public repo.
+  - Replicated `#outer-container.Blue-2727.production-medicine-facultyof.nowebp.number-of-menu-items-7`, `#masthead` (Memorial crest + tagline, search, interactive `Jump to` and `Log in` dropdowns, utility links), `#site-title-desktop` / `#site-title-mobile` (`FACULTY OF MEDICINE`), 7-tab `#top-menu` (`Administrative Departments` active white tab, all absolute `https://www.mun.ca/...` URLs), `ul.breadcrumb` (Faculty of Medicine home icon + Administrative Departments + LWS + dynamic draft trail), Bootstrap 3 `#content-body` + `#left-menu` 2-column layout, `#sub-menu` mobile drawer, and `#footer` (Memorial logo, Land Acknowledgement, institutional links, and non-live preview notice).
+  - Converted the Layer 1 review metadata bar (`details.l1-meta-bar`) to be collapsible (collapsed by default) so reviewers get an uncluttered preview while still accessing Page ID, Audience Scope, Priority Flag, Legacy Breadcrumb, and the Original Live MUN link in one click.
+  - Replaced MUN's Stratum jQuery bundle with lightweight accessible vanilla JS (`assets/layer1.js`) for masthead dropdowns, mobile curtain/sub-menu toggles, Escape dismissal, and Layer 1.5 accordions.
+- **Verification:**
+  - **13/13** automated unit & integration tests passing (including new MUN FoM chrome and collapsible metadata assertions in `tests/test_tracker_and_build.py`).
+  - Full `dist/` audit across all **113** built HTML pages: **0** broken relative links, **0** missing `noindex, nofollow` tags, **0** nested `<details>`, **0** root-relative `/medicine/` links.
+  - Browser visual QA verified desktop (`1280×900`) and mobile (`390×844`) viewports — caught and resolved mobile `#menu` absolute-positioning overlap with `.preview-banner` / `#site-title-mobile` so all header layers stack cleanly with zero overlap or horizontal overflow.
+- **Deployment:** Pushed to GitHub `main` (`v0.1.1`), triggering automatic GitHub Pages deployment at `https://weldon-bonnell.github.io/lws-website-redesign/`.

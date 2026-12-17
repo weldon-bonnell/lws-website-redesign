@@ -1,13 +1,16 @@
-"""Wireframe-plain Layer 1 static HTML draft site builder (v0.1.0).
+"""MUN Faculty of Medicine Stratum-framed static HTML draft site builder (v0.1.1).
 
-Compiles /content/pages/ into a clean, mobile-first, view-only HTML preview in /dist/
-with:
+Compiles /content/pages/ into a realistic, mobile-first, view-only HTML preview in /dist/
+replicating Memorial University Faculty of Medicine's official T4 Stratum frame
+(Blue-2727 palette, official masthead, 7-tab top nav bar, breadcrumbs, left sidebar,
+mobile sub-menu drawer, and institutional footer) while preserving all Phase 1 review
+guardrails:
 - <meta name="robots" content="noindex, nofollow"> + /dist/robots.txt
-- Persistent top banner: LAYER 1 STRUCTURE PREVIEW — 1-to-1 Content Relocation Only
-- Automatic breadcrumbs (Levels 1-4)
-- Accessible collapsible mobile-friendly sidebar (max 4 levels)
+- Persistent top banner: LAYER 1 STRUCTURE PREVIEW (or LAYER 1.5 RIGHT-SIZING PREVIEW)
+- Automatic MUN + LWS breadcrumbs (Levels 1-4)
+- Authentic MUN left sidebar (#left-menu) + mobile drawer (#sub-menu), max 4 levels
 - 100% mobile-first in-page child navigation on every parent hub
-- Relocated page metadata bar (Page ID, Legacy Breadcrumb, Audience Scope,
+- Collapsible relocated page metadata box (Page ID, Legacy Breadcrumb, Audience Scope,
   Priority Flag, and clickable link to the original live MUN page)
 """
 
@@ -29,39 +32,49 @@ from scripts.map_layer1 import (
 )
 from scripts.scrape_legacy import load_snapshot
 
-LAYER1_CSS = """/* LWS Layer 1 Wireframe-Plain Preview Stylesheet (v0.1.0) */
+MUN_APP_CSS_URL = (
+    "https://www.mun.ca/appinclude/stratum/css/app.css"
+    "?id=1e97b2977f44bcf991289afb219a68f3&x-stratum-cacheable-asset=1"
+)
+MUN_BOTTOM_CSS_URL = (
+    "https://www.mun.ca/appinclude/stratum/css/bottom.css"
+    "?id=e616be2d43b46fe18b84d2afabaedf9e&x-stratum-cacheable-asset=1"
+)
+MUN_FOM_SITE_CSS_URL = (
+    "https://www.mun.ca/appinclude/stratum-sites/production/medicine/facultyof/resources/css/site.css"
+    "?id=1758887435&x-stratum-cacheable-asset=1"
+)
+MUN_MOBILE_LOGO_URL = (
+    "https://www.mun.ca/appinclude/stratum/images/MUN_Logo_RGB.png"
+    "?1e058e0f542b9b6d1b14a96c150cb0c6"
+)
+MUN_FAVICON_32_URL = "https://www.mun.ca/appinclude/stratum/favicon/favicon-32x32.png"
+MUN_APPLE_TOUCH_URL = "https://www.mun.ca/appinclude/stratum/favicon/apple-touch-icon-180x180.png"
+
+LAYER1_CSS = """/* LWS Redesign Draft Preview — Scoped Overrides on MUN FoM Stratum CSS (v0.1.1) */
 :root {
-  --bg: #ffffff;
-  --surface: #f7f7f8;
-  --surface-alt: #f0f1f3;
-  --border: #d2d6dc;
-  --text: #1c1f23;
-  --text-muted: #4b5563;
-  --accent: #862633;
-  --accent-dark: #5e1a23;
-  --link: #0b4f8c;
-  --prio-bg: #fff4cc;
-  --prio-border: #c58b00;
-  --urgent-bg: #fdf2f4;
-  --urgent-border: #862633;
-  --radius: 4px;
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --lws-fom-blue: #307fe2;
+  --lws-fom-blue-dark: #1f5ead;
+  --lws-claret: #862633;
+  --lws-claret-dark: #5e1a23;
+  --lws-surface: #f7f8fa;
+  --lws-surface-alt: #eef2f7;
+  --lws-border: #d5dce4;
+  --lws-text: #393939;
+  --lws-text-muted: #596068;
+  --lws-prio-bg: #fff4cc;
+  --lws-prio-border: #c58b00;
+  --lws-urgent-bg: #fdf2f4;
+  --lws-radius: 4px;
+  --lws-font-roman: "Avenir LT W01 55 Roman", "DejaVu Sans", Arial, Verdana, sans-serif;
+  --lws-font-medium: "Avenir LT W01 65 Medium", "DejaVu Sans", Arial, Verdana, sans-serif;
+  --lws-font-heavy: "Avenir LT W01 85 Heavy", "DejaVu Sans", Arial, Verdana, sans-serif;
+  --lws-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-*, *::before, *::after { box-sizing: border-box; }
-
-html { font-size: 16px; }
-body {
-  margin: 0;
-  font-family: var(--font-sans);
-  color: var(--text);
-  background: var(--bg);
-  line-height: 1.55;
-}
-
+/* Accessible focus rings & visually hidden skip link */
 :where(a, button, summary, [tabindex="0"]):focus-visible {
-  outline: 3px solid var(--accent);
+  outline: 3px solid var(--lws-claret);
   outline-offset: 2px;
 }
 
@@ -81,406 +94,605 @@ body {
   position: fixed;
   top: 0.5rem;
   left: 0.5rem;
-  z-index: 1000;
-  background: var(--text);
-  color: #fff;
+  z-index: 2000;
+  background: #231f20;
+  color: #ffffff !important;
   padding: 0.5rem 0.9rem;
-  border-radius: var(--radius);
+  border-radius: var(--lws-radius);
   text-decoration: none;
-  font-weight: 600;
+  font-family: var(--lws-font-heavy);
+  font-size: 14px;
 }
 
-/* Non-live Layer 1 Preview Ribbon */
+/* Anchor MUN mobile absolute #menu cleanly below .preview-banner */
+#outer-container {
+  position: relative;
+}
+
+/* Non-live Draft Preview Ribbon (sits cleanly above MUN #masthead) */
 .preview-banner {
   background: #231f20;
   color: #ffffff;
-  font-size: 0.875rem;
-  padding: 0.55rem 1rem;
-  border-bottom: 3px solid var(--accent);
+  font-family: var(--lws-font-roman);
+  font-size: 13px;
+  line-height: 1.4;
+  padding: 8px 15px;
+  border-bottom: 3px solid var(--lws-claret);
 }
 .preview-banner-inner {
-  max-width: 1200px;
+  max-width: 1170px;
   margin: 0 auto;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
+  gap: 6px 18px;
   align-items: center;
   justify-content: space-between;
 }
-.preview-banner strong { letter-spacing: 0.02em; }
-.preview-banner a { color: #ffd9de; font-weight: 600; }
+.preview-banner strong {
+  font-family: var(--lws-font-heavy);
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+.preview-banner a {
+  color: #ffd9de;
+  font-family: var(--lws-font-heavy);
+  text-decoration: underline;
+}
+.preview-banner a:hover {
+  color: #ffffff;
+}
 
-/* Simulated Minimal FoM Frame Header (No custom top tabs per T4 rules) */
-.fom-frame-header {
-  background: var(--surface);
-  border-bottom: 1px solid var(--border);
-  padding: 0.75rem 1rem;
+/* Ensure MUN header dropdowns & mobile curtain behave cleanly without jQuery */
+#masthead-actions .dropdown.open > .dropdown-menu {
+  display: block;
 }
-.fom-frame-inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1rem;
+#masthead-curtain.collapsed {
+  display: none;
 }
-.fom-unit-label {
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--text-muted);
+#masthead-curtain:not(.collapsed) {
+  display: block;
 }
-.fom-site-brand {
-  font-size: 1.1rem;
-  font-weight: 700;
-  color: var(--text);
+#masthead-curtain .masthead-subject.hidden {
+  display: none !important;
+}
+#masthead-curtain .lws-curtain-links {
+  list-style: none;
+  margin: 10px 0 20px;
+  padding: 0;
+}
+#masthead-curtain .lws-curtain-links li {
+  margin: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+#masthead-curtain .lws-curtain-links a {
+  display: block;
+  padding: 10px 4px;
+  color: #ffffff;
+  font-family: var(--lws-font-medium);
+  font-size: 16px;
   text-decoration: none;
 }
-.fom-frame-note {
-  font-size: 0.78rem;
-  color: var(--text-muted);
-  font-family: var(--font-mono);
+#masthead-curtain .lws-curtain-links a:hover {
+  text-decoration: underline;
 }
 
-/* Breadcrumbs */
-.breadcrumb-bar {
-  background: var(--bg);
-  border-bottom: 1px solid var(--border);
-  padding: 0.5rem 1rem;
-  font-size: 0.875rem;
-}
-.breadcrumb-list {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.35rem;
-}
-.breadcrumb-list li + li::before {
-  content: "/";
-  color: var(--text-muted);
-  margin-right: 0.35rem;
-}
-.breadcrumb-list a { color: var(--link); text-decoration: none; }
-.breadcrumb-list a:hover { text-decoration: underline; }
-
-/* Mobile Sidebar Toggle Bar */
-.mobile-nav-bar {
+/* Mobile #sub-menu drawer (MUN Blue-2727 bar under FACULTY OF MEDICINE) */
+#sub-menu.collapse {
   display: none;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0.65rem 1rem 0;
 }
-.sidebar-toggle-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  min-block-size: 44px;
-  padding: 0.5rem 0.9rem;
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--text);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  cursor: pointer;
+#sub-menu.collapse.in {
+  display: block !important;
+  padding-top: 8px;
+  padding-bottom: 14px;
 }
-.sidebar-toggle-btn:hover { background: var(--surface-alt); }
-
-/* Main 2-Column Layout */
-.layout-shell {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 1.25rem 1rem 2.5rem;
-  display: grid;
-  grid-template-columns: 290px minmax(0, 1fr);
-  gap: 1.75rem;
-  align-items: start;
-}
-
-/* LWS Sidebar (up to 4 levels) */
-.lws-sidebar {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 0.9rem;
-  font-size: 0.9rem;
-}
-.sidebar-heading {
-  font-size: 0.78rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--text-muted);
-  margin: 0 0 0.6rem;
-  font-weight: 700;
-}
-.lws-sidebar ul {
+#sub-menu ul {
   list-style: none;
   margin: 0;
   padding: 0;
 }
-.lws-sidebar ul ul {
-  margin-left: 0.8rem;
-  padding-left: 0.6rem;
-  border-left: 2px solid var(--border);
-  margin-top: 0.2rem;
+#sub-menu ul ul {
+  padding-left: 16px;
 }
-.lws-sidebar li { margin: 0.15rem 0; }
-.lws-sidebar a {
+#sub-menu li a {
   display: block;
-  padding: 0.3rem 0.45rem;
-  border-radius: var(--radius);
-  color: var(--text);
+  padding: 8px 10px;
+  color: #ffffff;
+  font-family: var(--lws-font-medium);
+  font-size: 15px;
+  line-height: 1.35;
   text-decoration: none;
-  min-block-size: 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
 }
-.lws-sidebar a:hover { background: var(--surface-alt); text-decoration: underline; }
-.lws-sidebar a[aria-current="page"] {
-  background: #eceef2;
-  border-left: 3px solid var(--accent);
-  font-weight: 700;
-  color: var(--accent-dark);
+#sub-menu li a[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.18);
+  font-family: var(--lws-font-heavy);
+  border-left: 3px solid #ffffff;
+  padding-left: 10px;
 }
-.sidebar-level-2 > a { font-weight: 700; }
-.sidebar-level-3 > a { font-weight: 500; }
-.sidebar-level-4 > a { font-size: 0.84rem; color: var(--text-muted); }
+#site-title-mobile .sub-menu-button[aria-expanded="true"] .icon-chev-down {
+  display: inline-block;
+  transform: rotate(180deg);
+}
 
-/* Main Content Area */
-main { min-width: 0; }
-.page-header { margin-bottom: 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.65rem; }
-.page-header h1 { margin: 0 0 0.25rem; font-size: 1.75rem; line-height: 1.25; }
+/* Main Content Area & Authentic MUN Breadcrumbs */
+#content {
+  padding-bottom: 48px;
+}
+.breadcrumb-row {
+  margin-bottom: 8px;
+}
+.breadcrumb-row .breadcrumb {
+  margin-bottom: 12px;
+}
+#content-body {
+  padding-top: 12px !important;
+}
+#content-body h1.page-title {
+  font-family: var(--lws-font-heavy);
+  font-size: 38px;
+  line-height: 1.18;
+  letter-spacing: -0.5px;
+  margin: 0 0 14px;
+  color: var(--lws-fom-blue);
+}
 .working-alt-note {
-  margin: 0.25rem 0 0;
-  font-size: 0.875rem;
-  color: var(--text-muted);
+  margin: -6px 0 16px !important;
+  font-family: var(--lws-font-roman);
+  font-size: 14px !important;
+  line-height: 1.45 !important;
+  color: var(--lws-text-muted);
   font-style: italic;
 }
 
-/* Layer 1 Metadata Bar on Relocated Pages */
-.l1-meta-bar {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--accent);
-  border-radius: var(--radius);
-  padding: 0.8rem 1rem;
-  margin: 0 0 1.25rem;
-  font-size: 0.875rem;
+/* Authentic MUN Left Sidebar (#left-menu) — up to 4 levels */
+#left-menu {
+  margin-top: 16px !important;
+  padding-right: 12px;
 }
-.l1-meta-grid {
+#left-menu > ul > li > span.currentbranch0 > a {
+  display: block;
+  font-family: var(--lws-font-heavy);
+  font-size: 16px;
+  color: #231f20;
+  padding: 0 0 10px;
+  margin-bottom: 8px;
+  border-bottom: 2px solid var(--lws-fom-blue);
+}
+#left-menu > ul > li > span.currentbranch0.active > a {
+  color: var(--lws-fom-blue);
+}
+#left-menu > ul > li > ul.multilevel-linkul-0 {
+  padding: 0 !important;
+}
+#left-menu ul.multilevel-linkul-0 li {
+  border-bottom: 1px solid #eceff3;
+}
+#left-menu ul.multilevel-linkul-0 li:last-child {
+  border-bottom: none;
+}
+#left-menu ul.multilevel-linkul-0 > li > a {
+  font-family: var(--lws-font-heavy);
+  font-size: 14px;
+  padding: 9px 6px;
+  line-height: 1.35;
+}
+#left-menu ul.multilevel-linkul-1 {
+  padding: 0 0 6px 14px !important;
+  border-left: 2px solid #e2e8f0;
+  margin-left: 6px;
+}
+#left-menu ul.multilevel-linkul-1 > li {
+  border-bottom: none;
+}
+#left-menu ul.multilevel-linkul-1 > li > a {
+  font-family: var(--lws-font-medium);
+  font-size: 13.5px;
+  padding: 6px 6px;
+  line-height: 1.35;
+}
+#left-menu ul.multilevel-linkul-2 {
+  padding: 0 0 4px 14px !important;
+  border-left: 2px solid #edf1f5;
+  margin-left: 6px;
+}
+#left-menu ul.multilevel-linkul-2 > li {
+  border-bottom: none;
+}
+#left-menu ul.multilevel-linkul-2 > li > a {
+  font-family: var(--lws-font-roman);
+  font-size: 13px;
+  color: var(--lws-text-muted);
+  padding: 5px 6px;
+  line-height: 1.35;
+}
+#left-menu a[aria-current="page"] {
+  color: var(--lws-fom-blue) !important;
+  font-family: var(--lws-font-heavy) !important;
+  background: #f0f6fe;
+  border-left: 3px solid var(--lws-fom-blue);
+  padding-left: 8px !important;
+}
+
+/* Collapsible Layer 1 Relocation Metadata Box */
+details.l1-meta-bar {
+  background: var(--lws-surface);
+  border: 1px solid var(--lws-border);
+  border-left: 4px solid var(--lws-claret);
+  border-radius: var(--lws-radius);
+  margin: 0 0 20px;
+  font-family: var(--lws-font-roman);
+  font-size: 13.5px;
+}
+details.l1-meta-bar > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 9px 12px;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem 1.25rem;
   align-items: center;
-  margin-bottom: 0.45rem;
+  gap: 6px 8px;
+  min-block-size: 40px;
+  color: var(--lws-text);
 }
+details.l1-meta-bar > summary::-webkit-details-marker {
+  display: none;
+}
+details.l1-meta-bar > summary:hover {
+  background: var(--lws-surface-alt);
+}
+.l1-meta-toggle-label {
+  font-family: var(--lws-font-heavy);
+  font-size: 13px;
+  color: var(--lws-claret-dark);
+  margin-right: 4px;
+}
+.l1-meta-caret {
+  margin-left: auto;
+  font-family: var(--lws-font-medium);
+  font-size: 12px;
+  color: var(--lws-text-muted);
+}
+details.l1-meta-bar[open] .l1-meta-caret::before {
+  content: "Hide details −";
+}
+details.l1-meta-bar:not([open]) .l1-meta-caret::before {
+  content: "Show details +";
+}
+.l1-meta-body {
+  padding: 10px 14px 12px;
+  border-top: 1px solid var(--lws-border);
+  background: #ffffff;
+}
+.l1-meta-row {
+  margin: 4px 0 !important;
+  font-size: 13.5px !important;
+  line-height: 1.45 !important;
+  color: var(--lws-text-muted);
+}
+.l1-meta-row strong {
+  color: var(--lws-text);
+  font-family: var(--lws-font-heavy);
+}
+.l1-meta-bar a {
+  color: var(--lws-fom-blue-dark);
+  text-decoration: underline;
+  word-break: break-word;
+}
+
 .meta-pill {
   display: inline-block;
-  padding: 0.15rem 0.5rem;
+  padding: 2px 7px;
   border-radius: 3px;
-  font-size: 0.78rem;
-  font-weight: 600;
-  border: 1px solid var(--border);
-  background: #fff;
+  font-family: var(--lws-font-medium);
+  font-size: 12px;
+  line-height: 1.3;
+  border: 1px solid var(--lws-border);
+  background: #ffffff;
+  color: var(--lws-text);
 }
-.meta-pill-id { font-family: var(--font-mono); background: #231f20; color: #fff; border-color: #231f20; }
-.meta-pill-prio { background: var(--prio-bg); border-color: var(--prio-border); color: #5c3d00; }
-.meta-pill-scope { background: #eef4fb; border-color: #9bbce0; color: #123c69; }
-.l1-meta-row { margin: 0.25rem 0; color: var(--text-muted); }
-.l1-meta-row strong { color: var(--text); }
-.l1-meta-bar a { color: var(--link); word-break: break-word; }
+.meta-pill-id {
+  font-family: var(--lws-font-mono);
+  background: #231f20;
+  color: #ffffff;
+  border-color: #231f20;
+}
+.meta-pill-prio {
+  background: var(--lws-prio-bg);
+  border-color: var(--lws-prio-border);
+  color: #5c3d00;
+}
+.meta-pill-scope {
+  background: #eaf3fd;
+  border-color: #9dc2ef;
+  color: #123c69;
+}
 
 /* Uncollapsed Urgent Callout (Homepage & Health and Well-Being) */
 .urgent-callout {
-  background: var(--urgent-bg);
-  border: 2px solid var(--urgent-border);
-  border-radius: var(--radius);
-  padding: 0.9rem 1rem;
-  margin: 0 0 1.25rem;
+  background: var(--lws-urgent-bg);
+  border: 2px solid var(--lws-claret);
+  border-radius: var(--lws-radius);
+  padding: 14px 16px;
+  margin: 0 0 22px;
 }
 .urgent-callout h2 {
-  margin: 0 0 0.35rem;
-  font-size: 1.05rem;
-  color: var(--accent-dark);
+  margin: 0 0 6px !important;
+  font-family: var(--lws-font-heavy);
+  font-size: 17px !important;
+  line-height: 1.3 !important;
+  letter-spacing: 0 !important;
+  color: var(--lws-claret-dark);
 }
-.urgent-callout p { margin: 0.25rem 0; }
+.urgent-callout p {
+  margin: 4px 0 !important;
+  font-size: 14.5px !important;
+  line-height: 1.5 !important;
+}
+.urgent-callout a {
+  color: var(--lws-claret-dark);
+  text-decoration: underline;
+}
 
 /* Mobile-First In-Page Child Navigation */
 .child-nav-section {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1rem;
-  margin: 0 0 1.5rem;
+  background: var(--lws-surface);
+  border: 1px solid var(--lws-border);
+  border-top: 3px solid var(--lws-fom-blue);
+  border-radius: var(--lws-radius);
+  padding: 16px;
+  margin: 0 0 24px;
 }
 .child-nav-section h2 {
-  margin: 0 0 0.65rem;
-  font-size: 1.05rem;
+  margin: 0 0 12px !important;
+  font-family: var(--lws-font-heavy);
+  font-size: 17px !important;
+  line-height: 1.3 !important;
+  letter-spacing: 0 !important;
+  color: #231f20;
 }
 .child-nav-list {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 0.65rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
 }
 .child-nav-card {
   display: flex;
   flex-direction: column;
-  gap: 0.2rem;
-  padding: 0.7rem 0.85rem;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  gap: 3px;
+  padding: 11px 13px;
+  background: #ffffff;
+  border: 1px solid var(--lws-border);
+  border-radius: var(--lws-radius);
   min-block-size: 48px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 .child-nav-card:hover {
-  border-color: var(--accent);
-  background: #fcfafb;
+  border-color: var(--lws-fom-blue);
+  background: #f5f9ff;
 }
 .child-nav-title {
-  font-weight: 700;
-  color: var(--link);
+  font-family: var(--lws-font-heavy);
+  font-size: 14.5px;
+  line-height: 1.3;
+  color: var(--lws-fom-blue-dark);
   text-decoration: none;
 }
-.child-nav-title:hover { text-decoration: underline; }
-.child-nav-meta { font-size: 0.78rem; color: var(--text-muted); }
-
-/* Relocated Legacy Content Block */
-.legacy-content {
-  padding-top: 0.25rem;
+.child-nav-title:hover {
+  text-decoration: underline;
+  color: var(--lws-fom-blue);
 }
-.legacy-content img {
+.child-nav-meta {
+  font-family: var(--lws-font-roman);
+  font-size: 12px;
+  color: var(--lws-text-muted);
+  line-height: 1.35;
+}
+
+/* Relocated Legacy Content inside MUN #sb-content-inside */
+#sb-content-inside .legacy-content {
+  font-family: var(--lws-font-roman);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--lws-text);
+  padding-top: 4px;
+}
+#sb-content-inside .legacy-content p {
+  font-size: 16px !important;
+  line-height: 1.6 !important;
+  margin: 0 0 14px;
+}
+#sb-content-inside .legacy-content h2 {
+  font-family: var(--lws-font-heavy);
+  font-size: 24px !important;
+  line-height: 1.28 !important;
+  letter-spacing: -0.2px !important;
+  color: #231f20;
+  margin: 26px 0 10px;
+}
+#sb-content-inside .legacy-content h3 {
+  font-family: var(--lws-font-heavy);
+  font-size: 20px !important;
+  line-height: 1.3 !important;
+  letter-spacing: 0 !important;
+  color: #231f20;
+  margin: 22px 0 8px;
+}
+#sb-content-inside .legacy-content h4,
+#sb-content-inside .legacy-content h5,
+#sb-content-inside .legacy-content h6 {
+  font-family: var(--lws-font-heavy);
+  font-size: 17px !important;
+  line-height: 1.35 !important;
+  letter-spacing: 0 !important;
+  color: #231f20;
+  margin: 18px 0 6px;
+}
+#sb-content-inside .legacy-content ul,
+#sb-content-inside .legacy-content ol {
+  margin: 0 0 14px;
+  padding-left: 24px;
+}
+#sb-content-inside .legacy-content li {
+  margin-bottom: 5px;
+  font-size: 16px;
+  line-height: 1.55;
+}
+#sb-content-inside .legacy-content a {
+  color: var(--lws-fom-blue-dark);
+  text-decoration: underline;
+}
+#sb-content-inside .legacy-content img {
   max-width: 100%;
   height: auto;
+  display: inline-block;
 }
-.legacy-content a { color: var(--link); }
+
 .table-wrapper {
   overflow-x: auto;
   max-width: 100%;
-  margin: 1rem 0;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  margin: 16px 0;
+  border: 1px solid var(--lws-border);
+  border-radius: var(--lws-radius);
 }
-.legacy-content table, .audit-table {
+.legacy-content table,
+.audit-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.9rem;
+  font-size: 14px;
+  margin: 0;
 }
-.legacy-content th, .legacy-content td, .audit-table th, .audit-table td {
-  border: 1px solid var(--border);
-  padding: 0.5rem 0.65rem;
+.legacy-content th,
+.legacy-content td,
+.audit-table th,
+.audit-table td {
+  border: 1px solid var(--lws-border);
+  padding: 8px 10px;
   text-align: left;
   vertical-align: top;
 }
-.legacy-content th, .audit-table th { background: var(--surface); font-weight: 700; }
+.legacy-content th,
+.audit-table th {
+  background: var(--lws-surface);
+  font-family: var(--lws-font-heavy);
+}
 
 .hub-placeholder-note {
-  background: var(--surface);
-  border: 1px dashed var(--border);
-  padding: 0.8rem 1rem;
-  border-radius: var(--radius);
-  color: var(--text-muted);
-  font-size: 0.9rem;
-  margin-bottom: 1.25rem;
+  background: var(--lws-surface);
+  border: 1px dashed var(--lws-border);
+  padding: 13px 16px;
+  border-radius: var(--lws-radius);
+  color: var(--lws-text-muted);
+  font-size: 14.5px;
+  margin-bottom: 20px;
 }
 .external-pointer-note {
-  background: #f5f7fa;
-  border: 1px solid #c5d3e3;
-  border-radius: var(--radius);
-  padding: 0.9rem 1rem;
+  background: #f5f9ff;
+  border: 1px solid #c5d9f2;
+  border-radius: var(--lws-radius);
+  padding: 14px 16px;
 }
 
-/* Layer 1.5 Single-Level (+) Accordions (FoM T4 Pattern + Modern Web Guidance) */
+/* Layer 1.5 Single-Level (+) Accordions (FoM T4 Pattern) */
 .accordion-group {
-  margin: 1.5rem 0;
+  margin: 24px 0;
 }
 .accordion-group-header {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem 1rem;
-  border-bottom: 2px solid var(--border);
-  padding-bottom: 0.35rem;
-  margin-bottom: 0.65rem;
+  gap: 8px 14px;
+  border-bottom: 2px solid var(--lws-fom-blue);
+  padding-bottom: 6px;
+  margin-bottom: 10px;
 }
 .accordion-group-header h2 {
-  margin: 0;
-  font-size: 1.15rem;
+  margin: 0 !important;
+  font-family: var(--lws-font-heavy);
+  font-size: 20px !important;
+  line-height: 1.3 !important;
+  letter-spacing: 0 !important;
+  color: #231f20;
 }
 .accordion-toggle-all {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 0.25rem 0.65rem;
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--text);
+  background: var(--lws-surface);
+  border: 1px solid var(--lws-border);
+  border-radius: var(--lws-radius);
+  padding: 4px 10px;
+  font-family: var(--lws-font-medium);
+  font-size: 13px;
+  color: var(--lws-text);
   cursor: pointer;
   min-block-size: 32px;
 }
-.accordion-toggle-all:hover { background: var(--surface-alt); }
+.accordion-toggle-all:hover {
+  background: var(--lws-surface-alt);
+}
 .lws-accordion-item {
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  margin-bottom: 0.5rem;
-  background: #fff;
+  border: 1px solid var(--lws-border);
+  border-radius: var(--lws-radius);
+  margin-bottom: 8px;
+  background: #ffffff;
 }
 .lws-accordion-item > summary {
   list-style: none;
   cursor: pointer;
-  padding: 0.7rem 0.9rem;
-  font-weight: 700;
-  color: var(--text);
-  background: var(--surface);
+  padding: 11px 14px;
+  font-family: var(--lws-font-heavy);
+  font-size: 15px;
+  color: var(--lws-text);
+  background: var(--lws-surface);
   display: flex;
   align-items: center;
-  gap: 0.65rem;
+  gap: 10px;
   min-block-size: 44px;
 }
-.lws-accordion-item > summary::-webkit-details-marker { display: none; }
+.lws-accordion-item > summary::-webkit-details-marker {
+  display: none;
+}
 .lws-accordion-item > summary::before {
   content: "+";
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  inline-size: 1.35rem;
-  block-size: 1.35rem;
+  inline-size: 22px;
+  block-size: 22px;
   flex-shrink: 0;
-  border: 1px solid var(--accent);
+  border: 1px solid var(--lws-fom-blue);
   border-radius: 3px;
-  color: var(--accent);
-  font-weight: 700;
-  font-size: 1rem;
+  color: var(--lws-fom-blue);
+  font-family: var(--lws-font-heavy);
+  font-size: 16px;
   line-height: 1;
 }
 .lws-accordion-item[open] > summary::before {
   content: "−";
-  background: var(--accent);
-  color: #fff;
+  background: var(--lws-fom-blue);
+  color: #ffffff;
 }
-.lws-accordion-item > summary:hover { background: var(--surface-alt); }
+.lws-accordion-item > summary:hover {
+  background: var(--lws-surface-alt);
+}
 .accordion-summary-badges {
   margin-left: auto;
   display: inline-flex;
-  gap: 0.35rem;
+  gap: 6px;
   flex-wrap: wrap;
 }
 .accordion-panel {
-  padding: 0.85rem 1rem 1rem;
-  border-top: 1px solid var(--border);
+  padding: 14px 16px 16px;
+  border-top: 1px solid var(--lws-border);
 }
 .accordion-source-meta {
-  font-size: 0.78rem;
-  color: var(--text-muted);
-  margin: 0 0 0.6rem;
-  padding-bottom: 0.45rem;
-  border-bottom: 1px dashed var(--border);
+  font-size: 12.5px !important;
+  line-height: 1.4 !important;
+  color: var(--lws-text-muted);
+  margin: 0 0 10px !important;
+  padding-bottom: 7px;
+  border-bottom: 1px dashed var(--lws-border);
 }
 @media (prefers-reduced-motion: no-preference) {
   .lws-accordion-item::details-content {
@@ -494,121 +706,232 @@ main { min-width: 0; }
   }
 }
 
-/* Merged Static Prose Sections */
+/* Merged Static Prose Sections & Gap Placeholders */
 .merged-prose-section {
-  margin: 1.4rem 0;
-  padding-top: 0.85rem;
-  border-top: 1px solid var(--border);
+  margin: 22px 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--lws-border);
 }
 .merged-prose-section h2 {
-  margin: 0 0 0.5rem;
-  font-size: 1.2rem;
+  margin: 0 0 8px !important;
+  font-family: var(--lws-font-heavy);
+  font-size: 21px !important;
+  line-height: 1.3 !important;
+  letter-spacing: 0 !important;
+  color: #231f20;
 }
-
-/* Layer 1.5 Internal MarComm Gap Placeholders */
 .gap-placeholder {
   background: #fffbeb;
   border: 2px dashed #b45309;
-  border-radius: var(--radius);
-  padding: 0.85rem 1rem;
-  margin: 1rem 0;
+  border-radius: var(--lws-radius);
+  padding: 14px 16px;
+  margin: 16px 0;
 }
 .gap-placeholder-header {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 0.35rem;
+  gap: 8px;
+  margin-bottom: 6px;
 }
 .gap-placeholder h2 {
-  margin: 0;
-  font-size: 1.02rem;
+  margin: 0 !important;
+  font-family: var(--lws-font-heavy);
+  font-size: 17px !important;
+  line-height: 1.3 !important;
+  letter-spacing: 0 !important;
   color: #78350f;
 }
 .gap-placeholder p {
-  margin: 0.25rem 0 0;
-  font-size: 0.9rem;
+  margin: 4px 0 0 !important;
+  font-size: 14.5px !important;
+  line-height: 1.5 !important;
   color: #451a03;
 }
 
 /* Mobile-First Lateral Cross-Links */
 .cross-links-section {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 0.85rem 1rem;
-  margin-top: 1.75rem;
+  background: var(--lws-surface);
+  border: 1px solid var(--lws-border);
+  border-radius: var(--lws-radius);
+  padding: 14px 16px;
+  margin-top: 26px;
 }
 .cross-links-section h2 {
-  margin: 0 0 0.45rem;
-  font-size: 1rem;
+  margin: 0 0 8px !important;
+  font-family: var(--lws-font-heavy);
+  font-size: 16px !important;
+  line-height: 1.3 !important;
+  letter-spacing: 0 !important;
+  color: #231f20;
 }
 .cross-links-list {
   margin: 0;
-  padding-left: 1.2rem;
+  padding-left: 20px;
 }
-.cross-links-list li { margin: 0.25rem 0; }
-.cross-links-list a { color: var(--link); font-weight: 600; }
-
-.site-footer {
-  border-top: 1px solid var(--border);
-  background: var(--surface);
-  padding: 1rem;
-  font-size: 0.82rem;
-  color: var(--text-muted);
+.cross-links-list li {
+  margin: 4px 0;
+  font-size: 15px;
 }
-.site-footer-inner {
-  max-width: 1200px;
-  margin: 0 auto;
+.cross-links-list a {
+  color: var(--lws-fom-blue-dark);
+  font-family: var(--lws-font-medium);
+  text-decoration: underline;
 }
 
-@media (max-width: 860px) {
-  .mobile-nav-bar { display: block; }
-  .layout-shell {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-    padding-top: 0.75rem;
+/* Audit Dashboard Headings */
+.audit-section-heading {
+  font-family: var(--lws-font-heavy);
+  font-size: 22px !important;
+  line-height: 1.3 !important;
+  letter-spacing: 0 !important;
+  color: #231f20;
+  margin: 26px 0 10px;
+}
+.audit-summary-lead {
+  font-size: 15.5px !important;
+  line-height: 1.55 !important;
+  margin: 0 0 18px !important;
+}
+
+/* Non-live preview notice inside MUN Footer */
+.draft-footer-notice {
+  margin-top: 14px;
+  padding: 8px 12px;
+  background: rgba(134, 38, 51, 0.2);
+  border-left: 3px solid var(--lws-claret);
+  color: #e5e7eb;
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+@media (max-width: 991px) {
+  #menu {
+    position: static !important;
   }
-  .lws-sidebar[data-collapsed="true"] { display: none; }
-  .lws-sidebar a { min-block-size: 44px; display: flex; align-items: center; }
-  .child-nav-list { grid-template-columns: 1fr; }
+  #masthead-curtain {
+    margin-top: 0 !important;
+  }
+  #content-body h1.page-title {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 640px) {
+  .child-nav-list {
+    grid-template-columns: 1fr;
+  }
 }
 """
 
-LAYER1_JS = """/* Accessible mobile sidebar toggle for Layer 1 preview (v0.1.0) */
+LAYER1_JS = """/* Accessible vanilla UI interactions for MUN FoM Stratum draft preview (v0.1.1) */
 (function () {
-  var btn = document.getElementById('sidebar-toggle');
-  var sidebar = document.getElementById('lws-sidebar');
-  if (!btn || !sidebar) return;
+  /* 1. MUN Masthead Jump-To & Log-In Dropdowns */
+  var dropdownToggles = Array.prototype.slice.call(
+    document.querySelectorAll('#masthead-actions [data-toggle="dropdown"]')
+  );
 
-  function syncForViewport() {
-    if (window.matchMedia('(max-width: 860px)').matches) {
-      var expanded = btn.getAttribute('aria-expanded') === 'true';
-      sidebar.setAttribute('data-collapsed', expanded ? 'false' : 'true');
-    } else {
-      sidebar.removeAttribute('data-collapsed');
+  function closeAllDropdowns() {
+    dropdownToggles.forEach(function (btn) {
+      btn.setAttribute('aria-expanded', 'false');
+      var parent = btn.closest('.dropdown');
+      if (parent) parent.classList.remove('open');
+    });
+  }
+
+  dropdownToggles.forEach(function (btn) {
+    btn.addEventListener('click', function (event) {
+      event.stopPropagation();
+      var parent = btn.closest('.dropdown');
+      if (!parent) return;
+      var willOpen = !parent.classList.contains('open');
+      closeAllDropdowns();
+      if (willOpen) {
+        parent.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  document.addEventListener('click', function (event) {
+    if (!event.target.closest('#masthead-actions .dropdown')) {
+      closeAllDropdowns();
+    }
+  });
+
+  /* 2. MUN Mobile Sub-Menu Drawer (#sub-menu toggled from #site-title-mobile) */
+  var subMenuBtn = document.querySelector('#site-title-mobile .sub-menu-button');
+  var subMenu = document.getElementById('sub-menu');
+  if (subMenuBtn && subMenu) {
+    subMenuBtn.addEventListener('click', function () {
+      var expanded = subMenuBtn.getAttribute('aria-expanded') === 'true';
+      var next = !expanded;
+      subMenuBtn.setAttribute('aria-expanded', String(next));
+      subMenu.classList.toggle('in', next);
+    });
+  }
+
+  /* 3. MUN Mobile Masthead Curtain (Search / Login / Audience / FoM Menu) */
+  var curtain = document.getElementById('masthead-curtain');
+  var curtainClose = document.getElementById('masthead-curtain-close');
+  var curtainTriggers = Array.prototype.slice.call(
+    document.querySelectorAll('.masthead-curtain-open')
+  );
+  var lastCurtainTrigger = null;
+
+  function closeCurtain() {
+    if (!curtain) return;
+    curtain.classList.add('collapsed');
+    curtain.querySelectorAll('.masthead-subject').forEach(function (sec) {
+      sec.classList.add('hidden');
+    });
+    curtainTriggers.forEach(function (btn) {
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  }
+
+  if (curtain) {
+    curtainTriggers.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var targetSelector = btn.getAttribute('data-target');
+        var targetPanel = targetSelector ? curtain.querySelector(targetSelector) : null;
+        if (!targetPanel) return;
+        var alreadyOpen =
+          !curtain.classList.contains('collapsed') && !targetPanel.classList.contains('hidden');
+        closeCurtain();
+        if (!alreadyOpen) {
+          curtain.classList.remove('collapsed');
+          targetPanel.classList.remove('hidden');
+          btn.setAttribute('aria-expanded', 'true');
+          lastCurtainTrigger = btn;
+        }
+      });
+    });
+
+    if (curtainClose) {
+      curtainClose.addEventListener('click', function () {
+        closeCurtain();
+        if (lastCurtainTrigger) lastCurtainTrigger.focus();
+      });
     }
   }
 
-  btn.addEventListener('click', function () {
-    var expanded = btn.getAttribute('aria-expanded') === 'true';
-    var next = !expanded;
-    btn.setAttribute('aria-expanded', String(next));
-    sidebar.setAttribute('data-collapsed', next ? 'false' : 'true');
-  });
-
+  /* Global Escape key handler */
   document.addEventListener('keydown', function (event) {
-    if (event.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') {
-      btn.setAttribute('aria-expanded', 'false');
-      sidebar.setAttribute('data-collapsed', 'true');
-      btn.focus();
+    if (event.key !== 'Escape') return;
+    closeAllDropdowns();
+    if (curtain && !curtain.classList.contains('collapsed')) {
+      closeCurtain();
+      if (lastCurtainTrigger) lastCurtainTrigger.focus();
+    }
+    if (subMenuBtn && subMenu && subMenuBtn.getAttribute('aria-expanded') === 'true') {
+      subMenuBtn.setAttribute('aria-expanded', 'false');
+      subMenu.classList.remove('in');
+      subMenuBtn.focus();
     }
   });
 
-  window.addEventListener('resize', syncForViewport);
-  syncForViewport();
-
-  /* Auto-open target single-level (+) accordion when linked via #acc-* hash */
+  /* 4. Auto-open target single-level (+) accordion when linked via #acc-* hash */
   function openHashAccordion() {
     var hash = window.location.hash;
     if (!hash || hash.length < 2) return;
@@ -621,7 +944,7 @@ LAYER1_JS = """/* Accessible mobile sidebar toggle for Layer 1 preview (v0.1.0) 
   window.addEventListener('hashchange', openHashAccordion);
   openHashAccordion();
 
-  /* Optional Expand All / Collapse All per accordion group */
+  /* 5. Optional Expand All / Collapse All per accordion group */
   document.querySelectorAll('.accordion-toggle-all').forEach(function (toggleBtn) {
     toggleBtn.addEventListener('click', function () {
       var group = toggleBtn.closest('.accordion-group');
@@ -731,16 +1054,16 @@ def _ancestors_for_page(page: dict[str, Any], by_path: dict[str, dict[str, Any]]
     return chain
 
 
-def _render_sidebar(
+def _render_lws_nav_tree_ul(
     current_path: str,
     by_path: dict[str, dict[str, Any]],
     children_by_parent: dict[str, list[dict[str, Any]]],
 ) -> str:
-    """Render up to 4 levels of LWS sidebar navigation, expanding the active branch."""
+    """Build MUN T4 nested <ul> hierarchy (max 4 levels) shared by #left-menu and mobile #sub-menu."""
     current_page = by_path.get(current_path)
     active_paths = {p["new_draft_path"] for p in _ancestors_for_page(current_page, by_path)} if current_page else {"/"}
 
-    def render_branch(parent_path: str) -> str:
+    def render_branch(parent_path: str, depth_idx: int) -> str:
         kids = children_by_parent.get(parent_path, [])
         if not kids:
             return ""
@@ -752,35 +1075,53 @@ def _render_sidebar(
                 continue
             href = _rel_href(current_path, c_path)
             is_curr = c_path == current_path
+            is_branch = c_path in active_paths
             aria_curr = ' aria-current="page"' if is_curr else ""
             label = html_lib.escape(child["title"])
 
             # Always show Themes (L2) and Topics (L3) of active Theme; show L4 children of active Topic
             show_children = False
-            if level == 2 and (c_path in active_paths or current_path == "/"):
+            if level == 2 and (is_branch or current_path == "/"):
                 show_children = True
-            elif level == 3 and c_path in active_paths:
+            elif level == 3 and is_branch:
                 show_children = True
 
-            sub_html = render_branch(c_path) if show_children else ""
-            items.append(
-                f'<li class="sidebar-level-{level}">'
-                f'<a href="{html_lib.escape(href)}"{aria_curr}>{label}</a>'
-                f"{sub_html}</li>"
-            )
-        return "<ul>" + "".join(items) + "</ul>"
+            sub_html = render_branch(c_path, depth_idx + 1) if show_children else ""
+            li_classes = [f"sidebar-level-{level}"]
+            if is_curr:
+                li_classes.append("active")
+            link_html = f'<a href="{html_lib.escape(href)}"{aria_curr}>{label}</a>'
+            if is_branch and sub_html:
+                span_cls = f"currentbranch{depth_idx + 1}" + (" active" if is_curr else "")
+                link_html = f'<span class="{span_cls}">{link_html}</span>'
+            items.append(f'<li class="{" ".join(li_classes)}">{link_html}{sub_html}</li>')
+        return f'<ul class="multilevel-linkul-{depth_idx}">' + "".join(items) + "</ul>"
 
     home_href = _rel_href(current_path, "/")
     home_curr = ' aria-current="page"' if current_path == "/" else ""
+    root_span_cls = "currentbranch0 active" if current_path == "/" else "currentbranch0"
     return (
-        '<aside id="lws-sidebar" class="lws-sidebar" data-collapsed="true">'
-        '<p class="sidebar-heading">LWS Navigation (Max 4 Levels)</p>'
-        '<nav aria-label="LWS section">'
         "<ul>"
-        f'<li class="sidebar-level-1"><a href="{html_lib.escape(home_href)}"{home_curr}>LWS Home</a>'
-        f"{render_branch('/')}</li>"
+        "<li>"
+        f'<span class="{root_span_cls}">'
+        f'<a href="{html_lib.escape(home_href)}"{home_curr}>Learner Well-Being and Success</a>'
+        "</span>"
+        f"{render_branch('/', 0)}"
+        "</li>"
         "</ul>"
-        "</nav>"
+    )
+
+
+def _render_sidebar(
+    current_path: str,
+    by_path: dict[str, dict[str, Any]],
+    children_by_parent: dict[str, list[dict[str, Any]]],
+) -> str:
+    """Render authentic MUN desktop left sidebar (#left-menu) inside col-md-4 col-md-pull-8."""
+    tree_html = _render_lws_nav_tree_ul(current_path, by_path, children_by_parent)
+    return (
+        '<aside class="col-md-4 col-md-pull-8 hidden-sm hidden-xs" aria-label="LWS section">'
+        f'<nav id="left-menu" aria-label="LWS sidebar">{tree_html}</nav>'
         "</aside>"
     )
 
@@ -789,24 +1130,33 @@ def _render_breadcrumbs(
     page: dict[str, Any],
     by_path: dict[str, dict[str, Any]],
 ) -> str:
+    """Render official MUN Faculty of Medicine ul.breadcrumb trail."""
     ancestors = _ancestors_for_page(page, by_path)
-    items: list[str] = []
+    items: list[str] = [
+        '<li><a href="https://www.mun.ca/medicine/">'
+        '<span aria-hidden="true" class="glyphicon glyphicon-home"></span>'
+        '<span class="sr-only">Faculty of Medicine Home</span></a></li>',
+        '<li><a href="https://www.mun.ca/medicine/administrative-departments/">Administrative Departments</a></li>',
+    ]
     for idx, anc in enumerate(ancestors):
-        title = html_lib.escape("LWS Home" if anc["new_draft_path"] == "/" else anc["title"])
+        title = html_lib.escape(
+            "Learner Well-Being and Success" if anc["new_draft_path"] == "/" else anc["title"]
+        )
         if idx == len(ancestors) - 1:
             items.append(f'<li aria-current="page">{title}</li>')
         else:
             href = _rel_href(page["new_draft_path"], anc["new_draft_path"])
             items.append(f'<li><a href="{html_lib.escape(href)}">{title}</a></li>')
     return (
-        '<nav class="breadcrumb-bar" aria-label="Breadcrumb">'
-        f'<ol class="breadcrumb-list">{"".join(items)}</ol>'
-        "</nav>"
+        '<div class="row breadcrumb-row"><div class="col-md-12">'
+        '<nav aria-label="Breadcrumb">'
+        f'<ul class="breadcrumb">{"".join(items)}</ul>'
+        "</nav></div></div>"
     )
 
 
 def _render_metadata_bar(page: dict[str, Any]) -> str:
-    """Render the Layer 1 review metadata bar on every relocated legacy page."""
+    """Render a compact, collapsible Layer 1 review metadata box on relocated legacy pages."""
     if not page.get("is_relocated_legacy"):
         return ""
     legacy = page.get("legacy", {})
@@ -840,17 +1190,21 @@ def _render_metadata_bar(page: dict[str, Any]) -> str:
         )
 
     return (
-        '<section class="l1-meta-bar" aria-label="Layer 1 relocation metadata">'
-        '<div class="l1-meta-grid">'
+        '<details class="l1-meta-bar">'
+        "<summary>"
+        '<span class="l1-meta-toggle-label">Review Metadata</span>'
         f'<span class="meta-pill meta-pill-id">{page_id}</span>'
-        f'<span class="meta-pill meta-pill-scope">Audience Scope: {scope_label}</span>'
+        f'<span class="meta-pill meta-pill-scope">{scope_label}</span>'
         f"{prio_badge}"
-        f'<span class="meta-pill">Status: {status}</span>'
-        "</div>"
+        '<span class="l1-meta-caret" aria-hidden="true"></span>'
+        "</summary>"
+        '<div class="l1-meta-body">'
+        f'<p class="l1-meta-row"><strong>Status:</strong> {status}</p>'
         f'<p class="l1-meta-row"><strong>Legacy Breadcrumb:</strong> {legacy_bc}</p>'
         f'<p class="l1-meta-row"><strong>Original Live MUN Page:</strong> {old_link_html}</p>'
         f"{dup_html}"
-        "</section>"
+        "</div>"
+        "</details>"
     )
 
 
@@ -862,12 +1216,12 @@ def _render_child_nav(
     if not children:
         return ""
     heading = (
-        "Explore All 5 LWS Themes (Mobile-First Directory)"
+        "Explore All 5 LWS Themes"
         if page["sidebar_level"] == 1
         else (
             f"Topics Under {html_lib.escape(page['title'])}"
             if page["sidebar_level"] == 2
-            else f"Relocated Pages Under {html_lib.escape(page['title'])} (Level 4)"
+            else f"Pages Under {html_lib.escape(page['title'])}"
         )
     )
     cards: list[str] = []
@@ -917,7 +1271,7 @@ def _render_urgent_and_accreditation_callout(
         contact = _rel_href("/", "/about/contact/")
         return (
             '<div class="urgent-callout" role="note">'
-            "<h2>Urgent Support &amp; Priority Pathways (Uncollapsed — Phase 1 Guardrail)</h2>"
+            "<h2>Urgent Support &amp; Priority Pathways (Always Uncollapsed)</h2>"
             "<p>"
             f'<a href="{html_lib.escape(distressed)}"><strong>Need Urgent Help / For Distressed Learners</strong></a> · '
             f'<a href="{html_lib.escape(mistreatment)}"><strong>Mistreatment (Level 3)</strong></a> · '
@@ -947,33 +1301,303 @@ def _render_urgent_and_accreditation_callout(
     return ""
 
 
+def _render_mun_header() -> str:
+    """Render the official Memorial University Faculty of Medicine Stratum top header."""
+    return f"""  <header itemscope itemtype="https://schema.org/WPHeader">
+    <div id="masthead-curtain" class="collapsed">
+      <div class="container-fluid" id="masthead-curtain-close-wrapper">
+        <div class="row">
+          <div class="col-xs-12">
+            <button type="button" id="masthead-curtain-close" class="pull-right masthead-curtain-close" aria-label="Close menu" title="Close">
+              <span aria-hidden="true" class="icon-close"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="masthead-curtain-content">
+        <div class="hidden masthead-subject" id="search">
+          <div class="container">
+            <div class="row">
+              <div class="masthead-item">
+                <form action="https://www.mun.ca/main/search.php" id="mcs-search-form" method="get">
+                  <div class="col-sm-12 col-md-offset-2 col-md-7">
+                    <div class="search-container">
+                      <label for="mcs-search-field" class="sr-only">Search Memorial University</label>
+                      <input autocomplete="off" class="typeahead" id="mcs-search-field" name="q" placeholder="Search for..." type="text">
+                    </div>
+                  </div>
+                  <div class="col-sm-12 col-md-2 center-search-button">
+                    <button class="dropInnerButton search-btn" id="searchMUN" type="submit">Search</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hidden masthead-subject" id="login">
+          <div class="container">
+            <ul class="lws-curtain-links">
+              <li><a href="https://my.mun.ca">my.mun.ca</a></li>
+              <li><a href="https://online.mun.ca">Brightspace</a></li>
+              <li><a href="https://my.mun.ca/student">Student Self-Service</a></li>
+              <li><a href="https://my.mun.ca/employee">Employee Self-Service</a></li>
+              <li><a href="https://www.mun.ca/its/services/email/">Email</a></li>
+              <li><a href="https://www.mun.ca/iam/munlogin/">Other MUN Login Services</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="hidden masthead-subject" id="audience-menu">
+          <div class="container">
+            <ul class="lws-curtain-links">
+              <li><a href="https://www.mun.ca/odae/">Alumni</a></li>
+              <li><a href="https://www.mun.ca/main/working-at-memorial/">Faculty &amp; Staff</a></li>
+              <li><a href="https://www.mun.ca/main/students/">Students</a></li>
+              <li><a href="https://www.mun.ca/main/visitors/">Visitors</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="hidden masthead-subject" id="sitewide-menu">
+          <div class="container">
+            <ul class="lws-curtain-links">
+              <li><a href="https://www.mun.ca/medicine/about-us/">About Us</a></li>
+              <li><a href="https://www.mun.ca/medicine/future-learners/">Future Learners</a></li>
+              <li><a href="https://www.mun.ca/medicine/current-learners/">Current Learners</a></li>
+              <li><a href="https://www.mun.ca/medicine/disciplines-and-divisions/">Disciplines and Divisions</a></li>
+              <li><a href="https://www.mun.ca/medicine/administrative-departments/">Administrative Departments</a></li>
+              <li><a href="https://www.mun.ca/medicine/research/">Research</a></li>
+              <li><a href="https://www.mun.ca/medicine/alumni/">Alumni</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="masthead">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-2 col-md-6">
+            <a aria-label="Memorial University" class="masthead-mun-logo" href="https://www.mun.ca/main/" title="Memorial University of Newfoundland">Memorial University</a>
+          </div>
+          <div class="col-sm-10 col-md-6">
+            <div class="row">
+              <div class="col-md-12">
+                <div class="pull-right desktop-masthead-search" id="masthead-actions">
+                  <form action="https://www.mun.ca/main/search.php" id="ms-search-form" method="get">
+                    <label for="ms-replace-search-input" class="sr-only">Search Memorial University</label>
+                    <input autocomplete="off" class="ms-repace typeahead" id="ms-replace-search-input" name="q" placeholder="SEARCH" type="text">
+                    <button class="ms-replace" id="ms-search-btn" type="submit" aria-label="Search">
+                      <span><span aria-hidden="true" class="icon icon-search"></span></span>
+                    </button>
+                  </form>
+                  <div class="dropdown">
+                    <button aria-expanded="false" aria-haspopup="true" class="ms-replace dropdown-toggle" data-toggle="dropdown" id="jump-to" type="button">
+                      <span>Jump to</span>
+                    </button>
+                    <ul aria-labelledby="jump-to" class="ms-replace dropdown-menu dropdown-menu-right" id="jumpToMenu">
+                      <li><a href="https://www.mun.ca/people_departments/a-z-listing/">A-Z Directory</a></li>
+                      <li><a href="https://www.mun.ca/main/become-a-student/">Admissions</a></li>
+                      <li><a href="https://www.mun.ca/university-calendar/">Calendar</a></li>
+                      <li><a href="https://www.mun.ca/campus_map/">Campus Maps</a></li>
+                      <li><a href="https://www.mun.ca/hr/careers/">Careers</a></li>
+                      <li><a href="https://www.mun.ca/people_departments/faculties-and-schools/">Faculties and Schools</a></li>
+                      <li><a href="https://www.mun.ca/international/">International</a></li>
+                      <li><a href="https://www.library.mun.ca/">Libraries</a></li>
+                      <li><a href="https://www.mun.ca/people_departments/">People and Departments</a></li>
+                    </ul>
+                  </div>
+                  <div class="dropdown">
+                    <button aria-expanded="false" aria-haspopup="true" class="ms-replace dropdown-toggle" data-toggle="dropdown" id="btn-login" type="button">
+                      <span>Log<br>in</span>
+                    </button>
+                    <ul aria-labelledby="btn-login" class="ms-replace dropdown-menu dropdown-menu-right" id="loginMenu">
+                      <li><a href="https://my.mun.ca">my.mun.ca</a></li>
+                      <li><a href="https://online.mun.ca">Brightspace</a></li>
+                      <li><a href="https://my.mun.ca/student">Student Self-Service</a></li>
+                      <li><a href="https://my.mun.ca/employee">Employee Self-Service</a></li>
+                      <li><a href="https://www.mun.ca/its/services/email/">Email</a></li>
+                      <li><a href="https://www.mun.ca/iam/munlogin/">Other MUN Login Services</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-12">
+                <nav id="masthead-nav" aria-label="Memorial University audiences">
+                  <ul class="nav navbar-nav pull-right">
+                    <li><a href="https://www.mun.ca/odae/"><span>Alumni</span></a></li>
+                    <li><a href="https://www.mun.ca/main/working-at-memorial/"><span>Faculty &amp; Staff</span></a></li>
+                    <li><a href="https://www.mun.ca/main/students/"><span>Students</span></a></li>
+                    <li><a href="https://www.mun.ca/main/visitors/"><span>Visitors</span></a></li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-title hidden-sm hidden-xs" id="site-title-desktop">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <h1><a class="t4-site-root" href="https://www.mun.ca/medicine/">Faculty of Medicine</a></h1>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="menu">
+      <nav class="navbar" aria-label="Faculty of Medicine primary">
+        <div class="container">
+          <div class="navbar-header">
+            <div class="pull-left">
+              <a href="https://www.mun.ca/main/">
+                <img class="mobile-mun-logo" src="{MUN_MOBILE_LOGO_URL}" alt="Memorial University">
+              </a>
+            </div>
+            <div class="pull-right m-actions">
+              <button aria-label="Login" aria-expanded="false" class="masthead-curtain-open" data-target="#login" title="Login" type="button">
+                <span class="text-btn">Login</span>
+              </button>
+              <button aria-label="Audience Menu" aria-expanded="false" class="masthead-curtain-open" data-target="#audience-menu" title="Audience" type="button">
+                <span aria-hidden="true" class="icon-user"></span>
+              </button>
+              <button aria-label="Search" aria-expanded="false" class="masthead-curtain-open site-search" data-target="#search" title="Search" type="button">
+                <span aria-hidden="true" class="icon-search"></span>
+              </button>
+              <button aria-label="Toggle Faculty of Medicine menu" aria-expanded="false" class="masthead-curtain-open navbar-toggle" data-target="#sitewide-menu" type="button">
+                <span aria-hidden="true" class="icon-lines"></span>
+              </button>
+            </div>
+          </div>
+          <div class="collapse navbar-collapse" id="top-menu">
+            <ul>
+              <li><a href="https://www.mun.ca/medicine/about-us/">About Us</a></li>
+              <li><a href="https://www.mun.ca/medicine/future-learners/">Future Learners</a></li>
+              <li><a href="https://www.mun.ca/medicine/current-learners/">Current Learners</a></li>
+              <li><a href="https://www.mun.ca/medicine/disciplines-and-divisions/">Disciplines and Divisions</a></li>
+              <li><span class="currentbranch0"><a href="https://www.mun.ca/medicine/administrative-departments/">Administrative Departments</a></span></li>
+              <li><a href="https://www.mun.ca/medicine/research/">Research</a></li>
+              <li><a href="https://www.mun.ca/medicine/alumni/">Alumni</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <div class="site-title visible-sm visible-xs" id="site-title-mobile">
+      <div class="container">
+        <div class="row">
+          <div class="col-xs-10">
+            <h1><a class="t4-site-root" href="https://www.mun.ca/medicine/">Faculty of Medicine</a></h1>
+          </div>
+          <div class="col-xs-2">
+            <button aria-label="Toggle LWS section navigation" aria-expanded="false" aria-controls="sub-menu" class="btn sub-menu-button pull-right" data-target="#sub-menu" data-toggle="collapse" style="padding: 15px 5px 15px 0;" type="button">
+              <span aria-hidden="true" class="icon-chev-down" style="color: white;"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>"""
+
+
+def _render_mun_footer(footer_ver: str) -> str:
+    """Render the official Memorial University Stratum footer with non-live preview notice."""
+    return f"""  <footer id="footer" itemscope itemtype="https://schema.org/WPFooter">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6">
+          <div id="footer-mun-logo"></div>
+          <div id="footer-tag-line">
+            <p>Newfoundland and Labrador's University</p>
+          </div>
+          <div>
+            <ul class="footer-social-media">
+              <li><a class="icon-footer-facebook" href="https://www.facebook.com/MemorialUniversity" rel="noreferrer noopener" target="_blank"><span class="label">Facebook</span></a></li>
+              <li><a class="icon-footer-instagram" href="https://www.instagram.com/memorialuniversity/" rel="noreferrer noopener" target="_blank"><span class="label">Instagram</span></a></li>
+              <li><a class="icon-footer-youtube" href="https://www.youtube.com/user/MemorialUVideos" rel="noreferrer noopener" target="_blank"><span class="label">YouTube</span></a></li>
+              <li><a class="icon-footer-linkedin" href="https://www.linkedin.com/school/memorial-university-of-newfoundland/" rel="noreferrer noopener" target="_blank"><span class="label">LinkedIn</span></a></li>
+              <li><a class="icon-footer-tiktok" href="https://www.tiktok.com/@memorialu?lang=en" rel="noreferrer noopener" target="_blank"><span class="label">TikTok</span></a></li>
+            </ul>
+            <hr>
+            <div id="lands-statement">
+              <p>We acknowledge that the lands on which Memorial University's campuses are situated are in the traditional territories of diverse Indigenous groups, and we acknowledge with respect the diverse histories and cultures of the Beothuk, Mi'kmaq, Innu, and Inuit of this province.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6">
+          <hr>
+          <ul class="footer-links">
+            <li><a href="https://www.mun.ca/people_departments/a-z-listing/"><span>A-Z Directory</span></a></li>
+            <li><a href="https://www.mun.ca/main/accessibility/"><span>Accessibility</span></a></li>
+            <li><a href="https://www.mun.ca/hr/careers/"><span>Careers</span></a></li>
+            <li><a href="https://www.mun.ca/people_departments/"><span>Contact</span></a></li>
+            <li><a href="https://www.mun.ca/emergency/"><span>Emergency</span></a></li>
+            <li><a href="https://www.mun.ca/iap/"><span>Privacy</span></a></li>
+            <li><a href="https://www.mun.ca/feedback/"><span>Web Feedback</span></a></li>
+          </ul>
+          <hr>
+          <div class="draft-footer-notice" role="note">
+            NON-LIVE DRAFT PREVIEW ({footer_ver}). Replicated Memorial University Faculty of Medicine Stratum frame for internal LWS redesign review only.
+          </div>
+        </div>
+      </div>
+      <div id="footer-links-bottom">
+        <div class="row">
+          <div class="col-sm-12">
+            <ul class="extra-links">
+              <li><a class="hideSiteMapLink" href="https://www.mun.ca/medicine/site-map/">Site Map</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-sm-6">
+            <div class="copyright">
+              <a href="https://www.mun.ca/copyright/website_copyright.php">Copyright @2026 Memorial University of Newfoundland.</a>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="copyright-place">
+              <a href="https://www.google.com/maps/search/Newfoundland+and+Labrador+Canada" target="_blank" rel="noreferrer noopener">Newfoundland and Labrador, Canada.</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>"""
+
+
 def _render_html_shell(
     *,
     title: str,
     current_path: str,
     breadcrumb_html: str,
     sidebar_html: str,
+    mobile_menu_html: str,
+    page_heading_html: str,
     main_html: str,
     stage: str = "layer1",
 ) -> str:
     css_href = _rel_asset(current_path, "assets/layer1.css")
     js_href = _rel_asset(current_path, "assets/layer1.js")
-    home_href = _rel_href(current_path, "/")
     audit_href = _rel_href(current_path, "/_audit/")
     safe_title = html_lib.escape(title)
 
     if stage == "layer1.5":
         banner_strong = "LAYER 1.5 RIGHT-SIZING PREVIEW (v0.2) — Subpages, Single-Level (+) Accordions &amp; Gap Audit"
-        banner_sub = "(Non-live draft; wireframe layout)"
+        banner_sub = "(Non-live draft in MUN FoM frame)"
         audit_label = "Layer 1.5 Audit, Redirect Map &amp; Gap Report"
-        title_suffix = "LWS Layer 1.5 Draft Preview"
+        title_suffix = "Faculty of Medicine | Memorial University (LWS Layer 1.5 Draft)"
         footer_ver = "v0.2 · Phase 1, Layer 1.5"
     else:
         banner_strong = "LAYER 1 STRUCTURE PREVIEW — 1-to-1 Content Relocation Only"
-        banner_sub = "(Non-live draft; wireframe layout)"
+        banner_sub = "(Non-live draft in MUN FoM frame)"
         audit_label = "Review Summary &amp; Priority Decisions (P-01–P-10)"
-        title_suffix = "LWS Layer 1 Draft Preview"
-        footer_ver = "v0.1 · Phase 1, Layer 1"
+        title_suffix = "Faculty of Medicine | Memorial University (LWS Layer 1 Draft)"
+        footer_ver = "v0.1.1 · Phase 1, Layer 1"
 
     return f"""<!DOCTYPE html>
 <html lang="en-CA">
@@ -982,6 +1606,11 @@ def _render_html_shell(
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>{safe_title} | {title_suffix}</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="{MUN_FAVICON_32_URL}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{MUN_APPLE_TOUCH_URL}">
+  <link rel="stylesheet" href="{MUN_APP_CSS_URL}">
+  <link rel="stylesheet" href="{MUN_BOTTOM_CSS_URL}">
+  <link rel="stylesheet" href="{MUN_FOM_SITE_CSS_URL}">
   <link rel="stylesheet" href="{html_lib.escape(css_href)}">
 </head>
 <body>
@@ -992,32 +1621,39 @@ def _render_html_shell(
       <a href="{html_lib.escape(audit_href)}">{audit_label}</a>
     </div>
   </div>
-  <header class="fom-frame-header">
-    <div class="fom-frame-inner">
-      <div>
-        <div class="fom-unit-label">Memorial University · Faculty of Medicine</div>
-        <a class="fom-site-brand" href="{html_lib.escape(home_href)}">Learner Well-Being and Success (LWS)</a>
+  <div id="outer-container" class="Blue-2727 production-medicine-facultyof nowebp number-of-menu-items-7">
+{_render_mun_header()}
+    <div id="mobile-menu-container">
+      <div class="container">
+        <div class="row">
+          <nav class="sub-menu col-sm-12 collapse" id="sub-menu" aria-label="LWS mobile section">
+            {mobile_menu_html}
+          </nav>
+        </div>
       </div>
-      <span class="fom-frame-note">[FoM T4 Global Header Frame — No Custom Top Tabs]</span>
     </div>
-  </header>
-  {breadcrumb_html}
-  <div class="mobile-nav-bar">
-    <button type="button" id="sidebar-toggle" class="sidebar-toggle-btn" aria-expanded="false" aria-controls="lws-sidebar">
-      &#9776; LWS Sidebar Menu
-    </button>
-  </div>
-  <div class="layout-shell">
-    {sidebar_html}
-    <main id="main-content" tabindex="-1">
-      {main_html}
-    </main>
-  </div>
-  <footer class="site-footer">
-    <div class="site-footer-inner">
-      NON-LIVE DRAFT PREVIEW ({footer_ver}). Built from offline local snapshot for LWS internal structural review only.
+    <div id="content">
+      <div class="container">
+        {breadcrumb_html}
+        <div class="row">
+          <div class="col-md-7 col-md-offset-1 col-md-push-4">
+            <div id="content-body">
+              {page_heading_html}
+              <main id="main-content" tabindex="-1">
+                <div id="sb-content-inside">
+                  <div class="memorial-basic-content">
+                    {main_html}
+                  </div>
+                </div>
+              </main>
+            </div>
+          </div>
+          {sidebar_html}
+        </div>
+      </div>
     </div>
-  </footer>
+{_render_mun_footer(footer_ver)}
+  </div>
   <script src="{html_lib.escape(js_href)}" defer></script>
 </body>
 </html>
@@ -1205,10 +1841,10 @@ def _render_audit_page(
                 "</tr>"
             )
         gap_html = (
-            "<h2>Internal MarComm Coverage Gap Audit (Master Spec Section 6)</h2>"
-            f"<p><strong>{gap_summary['covered_count']}</strong> Covered · "
-            f"<strong>{gap_summary['missing_count']}</strong> Missing placeholders inserted "
-            f"(<code>[LWS TO CONFIRM: Missing content]</code>).</p>"
+            '<h2 class="audit-section-heading">Internal MarComm Coverage Gap Audit (Master Spec Section 6)</h2>'
+            f'<p class="audit-summary-lead"><strong>{gap_summary["covered_count"]}</strong> Covered · '
+            f'<strong>{gap_summary["missing_count"]}</strong> Missing placeholders inserted '
+            f'(<code>[LWS TO CONFIRM: Missing content]</code>).</p>'
             '<div class="table-wrapper" tabindex="0" role="region" aria-label="MarComm gap audit">'
             '<table class="audit-table">'
             "<thead><tr><th scope='col'>Gap ID</th><th scope='col'>Theme → Topic</th>"
@@ -1239,7 +1875,7 @@ def _render_audit_page(
                     "</tr>"
                 )
         redirect_html = (
-            f"<h2>Layer 1.5 Redirect &amp; Disposition Highlights ({len(redirect_rows)} total legacy URLs in <code>data/redirect_map.csv</code>)</h2>"
+            f'<h2 class="audit-section-heading">Layer 1.5 Redirect &amp; Disposition Highlights ({len(redirect_rows)} total legacy URLs in <code>data/redirect_map.csv</code>)</h2>'
             '<div class="table-wrapper" tabindex="0" role="region" aria-label="Redirect map highlights">'
             '<table class="audit-table">'
             "<thead><tr><th scope='col'>Page ID</th><th scope='col'>Legacy Title</th>"
@@ -1253,9 +1889,9 @@ def _render_audit_page(
         if stage == "layer1.5"
         else "Layer 1 Review Summary &amp; Audit"
     )
+    page_heading_html = f'<h1 class="page-title">{heading_title}</h1>'
     main_html = (
-        f'<div class="page-header"><h1>{heading_title}</h1></div>'
-        f"<p><strong>Active Pages in Draft Tree (Levels 1–4):</strong> {len(pages)} "
+        f'<p class="audit-summary-lead"><strong>Active Pages in Draft Tree (Levels 1–4):</strong> {len(pages)} '
         f"(<strong>{len(relocated)}</strong> relocated legacy pages/elements, "
         f"<strong>{folded_count}</strong> items folded into single-level <code>(+)</code> accordions, "
         f"<strong>{len(retired_only)}</strong> pages retired with redirects, "
@@ -1263,30 +1899,38 @@ def _render_audit_page(
         f"<strong>{len(triage)}</strong> auto-discovered triage pages).</p>"
         f"{gap_html}"
         f"{redirect_html}"
-        "<h2>10 Priority Structural Decisions (P-01 to P-10)</h2>"
+        '<h2 class="audit-section-heading">10 Priority Structural Decisions (P-01 to P-10)</h2>'
         '<div class="table-wrapper" tabindex="0" role="region" aria-label="Priority structural decisions">'
         '<table class="audit-table">'
         "<thead><tr><th scope='col'>ID</th><th scope='col'>Decision Topic</th>"
         "<th scope='col'>New Draft Page</th><th scope='col'>Old Live URL</th>"
         "<th scope='col'>Proposed Merged Strawman</th></tr></thead>"
         f"<tbody>{''.join(prio_rows)}</tbody></table></div>"
-        "<h2>Deduplicated Legacy Sidebar Links</h2>"
+        '<h2 class="audit-section-heading">Deduplicated Legacy Sidebar Links</h2>'
         f"<ul>{dup_items}</ul>"
-        "<h2>Auto-Discovered Pages Requiring Triage</h2>"
+        '<h2 class="audit-section-heading">Auto-Discovered Pages Requiring Triage</h2>'
         f"<ul>{triage_items}</ul>"
     )
     bc_html = (
-        '<nav class="breadcrumb-bar" aria-label="Breadcrumb"><ol class="breadcrumb-list">'
-        f'<li><a href="{html_lib.escape(_rel_href(audit_path, "/"))}">LWS Home</a></li>'
+        '<div class="row breadcrumb-row"><div class="col-md-12">'
+        '<nav aria-label="Breadcrumb"><ul class="breadcrumb">'
+        '<li><a href="https://www.mun.ca/medicine/">'
+        '<span aria-hidden="true" class="glyphicon glyphicon-home"></span>'
+        '<span class="sr-only">Faculty of Medicine Home</span></a></li>'
+        '<li><a href="https://www.mun.ca/medicine/administrative-departments/">Administrative Departments</a></li>'
+        f'<li><a href="{html_lib.escape(_rel_href(audit_path, "/"))}">Learner Well-Being and Success</a></li>'
         '<li aria-current="page">Review &amp; Audit Summary</li>'
-        "</ol></nav>"
+        "</ul></nav></div></div>"
     )
     sidebar_html = _render_sidebar(audit_path, by_path, children_by_parent)
+    mobile_menu_html = _render_lws_nav_tree_ul(audit_path, by_path, children_by_parent)
     return _render_html_shell(
         title="Review & Audit Summary",
         current_path=audit_path,
         breadcrumb_html=bc_html,
         sidebar_html=sidebar_html,
+        mobile_menu_html=mobile_menu_html,
+        page_heading_html=page_heading_html,
         main_html=main_html,
         stage=stage,
     )
@@ -1301,7 +1945,7 @@ def build_static_site(
     redirect_rows: list[dict[str, Any]] | None = None,
     gap_summary: dict[str, Any] | None = None,
 ) -> Path:
-    """Compile structured /content/pages/ data into /dist/ wireframe static HTML."""
+    """Compile structured /content/pages/ data into /dist/ MUN-framed static HTML."""
     rules = rules or load_mapping_rules()
     out = Path(dist_dir)
     out.mkdir(parents=True, exist_ok=True)
@@ -1331,11 +1975,9 @@ def build_static_site(
             else ""
         )
 
-        header_html = (
-            '<div class="page-header">'
-            f"<h1>{html_lib.escape(page['title'])}</h1>"
+        page_heading_html = (
+            f'<h1 class="page-title">{html_lib.escape(page["title"])}</h1>'
             f"{alt_html}"
-            "</div>"
         )
         meta_html = _render_metadata_bar(page)
         urgent_html = _render_urgent_and_accreditation_callout(page, valid_paths)
@@ -1378,15 +2020,18 @@ def build_static_site(
                 "</div>"
             )
 
-        main_html = header_html + meta_html + urgent_html + child_nav_html + "".join(body_parts)
+        main_html = meta_html + urgent_html + child_nav_html + "".join(body_parts)
         breadcrumb_html = _render_breadcrumbs(page, by_path)
         sidebar_html = _render_sidebar(draft_path, by_path, children_by_parent)
+        mobile_menu_html = _render_lws_nav_tree_ul(draft_path, by_path, children_by_parent)
 
         full_html = _render_html_shell(
             title=page["title"],
             current_path=draft_path,
             breadcrumb_html=breadcrumb_html,
             sidebar_html=sidebar_html,
+            mobile_menu_html=mobile_menu_html,
+            page_heading_html=page_heading_html,
             main_html=main_html,
             stage=stage,
         )
@@ -1417,7 +2062,7 @@ def build_static_site(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Build wireframe-plain Layer 1 static site into /dist/.")
+    parser = argparse.ArgumentParser(description="Build MUN FoM-framed Layer 1 static site into /dist/.")
     parser.add_argument("--content-dir", default="content/pages", help="Input structured content directory")
     parser.add_argument("--snapshot-dir", default="legacy_snapshot", help="Snapshot directory (for duplicate summary)")
     parser.add_argument("--rules", default=str(DEFAULT_RULES_PATH), help="Mapping rules JSON")
@@ -1432,7 +2077,7 @@ def main() -> None:
 
     out = build_static_site(pages, tracker_rows, args.dist_dir, rules=rules)
     html_count = len(list(out.rglob("*.html")))
-    print(f"Built {html_count} wireframe HTML pages into {out}/ (noindex, nofollow enabled).")
+    print(f"Built {html_count} MUN FoM-framed HTML pages into {out}/ (noindex, nofollow enabled).")
 
 
 if __name__ == "__main__":
