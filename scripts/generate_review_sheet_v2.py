@@ -1,4 +1,4 @@
-"""Streamlined per-legacy-section Layer 1 review workbook generator (v0.2.0).
+"""Streamlined per-legacy-section Layer 1 review workbook generator (v0.2.1).
 
 Builds an uncluttered 6-column Excel/Google Sheets workbook organized by the major
 categories of the original live LWS website so Jill and Charlotte can assign tabs
@@ -72,6 +72,7 @@ BODY_FONT = Font(name="Arial", size=10, color="1F2937")
 MUTED_FONT = Font(name="Arial", size=9, color="6B7280")
 LINK_FONT = Font(name="Arial", size=10, color="1D4ED8", underline="single")
 WRAP_TOP = Alignment(wrap_text=True, vertical="top")
+NOWRAP_TOP = Alignment(wrap_text=False, vertical="top")
 CENTER_TOP = Alignment(horizontal="center", vertical="top", wrap_text=True)
 
 THIN_BORDER = Border(
@@ -317,6 +318,12 @@ def export_streamlined_review_xlsx(
             grouped[tab_name],
             key=lambda e: (e["sort_rank"], e["current_label"].lower()),
         )
+        # Auto-size Columns A & B to fit the longest chevron path on one clean line (no wrapping)
+        max_cur_len = max([len(sec_headers[0][0])] + [len(e["current_label"]) for e in entries])
+        max_new_len = max([len(sec_headers[1][0])] + [len(e["proposed_label"]) for e in entries])
+        ws.column_dimensions["A"].width = max(34, min(115, int(max_cur_len * 1.08) + 4))
+        ws.column_dimensions["B"].width = max(38, min(125, int(max_new_len * 1.08) + 4))
+
         for r_idx, entry in enumerate(entries, start=2):
             row_fill = ZEBRA_FILL if r_idx % 2 == 1 else WHITE_FILL
             ws.row_dimensions[r_idx].height = 22
@@ -333,12 +340,14 @@ def export_streamlined_review_xlsx(
                 cell = ws.cell(r_idx, c_idx, val)
                 cell.fill = row_fill
                 cell.border = THIN_BORDER
-                cell.alignment = CENTER_TOP if c_idx == 6 else WRAP_TOP
                 if c_idx in (1, 2):
+                    cell.alignment = NOWRAP_TOP
                     cell.font = LINK_FONT
                 elif c_idx == 6:
+                    cell.alignment = CENTER_TOP
                     cell.font = MUTED_FONT
                 else:
+                    cell.alignment = WRAP_TOP
                     cell.font = BODY_FONT
 
         last_row = max(2, len(entries) + 1)

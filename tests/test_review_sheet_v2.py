@@ -122,6 +122,11 @@ class TestStreamlinedReviewSheetV2(unittest.TestCase):
             expected_new = f"Career Development{CHEVRON}CaRMS{CHEVRON}Personal Letter"
             self.assertIn(f'"{expected_cur}"', str(ca_ws.cell(pl_row, 1).value))
             self.assertIn(f'"{expected_new}"', str(ca_ws.cell(pl_row, 2).value))
+            # Columns A & B must disable wrap_text and auto-size wide enough to fit full paths
+            self.assertFalse(ca_ws.cell(pl_row, 1).alignment.wrap_text)
+            self.assertFalse(ca_ws.cell(pl_row, 2).alignment.wrap_text)
+            self.assertGreaterEqual(ca_ws.column_dimensions["A"].width, len(expected_cur))
+            self.assertGreaterEqual(ca_ws.column_dimensions["B"].width, len(expected_new))
             self.assertGreaterEqual(len(ca_ws.data_validations.dataValidation), 1)
 
 

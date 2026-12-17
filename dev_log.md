@@ -101,3 +101,11 @@
 - **Decision Log & Conventions (`AGENTS.md`, `docs/decision_and_change_log.md`):**
   - Created running decision/rationale/critique log at `docs/decision_and_change_log.md` (local-only) and added both Decision Log and clean Drive timestamp-archiving rules to `AGENTS.md`.
 - **Verification & Deployment:** **14/14** tests passing; tagged `v0.1.4` and pushed to `main` for automated GitHub Pages deployment.
+
+## 2026-12-17 — Single-Line Auto-Sized Sheet Columns & Descriptive Hyperlinks Convention
+
+- **Spreadsheet Auto-Sizing (`scripts/generate_review_sheet_v2.py` `v0.2.1`):**
+  - Disabled wrapping (`wrap_text=False` / `OVERFLOW_CELL`) and enabled per-tab column auto-sizing on Columns A (`Current Page`) and B (`Proposed New Location`) both in the `.xlsx` generator and in-place on the live Google Sheet (`LWS Website Redesign — Layer 1 Page Mapping`) via an atomic `gsheets mutate raw-batch` call.
+- **Descriptive Hyperlinks Convention (`AGENTS.md`, Process Plan Doc, Email Draft):**
+  - Added rule in `AGENTS.md` to use descriptive hyperlinked titles instead of raw URLs across documents, emails, and spreadsheets; updated `docs/drafts/email_jill_charlotte_lws_redesign_proposal.md` and synced `docs/lws_website_redesign_team_process_collaboration_plan.md` into the live Google Doc (`15BKe6A_NszJpp5qeIcFnGRNzKeB2z1-Qy3FXI6yYjf4`), logging decisions `D-11` and `D-12` in `docs/decision_and_change_log.md`.
+- **Verification:** **14/14** unit and integration tests passing.
