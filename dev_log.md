@@ -90,3 +90,14 @@
   - Added working convention in `AGENTS.md` to keep email drafts and long documents out of chat (saved as local-only Markdown under `/docs/drafts/`).
   - Saved revised email draft to Jill and Charlotte at `docs/drafts/email_jill_charlotte_lws_redesign_proposal.md`.
 - **Verification:** **14/14** unit and integration tests passing (`tests/test_review_sheet_v2.py` + existing suite).
+
+## 2026-12-17 — Omit Redundant Child-Nav Box, 6-Column Chevron Sheet & Decision Log (`v0.1.4`)
+
+- **Layer 1 Preview Cleanup (`scripts/build_site.py` `v0.1.4`):**
+  - Removed the in-page `.child-nav-section` ("Topics Under ..." / "Pages Under ...") box below the metadata bar since the authentic MUN left sidebar already displays child navigation cleanly on desktop (tradeoff for mobile hub discoverability logged in `docs/decision_and_change_log.md` for Phase 1 Layer 3 / Phase 2).
+- **Ultra-Scannable 6-Column Layer 1 Review Workbook (`scripts/generate_review_sheet_v2.py` `v0.2.0`):**
+  - Consolidated each original-section tab into 6 clean columns (`Current Page`, `Proposed New Location`, `Decision`, `Suggested New Location`, `Reviewer Notes`, `Page ID`) using clickable chevron-separated paths (`Phase 3 › CaRMS Documents › Personal Letter` → `Career Development › CaRMS › Personal Letter`), removing the redundant `Current Section` column and `"v2 Draft"` title suffix.
+  - Timestamp-archived previous Drive sheets and uploaded the clean active sheet (`LWS Website Redesign — Layer 1 Page Mapping`) to `wbonnell@mun.ca` Drive (`LWS Website Redesign` folder).
+- **Decision Log & Conventions (`AGENTS.md`, `docs/decision_and_change_log.md`):**
+  - Created running decision/rationale/critique log at `docs/decision_and_change_log.md` (local-only) and added both Decision Log and clean Drive timestamp-archiving rules to `AGENTS.md`.
+- **Verification & Deployment:** **14/14** tests passing; tagged `v0.1.4` and pushed to `main` for automated GitHub Pages deployment.

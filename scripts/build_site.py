@@ -1570,7 +1570,7 @@ def _render_html_shell(
         banner_sub = "(Non-live draft in MUN FoM frame)"
         audit_label = "Review Summary &amp; Priority Decisions (P-01–P-10)"
         title_suffix = "Faculty of Medicine | Memorial University (LWS Layer 1 Draft)"
-        footer_ver = "v0.1.3 · Phase 1, Layer 1"
+        footer_ver = "v0.1.4 · Phase 1, Layer 1"
 
     return f"""<!DOCTYPE html>
 <html lang="en-CA">
@@ -1953,7 +1953,6 @@ def build_static_site(
         )
         meta_html = _render_metadata_bar(page)
         urgent_html = _render_urgent_and_accreditation_callout(page, valid_paths)
-        child_nav_html = _render_child_nav(page, kids)
 
         body_parts: list[str] = []
         acc_group_idx = 0
@@ -1988,11 +1987,11 @@ def build_static_site(
             body_parts.append(
                 '<div class="hub-placeholder-note">'
                 "[STRUCTURAL HUB — No single 1-to-1 legacy landing page existed here. "
-                "All child pages under this section are linked above.]"
+                "Use the left sidebar (or mobile menu above) to browse pages in this section.]"
                 "</div>"
             )
 
-        main_html = meta_html + urgent_html + child_nav_html + "".join(body_parts)
+        main_html = meta_html + urgent_html + "".join(body_parts)
         breadcrumb_html = _render_breadcrumbs(page, by_path)
         sidebar_html = _render_sidebar(draft_path, by_path, children_by_parent)
         mobile_menu_html = _render_lws_nav_tree_ul(draft_path, by_path, children_by_parent)

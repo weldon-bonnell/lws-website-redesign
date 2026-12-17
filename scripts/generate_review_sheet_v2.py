@@ -1,6 +1,6 @@
-"""Streamlined per-legacy-section Layer 1 review workbook generator (v2, v0.1.0).
+"""Streamlined per-legacy-section Layer 1 review workbook generator (v0.2.0).
 
-Builds a clean, uncluttered Excel/Google Sheets workbook organized by the major
+Builds an uncluttered 6-column Excel/Google Sheets workbook organized by the major
 categories of the original live LWS website so Jill and Charlotte can assign tabs
 directly to team members:
 - Tab 1: Overview (3-step guide, quick links, and Reviewer Assignment table)
@@ -9,12 +9,18 @@ directly to team members:
   News & Events, About Us, Homepage & Other)
 
 Design principles:
-- Zero exposed raw URLs: both Current (Live MUN) and Proposed (Draft Preview)
-  page columns use short clickable =HYPERLINK() labels.
-- Sort-safe hierarchy: every row explicitly carries its Current Section,
-  Current Folder / Sub-Section (e.g., "Phase 3 > CaRMS Documents"), Proposed
-  Theme, and Proposed Topic so sorting never breaks parent-child relationships.
-- Minimal noise: no Priority P-01..P-10 badges and no MarComm Gap Check tab.
+- Only 6 scannable columns per section tab:
+    1. Current Page (Click for Live MUN)       — chevron-separated clickable path
+    2. Proposed New Location (Click to Preview) — chevron-separated clickable path
+    3. Decision (dropdown)
+    4. Suggested New Location
+    5. Reviewer Notes
+    6. Page ID (muted reference ID for automation)
+- Zero exposed raw URLs: both path columns use short clickable =HYPERLINK() labels.
+- Sort-safe hierarchy: every nested row carries its parent folder prefix
+  (e.g., "Phase 3 › CaRMS Documents › Personal Letter") so sorting preserves grouping.
+- Clean title (no "v2 Draft" suffix) for sharing; prior Drive versions are archived
+  with timestamps rather than version labels on the active sheet.
 """
 
 from __future__ import annotations
@@ -36,6 +42,7 @@ DEFAULT_BASE_URL = "https://weldon-bonnell.github.io/lws-website-redesign"
 DEFAULT_PROCESS_DOC_URL = (
     "https://docs.google.com/document/d/15BKe6A_NszJpp5qeIcFnGRNzKeB2z1-Qy3FXI6yYjf4/edit"
 )
+CHEVRON = " \u203a "  # " › "
 
 PRIMARY_LEGACY_SECTIONS = [
     "Career Advising",
@@ -90,71 +97,68 @@ def _full_draft_url(row: dict[str, Any], base_url: str) -> str:
     return base_url.rstrip("/") + "/" + path.lstrip("/") if path != "/" else base_url.rstrip("/") + "/"
 
 
-def _parse_legacy_hierarchy(row: dict[str, Any]) -> tuple[str, str, str]:
-    """Return (tab_name, current_section, current_folder_path) for any legacy tracker row."""
+def _build_current_tab_and_label(row: dict[str, Any]) -> tuple[str, str, int]:
+    """Return (tab_name, chevron_path_label, sort_rank) for a legacy tracker row.
+
+    On a dedicated section tab (e.g., Career Advising), omits the redundant
+    section prefix so child pages read cleanly as "Phase 2 › Career Exploration".
+    """
     bc = (row.get("legacy_breadcrumb") or "").strip()
     status = (row.get("layer1_status") or "").strip()
     title = (row.get("legacy_title") or "").strip()
 
     if "Homepage Element" in status:
-        return (HOMEPAGE_TAB_NAME, "LWS Homepage", "Homepage Inline Element")
+        clean_name = title.replace("(Homepage Element)", "").strip()
+        return (HOMEPAGE_TAB_NAME, f"LWS Homepage{CHEVRON}{clean_name}", 1)
 
     parts = [p.strip() for p in bc.split(">") if p.strip()]
     if parts and parts[0] == "Learner Well-Being and Success":
         parts = parts[1:]
 
     if not parts:
-        return (HOMEPAGE_TAB_NAME, "LWS Homepage", "— (Homepage)")
+        return (HOMEPAGE_TAB_NAME, "LWS Homepage", 0)
 
     top_sec = parts[0]
     if top_sec in PRIMARY_LEGACY_SECTIONS:
         if len(parts) == 1:
-            folder = "— (Section Home)"
-        elif len(parts) == 2:
-            folder = "— (Direct Child)"
-        else:
-            folder = " > ".join(parts[1:-1])
-        return (top_sec, top_sec, folder)
+            return (top_sec, f"{top_sec} (Landing Page)", 0)
+        # Drop redundant section name since the tab itself is that section
+        return (top_sec, CHEVRON.join(parts[1:]), 1)
 
-    # Standalone legacy pages (e.g., For Faculty & Staff, Mentorship)
-    folder = "— (Top-Level Standalone)" if len(parts) <= 1 else " > ".join(parts[1:-1])
-    return (HOMEPAGE_TAB_NAME, top_sec or title, folder)
+    # Standalone legacy pages under Homepage & Other
+    return (HOMEPAGE_TAB_NAME, CHEVRON.join(parts), 2)
 
 
-def _draft_link_label(row: dict[str, Any]) -> str:
-    """Derive a clean, short display label for the proposed draft page link."""
+def _build_proposed_path_label(row: dict[str, Any]) -> str:
+    """Build a single chevron-separated proposed path (Theme › Topic › Page)."""
     status = (row.get("layer1_status") or "").strip()
-    title = (row.get("legacy_title") or "").strip()
+    theme = (row.get("proposed_theme") or "").strip()
     topic = (row.get("proposed_topic") or "").strip()
+    title = (row.get("legacy_title") or "").strip()
     level = int(row.get("sidebar_level") or 4)
 
-    if status == "Duplicate Menu Link":
-        return f"{title} (merged duplicate link)"
-    if status == "External Sidebar Pointer":
-        return f"{title} (external link)"
-    if level == 1:
+    if level == 1 or theme == "LWS Home":
         return "LWS Home"
-    if level == 3 and topic and topic.lower() != title.lower():
-        return topic
-    return title or topic or "Draft Page"
 
+    parts: list[str] = []
+    if theme:
+        parts.append(theme)
+    if level >= 3 and topic and topic.lower() != theme.lower():
+        parts.append(topic)
 
-def _sort_key_for_section(entry: dict[str, Any]) -> tuple[int, str, str]:
-    folder = entry["current_folder"]
-    # Put section landing pages first, then direct children, then nested folders alphabetically
-    if folder.startswith("— (Homepage)"):
-        rank = 0
-    elif folder.startswith("— (Section Home)"):
-        rank = 0
-    elif folder.startswith("— (Direct Child)"):
-        rank = 1
-    elif folder.startswith("— (Top-Level"):
-        rank = 2
-    elif folder == "Homepage Inline Element":
-        rank = 1
-    else:
-        rank = 3
-    return (rank, folder.lower(), entry["legacy_title"].lower())
+    if level >= 4 and title:
+        clean_title = title.replace("(Homepage Element)", "").strip()
+        if not parts or clean_title.lower() != parts[-1].lower():
+            parts.append(clean_title)
+    elif level == 3 and not topic and title:
+        parts.append(title)
+
+    label = CHEVRON.join(parts) if parts else (title or "Draft Page")
+    if status == "Duplicate Menu Link":
+        label += " (merged duplicate link)"
+    elif status == "External Sidebar Pointer":
+        label += " (external link)"
+    return label
 
 
 def export_streamlined_review_xlsx(
@@ -163,7 +167,7 @@ def export_streamlined_review_xlsx(
     base_url: str = DEFAULT_BASE_URL,
     process_doc_url: str = DEFAULT_PROCESS_DOC_URL,
 ) -> Path:
-    """Export the streamlined per-legacy-section Layer 1 review workbook (.xlsx)."""
+    """Export the streamlined 6-column per-legacy-section Layer 1 review workbook (.xlsx)."""
     out = Path(output_path)
     out.parent.mkdir(parents=True, exist_ok=True)
 
@@ -175,22 +179,19 @@ def export_streamlined_review_xlsx(
         if status == "New Theme/Topic Hub":
             continue
 
-        tab_name, cur_section, cur_folder = _parse_legacy_hierarchy(row)
+        tab_name, current_label, sort_rank = _build_current_tab_and_label(row)
         old_url = (row.get("old_live_url") or "").strip() or LWS_ROOT_URL
         new_url = _full_draft_url(row, base_url)
-        legacy_title = (row.get("legacy_title") or "").strip() or cur_section
-        draft_label = _draft_link_label(row)
+        proposed_label = _build_proposed_path_label(row)
 
         grouped[tab_name].append(
             {
                 "page_id": row.get("page_id", ""),
-                "current_section": cur_section,
-                "current_folder": cur_folder,
-                "legacy_title": legacy_title,
+                "sort_rank": sort_rank,
+                "current_label": current_label,
                 "old_url": old_url,
                 "proposed_theme": row.get("proposed_theme", ""),
-                "proposed_topic": row.get("proposed_topic", ""),
-                "draft_label": draft_label,
+                "proposed_label": proposed_label,
                 "new_url": new_url,
                 "decision": row.get("layer1_review_decision", ""),
                 "suggested_move": row.get("layer1_suggested_move", ""),
@@ -210,7 +211,7 @@ def export_streamlined_review_xlsx(
     ws_ov.views.sheetView[0].showGridLines = True
 
     ws_ov.merge_cells("A1:E1")
-    ws_ov["A1"] = "LWS Website Redesign — Layer 1 Page-by-Page Review (Draft v2)"
+    ws_ov["A1"] = "LWS Website Redesign — Layer 1 Page-by-Page Review"
     ws_ov["A1"].fill = CLARET_HDR
     ws_ov["A1"].font = TITLE_FONT
     ws_ov["A1"].alignment = Alignment(vertical="center", indent=1)
@@ -219,7 +220,7 @@ def export_streamlined_review_xlsx(
     instructions = [
         ("How to use this workbook:", True),
         ("1. Each tab below represents one major section of our current live LWS website so reviewers only look at their assigned pages.", False),
-        ("2. Click any blue page title in the Current or Proposed columns to open the live MUN page or the new draft preview side-by-side.", False),
+        ("2. Click any blue path in the Current Page or Proposed New Location columns to open the live MUN page or the draft preview side-by-side.", False),
         ("3. Choose a Decision from the dropdown (Approve Placement, Move Elsewhere, Retire / Remove, or Needs Discussion) and add brief notes if needed.", False),
     ]
     for offset, (text, is_bold) in enumerate(instructions, start=3):
@@ -230,7 +231,6 @@ def export_streamlined_review_xlsx(
         cell.alignment = WRAP_TOP
         ws_ov.row_dimensions[offset].height = 20
 
-    # Quick Links Row
     ws_ov["A8"] = "Helpful Links:"
     ws_ov["A8"].font = SECTION_FONT
     ws_ov["B8"] = _hyperlink_formula(base_url.rstrip("/") + "/", "Open Live Draft Website Preview")
@@ -239,7 +239,6 @@ def export_streamlined_review_xlsx(
     ws_ov["C8"].font = LINK_FONT
     ws_ov.row_dimensions[8].height = 22
 
-    # Section Assignment Table
     ov_headers = [
         "Original Website Category (Tab)",
         "Pages to Review",
@@ -275,7 +274,6 @@ def export_streamlined_review_xlsx(
             if col_i != 2:
                 cell.alignment = WRAP_TOP
 
-    # Total Row
     tot_row = hdr_row + len(ordered_tabs) + 1
     ws_ov.cell(tot_row, 1, "Total Pages / Elements Mapped").font = SECTION_FONT
     c_tot = ws_ov.cell(tot_row, 2, f"=SUM(B{hdr_row + 1}:B{tot_row - 1})")
@@ -292,17 +290,13 @@ def export_streamlined_review_xlsx(
     for col_i, width in enumerate([30, 16, 44, 24, 18], start=1):
         ws_ov.column_dimensions[get_column_letter(col_i)].width = width
 
-    # ── Tabs 2..N: One Tab Per Major Original Website Section ──────────────
+    # ── Tabs 2..N: Ultra-Scannable 6-Column Layout Per Original Section ────
     sec_headers = [
-        ("Current Section", SLATE_HDR, 20),
-        ("Current Folder / Sub-Section", SLATE_HDR, 28),
-        ("Current Page (Click for Live MUN)", SLATE_HDR, 34),
-        ("Proposed Theme", FOM_BLUE_HDR, 24),
-        ("Proposed Topic", FOM_BLUE_HDR, 26),
-        ("Proposed Draft Page (Click to Preview)", FOM_BLUE_HDR, 36),
+        ("Current Page (Click for Live MUN)", SLATE_HDR, 46),
+        ("Proposed New Location (Click to Preview)", FOM_BLUE_HDR, 50),
         ("Decision", CLARET_HDR, 20),
         ("Suggested New Location", CLARET_HDR, 28),
-        ("Reviewer Notes", CLARET_HDR, 32),
+        ("Reviewer Notes", CLARET_HDR, 34),
         ("Page ID", MUTED_HDR, 11),
     ]
 
@@ -319,18 +313,17 @@ def export_streamlined_review_xlsx(
             cell.border = THIN_BORDER
             ws.column_dimensions[get_column_letter(col_idx)].width = width
 
-        entries = sorted(grouped[tab_name], key=_sort_key_for_section)
+        entries = sorted(
+            grouped[tab_name],
+            key=lambda e: (e["sort_rank"], e["current_label"].lower()),
+        )
         for r_idx, entry in enumerate(entries, start=2):
             row_fill = ZEBRA_FILL if r_idx % 2 == 1 else WHITE_FILL
             ws.row_dimensions[r_idx].height = 22
 
             vals = [
-                entry["current_section"],
-                entry["current_folder"],
-                _hyperlink_formula(entry["old_url"], entry["legacy_title"]),
-                entry["proposed_theme"],
-                entry["proposed_topic"],
-                _hyperlink_formula(entry["new_url"], entry["draft_label"]),
+                _hyperlink_formula(entry["old_url"], entry["current_label"]),
+                _hyperlink_formula(entry["new_url"], entry["proposed_label"]),
                 entry["decision"],
                 entry["suggested_move"],
                 entry["notes"],
@@ -340,16 +333,16 @@ def export_streamlined_review_xlsx(
                 cell = ws.cell(r_idx, c_idx, val)
                 cell.fill = row_fill
                 cell.border = THIN_BORDER
-                cell.alignment = CENTER_TOP if c_idx == 10 else WRAP_TOP
-                if c_idx in (3, 6):
+                cell.alignment = CENTER_TOP if c_idx == 6 else WRAP_TOP
+                if c_idx in (1, 2):
                     cell.font = LINK_FONT
-                elif c_idx == 10:
+                elif c_idx == 6:
                     cell.font = MUTED_FONT
                 else:
                     cell.font = BODY_FONT
 
         last_row = max(2, len(entries) + 1)
-        ws.auto_filter.ref = f"A1:J{last_row}"
+        ws.auto_filter.ref = f"A1:F{last_row}"
 
         dv_decision = DataValidation(
             type="list",
@@ -357,16 +350,16 @@ def export_streamlined_review_xlsx(
             allow_blank=True,
         )
         ws.add_data_validation(dv_decision)
-        dv_decision.add(f"G2:G{last_row}")
+        dv_decision.add(f"C2:C{last_row}")
 
     wb.save(out)
     return out
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Export streamlined per-legacy-section Layer 1 review workbook (v2).")
+    parser = argparse.ArgumentParser(description="Export streamlined 6-column Layer 1 review workbook.")
     parser.add_argument("--tracker-csv", default="data/site_map_tracker.csv", help="Input site_map_tracker.csv")
-    parser.add_argument("--out-xlsx", default="data/LWS_Layer1_Review_v2.xlsx", help="Output streamlined .xlsx file")
+    parser.add_argument("--out-xlsx", default="data/LWS_Layer1_Page_Mapping.xlsx", help="Output streamlined .xlsx file")
     parser.add_argument("--base-url", default=DEFAULT_BASE_URL, help="Hosted draft site base URL")
     parser.add_argument("--process-doc-url", default=DEFAULT_PROCESS_DOC_URL, help="Google Doc URL for process plan")
     args = parser.parse_args()

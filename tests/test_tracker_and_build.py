@@ -233,11 +233,12 @@ class TestTrackerAndBuild(unittest.TestCase):
             self.assertEqual(home_bc[-1], "Learner Well-Being and Success")
             self.assertNotIn("Administrative Departments", home_bc)
 
-            # Check mobile-first in-page child navigation on parent hub
+            # Verify redundant in-page child-nav box is omitted in Layer 1 preview (relying on MUN sidebar)
             get_ready_html = dist_dir / "community/get-ready-for-med-school/index.html"
             gsoup = BeautifulSoup(get_ready_html.read_text(encoding="utf-8"), "html.parser")
-            main_links = [a.get_text(" ", strip=True) for a in gsoup.select("main .child-nav-list a")]
-            self.assertIn("Housing", main_links)
+            self.assertIsNone(gsoup.select_one(".child-nav-section"))
+            sidebar_links = [a.get_text(" ", strip=True) for a in gsoup.select("#left-menu a")]
+            self.assertIn("Housing", sidebar_links)
 
 
 if __name__ == "__main__":

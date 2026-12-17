@@ -1,4 +1,4 @@
-"""TDD tests for streamlined per-legacy-section Layer 1 review workbook (v2, v0.1.0)."""
+"""TDD tests for streamlined 6-column per-legacy-section Layer 1 review workbook (v0.2.0)."""
 
 import tempfile
 import unittest
@@ -7,12 +7,12 @@ from pathlib import Path
 import openpyxl
 
 from scripts.common import LWS_ROOT_URL
-from scripts.generate_review_sheet_v2 import export_streamlined_review_xlsx
+from scripts.generate_review_sheet_v2 import CHEVRON, export_streamlined_review_xlsx
 from scripts.map_layer1 import map_snapshot_to_content
 
 
 class TestStreamlinedReviewSheetV2(unittest.TestCase):
-    """Verify per-legacy-section tabs, sort-safe hierarchy columns, and short clickable links."""
+    """Verify per-legacy-section tabs, 6-column chevron paths, and short clickable links."""
 
     def setUp(self):
         self.snapshot = {
@@ -29,6 +29,18 @@ class TestStreamlinedReviewSheetV2(unittest.TestCase):
                     "sidebar_occurrences": ["Learner Well-Being and Success"],
                     "outbound_links": [],
                     "snapshot_file": "pages/index.json",
+                },
+                {
+                    "old_live_url": LWS_ROOT_URL + "career-advising/",
+                    "final_url": LWS_ROOT_URL + "career-advising/",
+                    "http_status": 200,
+                    "legacy_title": "Career Advising",
+                    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising",
+                    "body_html": "<p>Career advising overview.</p>",
+                    "body_markdown": "Career advising overview.",
+                    "sidebar_occurrences": ["Career Advising"],
+                    "outbound_links": [],
+                    "snapshot_file": "pages/career-advising.json",
                 },
                 {
                     "old_live_url": LWS_ROOT_URL + "career-advising/phase-3/carms-documents/personal-letter/",
@@ -59,9 +71,9 @@ class TestStreamlinedReviewSheetV2(unittest.TestCase):
         }
         self.pages, self.tracker_rows = map_snapshot_to_content(self.snapshot)
 
-    def test_v2_workbook_structure_links_and_hierarchy(self):
+    def test_v2_workbook_6col_chevron_paths_and_clean_overview(self):
         with tempfile.TemporaryDirectory() as tmp:
-            out_path = Path(tmp) / "LWS_Layer1_Review_v2.xlsx"
+            out_path = Path(tmp) / "LWS_Layer1_Page_Mapping.xlsx"
             export_streamlined_review_xlsx(
                 self.tracker_rows,
                 out_path,
@@ -69,38 +81,47 @@ class TestStreamlinedReviewSheetV2(unittest.TestCase):
             )
             wb = openpyxl.load_workbook(out_path)
 
-            # Overview tab first, followed by per-legacy-section tabs; no Priority or Gap Check tabs
+            # Overview tab first, clean title (no "v2 Draft"), no Priority or Gap Check tabs
             self.assertEqual(wb.sheetnames[0], "Overview")
+            self.assertNotIn("v2", str(wb["Overview"]["A1"].value).lower())
+            self.assertNotIn("draft", str(wb["Overview"]["A1"].value).lower())
             self.assertIn("Career Advising", wb.sheetnames)
             self.assertIn("Financial Guidance", wb.sheetnames)
             self.assertIn("Homepage & Other", wb.sheetnames)
             self.assertFalse(any("Priority" in s for s in wb.sheetnames))
             self.assertFalse(any("Gap Check" in s for s in wb.sheetnames))
 
-            # Inspect Career Advising tab hierarchy & short clickable HYPERLINK formulas
+            # Inspect Career Advising tab: exactly 6 columns, chevron-separated clickable HYPERLINK paths
             ca_ws = wb["Career Advising"]
-            headers = [ca_ws.cell(1, c).value for c in range(1, 11)]
-            self.assertEqual(headers[0], "Current Section")
-            self.assertEqual(headers[1], "Current Folder / Sub-Section")
-            self.assertEqual(headers[2], "Current Page (Click for Live MUN)")
-            self.assertEqual(headers[3], "Proposed Theme")
-            self.assertEqual(headers[4], "Proposed Topic")
-            self.assertEqual(headers[5], "Proposed Draft Page (Click to Preview)")
-            self.assertEqual(headers[6], "Decision")
+            headers = [ca_ws.cell(1, c).value for c in range(1, 7)]
+            self.assertEqual(
+                headers,
+                [
+                    "Current Page (Click for Live MUN)",
+                    "Proposed New Location (Click to Preview)",
+                    "Decision",
+                    "Suggested New Location",
+                    "Reviewer Notes",
+                    "Page ID",
+                ],
+            )
+            self.assertIsNone(ca_ws.cell(1, 7).value)
 
-            # Verify Personal Letter row preserves Phase 3 > CaRMS Documents hierarchy & uses HYPERLINK()
+            # Row 2 should be the landing page first
+            self.assertIn("Career Advising (Landing Page)", str(ca_ws.cell(2, 1).value))
+            self.assertIn('"Career Development"', str(ca_ws.cell(2, 2).value))
+
+            # Personal Letter row omits redundant "Career Advising" prefix and preserves Phase 3 › CaRMS Documents › Personal Letter
             pl_row = None
             for r in range(2, ca_ws.max_row + 1):
-                val = str(ca_ws.cell(r, 3).value or "")
-                if "Personal Letter" in val:
+                if "Personal Letter" in str(ca_ws.cell(r, 1).value or ""):
                     pl_row = r
                     break
             self.assertIsNotNone(pl_row)
-            self.assertEqual(ca_ws.cell(pl_row, 1).value, "Career Advising")
-            self.assertEqual(ca_ws.cell(pl_row, 2).value, "Phase 3 > CaRMS Documents")
-            self.assertTrue(str(ca_ws.cell(pl_row, 3).value).startswith("=HYPERLINK("))
-            self.assertIn('"Personal Letter"', str(ca_ws.cell(pl_row, 3).value))
-            self.assertTrue(str(ca_ws.cell(pl_row, 6).value).startswith("=HYPERLINK("))
+            expected_cur = f"Phase 3{CHEVRON}CaRMS Documents{CHEVRON}Personal Letter"
+            expected_new = f"Career Development{CHEVRON}CaRMS{CHEVRON}Personal Letter"
+            self.assertIn(f'"{expected_cur}"', str(ca_ws.cell(pl_row, 1).value))
+            self.assertIn(f'"{expected_new}"', str(ca_ws.cell(pl_row, 2).value))
             self.assertGreaterEqual(len(ca_ws.data_validations.dataValidation), 1)
 
 
