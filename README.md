@@ -10,6 +10,7 @@ https://weldon-bonnell.github.io/lws-website-redesign/
 
 - **Structure Preview:** [LWS Draft Home](https://weldon-bonnell.github.io/lws-website-redesign/) · [Review Summary & 10 Priority Decisions (`P-01`–`P-10`)](https://weldon-bonnell.github.io/lws-website-redesign/_audit/)
 - **Dual-Link Review Tracker:** `data/site_map_tracker.csv` & `data/LWS_Layer1_Restructuring_Review.xlsx` (3 tabs, ready to upload to Google Sheets with clickable Old Live MUN URLs and New Draft URLs).
+- **Version Control & Hosting:** Version-controlled on GitHub (`main` branch, tagged cleanly per review gate: `v0.1` -> `v0.2` -> `v0.3` -> `v1.0` -> `v2.0`). Pushing to `main` automatically runs all unit/integration tests and redeploys GitHub Pages via `.github/workflows/deploy-pages.yml`. Internal planning documents in `/docs/` stay local-only via `.gitignore`.
 
 ## Quick Local Commands
 

@@ -35,3 +35,14 @@
   - **13/13** TDD unit & integration tests passing (`tests/test_layer1_5.py` + Layer 1 suite).
   - Live `dist/` audit (**51** HTML pages): **0** broken relative links, **0** broken `#acc-*`/`#sec-*`/`#gap-*` fragments, **0** nested `<details>`, **0** missing `noindex, nofollow` tags, **0** missing Layer 1.5 banners; idempotent re-run from synced `data/site_map_tracker.csv` confirmed.
 - **Next Gate:** Team Layer 1.5 review on `v0.2` preview & `site_map_tracker.csv` -> Gate 3 (Layer 3 Pre-Populated Theme Docs, `v0.3`).
+
+## 2026-12-17 — GitHub Version Control & Live Layer 1 (`v0.1`) GitHub Pages Hosting
+
+- **Reset Active Draft to Clean Layer 1 (`v0.1`) for Gate 1 Team Review:**
+  - Rebuilt clean `v0.1` baseline (`112` canonical pages in `/content/pages/`, `115` tracker rows in `data/site_map_tracker.csv` and `data/LWS_Layer1_Restructuring_Review.xlsx`, `113` HTML pages in `/dist/` with `.nojekyll` and `robots.txt`) using `--base-url https://weldon-bonnell.github.io/lws-website-redesign`.
+  - Kept all Layer 1.5 (`v0.2`) scripts and configs (`apply_layer1_5.py`, `audit_gaps.py`, `run_layer1_5_pipeline.py`, `layer1_5_config.json`, `marcomm_gap_checklist.json`, `tests/test_layer1_5.py`) committed in the repository so Gate 2 can be executed immediately after Layer 1 review closes.
+- **GitHub Repository & Automated Pages Deployment:**
+  - Initialized Git (`main`), tagged `v0.1`, and created public GitHub repository `https://github.com/weldon-bonnell/lws-website-redesign` (internal planning specs in `/docs/` kept local-only via `.gitignore`).
+  - Added `.github/workflows/deploy-pages.yml` to run all 13 automated tests, build `/dist/`, and deploy to GitHub Pages automatically on every push to `main`.
+  - Verified live GitHub Pages deployment (`HTTP 200`, `noindex, nofollow`, `LAYER 1 STRUCTURE PREVIEW` banner, and `robots.txt` `Disallow: /`) at `https://weldon-bonnell.github.io/lws-website-redesign/` and `/_audit/`.
+- **Current Status:** Active in **Phase 1 — Gate 1 (Layer 1 Review)**; colleagues reviewing live `v0.1` preview + Google Sheets workbook (`LWS_Layer1_Restructuring_Review.xlsx`).

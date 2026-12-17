@@ -1,19 +1,22 @@
 # AGENTS.md — LWS Website Redesign Project
 
 **Project:** Learner Well-Being and Success (LWS) Website Redesign — Faculty of Medicine, Memorial University of Newfoundland  
-**Primary Role of AI Assistant:** Technical Integrator, Information Architect, Prototype Builder, and Automated Deliverable Compiler.
+**Primary Role of AI Assistant:** Technical Integrator, Information Architect, Prototype Builder, and Automated Deliverable Compiler.  
+**Active Gate & Status:** **Phase 1 — Layer 1 (`v0.1`: Pure 1-to-1 Content Relocation)** is live for team review (Gate 1). Layer 1.5 (`v0.2`) right-sizing, redirect, and gap-audit tooling is built, verified, and ready to run once Layer 1 review closes.  
+**Version Control (GitHub):** `https://github.com/weldon-bonnell/lws-website-redesign` (`main` branch, tagged `v0.1`; `/docs/` kept local-only via `.gitignore`).  
+**Live Non-Live Draft Hosting (GitHub Pages):** `https://weldon-bonnell.github.io/lws-website-redesign/` (auto-tested and deployed from `/content/pages/` on push to `main` via `.github/workflows/deploy-pages.yml`; Review Summary at `/_audit/`).
 
 ---
 
-## 1. Authoritative Specification Library (`/docs/`)
+## 1. Authoritative Specification Library (`/docs/` — Local-Only, Gitignored)
 
 Always consult the specification documents in `/docs/` before making structural, visual, or workflow decisions. When conflicts arise, follow the **Master Specification (v1.6)** and **Team Process Plan (v1.3)** over older notes.
 
-1. **`docs/lws_website_master_spec.md`** — **Single Source of Truth:** T4 constraints, live FoM benchmark patterns (Admissions & Finance), mobile-first rules, "Click Over Long Scroll" principle, Audience Scope tagging, and merged 5-Theme / 19-Topic starting strawman.
-2. **`docs/lws_redesign_team_plan.md`** — **Two-Phase Gate-Driven Workflow:** Defines clear roles (Jill, Charlotte, Weldon, Collaboratively Assigned Theme Owners, Jacquelin) and execution gates—**Phase 1 MVP** (Layer 1 -> Layer 1.5 -> Layer 3 Pre-Populated Copy -> Automated `.docx` Handoff) followed by **Phase 2** (Layer 2 Visual & Banner Polish). Avoid hardcoding calendar dates.
-3. **`docs/lws_layer1_restructuring_map.md`** — **Merged Legacy-to-New Restructuring Strawman:** Maps all 10 legacy LWS sections (~80+ pages) into the merged MarComm + Charlotte strawman (including Level 3 *Physician Shadowing*, *Unmatched Student Resources*, *Well-Being Programs*, *LWS Resource Guide*, *List of Acronyms*, and *Travel Funding* under *Scholarships and Funding*), tracks `Audience Scope`, and lists the 10 Priority Decisions (`P-01`–`P-10`).
-4. **`docs/lws_layer2_visual_banner_and_page_spec.md`** — **Phase 2 Visual & Banner Spec:** Memorial brand palette (`#862633` Claret, Cool/Warm Greys), Avenir/Arial typography, 2× PNG asset specs (`4:1`, `5:1`, `12:5`), and per-page component stacks.
-5. **`docs/lws_t4_deliverable_blueprint.md`** — **Final Word (`.docx`) Deliverable Spec:** Heading-to-sidebar rules (4 levels max), Page Breaks, programmatic Courier `[FOR JACQUELIN: ...]` builder notes, single-source export architecture, and Launch Redirect Map.
+1. **`docs/lws_website_redesign_single_source_of_truth_master_specification.md`** — **Single Source of Truth:** T4 constraints, live FoM benchmark patterns (Admissions & Finance), mobile-first rules, "Click Over Long Scroll" principle, Audience Scope tagging, and merged 5-Theme / 19-Topic starting strawman.
+2. **`docs/lws_website_redesign_team_process_collaboration_plan.md`** — **Two-Phase Gate-Driven Workflow:** Defines clear roles (Jill, Charlotte, Weldon, Collaboratively Assigned Theme Owners, Jacquelin) and execution gates—**Phase 1 MVP** (Layer 1 -> Layer 1.5 -> Layer 3 Pre-Populated Copy -> Automated `.docx` Handoff) followed by **Phase 2** (Layer 2 Visual & Banner Polish). Avoid hardcoding calendar dates.
+3. **`docs/lws_website_redesign_layer_1_proposed_restructuring_map.md`** — **Merged Legacy-to-New Restructuring Strawman:** Maps all 10 legacy LWS sections (97 crawled internal pages + 6 external sidebar pointers + Homepage elements) into the merged MarComm + Charlotte strawman (including Level 3 *Physician Shadowing*, *Unmatched Student Resources*, *Well-Being Programs*, *LWS Resource Guide*, *List of Acronyms*, and *Travel Funding* under *Scholarships and Funding*), tracks `Audience Scope`, and lists the 10 Priority Decisions (`P-01`–`P-10`).
+4. **`docs/lws_website_redesign_layer_2_visual_system_programmatic_banner_spec_per_page_layout_blueprint.md`** — **Phase 2 Visual & Banner Spec:** Memorial brand palette (`#862633` Claret, Cool/Warm Greys), Avenir/Arial typography, 2× PNG asset specs (`4:1`, `5:1`, `12:5`), and per-page component stacks.
+5. **`docs/lws_website_t4_word_deliverable_blueprint_content_tracker.md`** — **Final Word (`.docx`) Deliverable Spec:** Heading-to-sidebar rules (4 levels max), Page Breaks, programmatic Courier `[FOR JACQUELIN: ...]` builder notes, single-source export architecture, and Launch Redirect Map.
 
 ---
 
@@ -48,4 +51,4 @@ Always consult the specification documents in `/docs/` before making structural,
 ## 4. Working Conventions
 
 * **Before Writing Code:** Always propose a clear plan first (file changes, scraper/builder logic, and verification steps) before generating or modifying files.
-* **Atomic, Reversible Edits:** Keep scripts modular and clean so git commits correspond cleanly to review gates (`v0.1`, `v0.2`, `v0.3`, `v1.0`, `v2.0`).
+* **Atomic, Reversible Edits & GitHub Version Control:** All project code, offline snapshots (`/legacy_snapshot/`), structured content (`/content/pages/`), and tracker data (`/data/`) are version-controlled on GitHub (`https://github.com/weldon-bonnell/lws-website-redesign`). Keep commits modular and tag review gates cleanly (`v0.1`, `v0.2`, `v0.3`, `v1.0`, `v2.0`). Pushing to `main` automatically runs tests and redeploys the live `noindex` preview on GitHub Pages (`https://weldon-bonnell.github.io/lws-website-redesign/`). Keep internal planning documents under `/docs/` local-only (gitignored).
