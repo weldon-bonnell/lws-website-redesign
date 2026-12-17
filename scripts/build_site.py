@@ -1,17 +1,18 @@
-"""MUN Faculty of Medicine Stratum-framed static HTML draft site builder (v0.1.1).
+"""MUN Faculty of Medicine Stratum-framed static HTML draft site builder (v0.1.2).
 
 Compiles /content/pages/ into a realistic, mobile-first, view-only HTML preview in /dist/
-replicating Memorial University Faculty of Medicine's official T4 Stratum frame
-(Blue-2727 palette, official masthead, 7-tab top nav bar, breadcrumbs, left sidebar,
-mobile sub-menu drawer, and institutional footer) while preserving all Phase 1 review
-guardrails:
+replicating Memorial University Faculty of Medicine's official T4 Stratum frame for a
+top-level unit (matching /medicine/admissions/ — Blue-2727 palette, official masthead,
+7-tab top nav bar, FoM Home > LWS breadcrumbs, authentic FoM left sidebar starting
+directly at the 5 LWS Themes, mobile sub-menu drawer, and institutional footer) while
+preserving all Phase 1 review guardrails:
 - <meta name="robots" content="noindex, nofollow"> + /dist/robots.txt
 - Persistent top banner: LAYER 1 STRUCTURE PREVIEW (or LAYER 1.5 RIGHT-SIZING PREVIEW)
-- Automatic MUN + LWS breadcrumbs (Levels 1-4)
+- Automatic MUN FoM + LWS breadcrumbs (Levels 1-4)
 - Authentic MUN left sidebar (#left-menu) + mobile drawer (#sub-menu), max 4 levels
 - 100% mobile-first in-page child navigation on every parent hub
 - Collapsible relocated page metadata box (Page ID, Legacy Breadcrumb, Audience Scope,
-  Priority Flag, and clickable link to the original live MUN page)
+  Priority Decision Flag, and clickable link to the original live MUN page)
 """
 
 from __future__ import annotations
@@ -225,18 +226,18 @@ LAYER1_CSS = """/* LWS Redesign Draft Preview — Scoped Overrides on MUN FoM St
   margin-bottom: 12px;
 }
 #content-body {
-  padding-top: 12px !important;
+  padding-top: 36px !important;
 }
 #content-body h1.page-title {
   font-family: var(--lws-font-heavy);
-  font-size: 38px;
-  line-height: 1.18;
-  letter-spacing: -0.5px;
-  margin: 0 0 14px;
+  font-size: 46px;
+  line-height: 1.15;
+  letter-spacing: -0.6px;
+  margin: 0 0 18px;
   color: var(--lws-fom-blue);
 }
 .working-alt-note {
-  margin: -6px 0 16px !important;
+  margin: -10px 0 16px !important;
   font-family: var(--lws-font-roman);
   font-size: 14px !important;
   line-height: 1.45 !important;
@@ -244,73 +245,63 @@ LAYER1_CSS = """/* LWS Redesign Draft Preview — Scoped Overrides on MUN FoM St
   font-style: italic;
 }
 
-/* Authentic MUN Left Sidebar (#left-menu) — up to 4 levels */
+/* Authentic MUN Faculty of Medicine Left Sidebar (#left-menu, matching Admissions) */
 #left-menu {
-  margin-top: 16px !important;
+  margin-top: 0 !important;
+  padding-top: 36px !important;
+  padding-bottom: 36px !important;
   padding-right: 12px;
+  border-top: none !important;
 }
-#left-menu > ul > li > span.currentbranch0 > a {
+#left-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+#left-menu > ul > li > a,
+#left-menu > ul > li > span > a {
   display: block;
-  font-family: var(--lws-font-heavy);
+  font-family: var(--lws-font-medium);
+  font-size: 18px;
+  line-height: 1.4;
+  color: #393939;
+  padding: 9px 0;
+  text-decoration: none;
+}
+#left-menu > ul > li ul.multilevel-linkul-0 {
+  padding: 2px 0 8px 20px !important;
+}
+#left-menu ul.multilevel-linkul-0 > li > a,
+#left-menu ul.multilevel-linkul-0 > li > span > a {
+  display: block;
+  font-family: var(--lws-font-medium);
   font-size: 16px;
-  color: #231f20;
-  padding: 0 0 10px;
-  margin-bottom: 8px;
-  border-bottom: 2px solid var(--lws-fom-blue);
-}
-#left-menu > ul > li > span.currentbranch0.active > a {
-  color: var(--lws-fom-blue);
-}
-#left-menu > ul > li > ul.multilevel-linkul-0 {
-  padding: 0 !important;
-}
-#left-menu ul.multilevel-linkul-0 li {
-  border-bottom: 1px solid #eceff3;
-}
-#left-menu ul.multilevel-linkul-0 li:last-child {
-  border-bottom: none;
-}
-#left-menu ul.multilevel-linkul-0 > li > a {
-  font-family: var(--lws-font-heavy);
-  font-size: 14px;
-  padding: 9px 6px;
-  line-height: 1.35;
+  line-height: 1.4;
+  color: #393939;
+  padding: 6px 0;
+  text-decoration: none;
 }
 #left-menu ul.multilevel-linkul-1 {
-  padding: 0 0 6px 14px !important;
-  border-left: 2px solid #e2e8f0;
-  margin-left: 6px;
-}
-#left-menu ul.multilevel-linkul-1 > li {
-  border-bottom: none;
+  padding: 2px 0 6px 20px !important;
 }
 #left-menu ul.multilevel-linkul-1 > li > a {
-  font-family: var(--lws-font-medium);
-  font-size: 13.5px;
-  padding: 6px 6px;
-  line-height: 1.35;
-}
-#left-menu ul.multilevel-linkul-2 {
-  padding: 0 0 4px 14px !important;
-  border-left: 2px solid #edf1f5;
-  margin-left: 6px;
-}
-#left-menu ul.multilevel-linkul-2 > li {
-  border-bottom: none;
-}
-#left-menu ul.multilevel-linkul-2 > li > a {
+  display: block;
   font-family: var(--lws-font-roman);
-  font-size: 13px;
-  color: var(--lws-text-muted);
-  padding: 5px 6px;
-  line-height: 1.35;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #4b5563;
+  padding: 5px 0;
+  text-decoration: none;
 }
+#left-menu a:hover {
+  color: var(--lws-fom-blue) !important;
+  text-decoration: none;
+}
+#left-menu li.active > a,
+#left-menu span.active > a,
 #left-menu a[aria-current="page"] {
   color: var(--lws-fom-blue) !important;
   font-family: var(--lws-font-heavy) !important;
-  background: #f0f6fe;
-  border-left: 3px solid var(--lws-fom-blue);
-  padding-left: 8px !important;
 }
 
 /* Collapsible Layer 1 Relocation Metadata Box */
@@ -812,8 +803,11 @@ details.l1-meta-bar:not([open]) .l1-meta-caret::before {
   #masthead-curtain {
     margin-top: 0 !important;
   }
+  #content-body {
+    padding-top: 16px !important;
+  }
   #content-body h1.page-title {
-    font-size: 30px;
+    font-size: 32px;
   }
 }
 
@@ -1059,11 +1053,11 @@ def _render_lws_nav_tree_ul(
     by_path: dict[str, dict[str, Any]],
     children_by_parent: dict[str, list[dict[str, Any]]],
 ) -> str:
-    """Build MUN T4 nested <ul> hierarchy (max 4 levels) shared by #left-menu and mobile #sub-menu."""
+    """Build MUN T4 nested <ul> hierarchy starting directly at the 5 LWS Themes (matching Admissions)."""
     current_page = by_path.get(current_path)
     active_paths = {p["new_draft_path"] for p in _ancestors_for_page(current_page, by_path)} if current_page else {"/"}
 
-    def render_branch(parent_path: str, depth_idx: int) -> str:
+    def render_branch(parent_path: str, ul_depth: int | None) -> str:
         kids = children_by_parent.get(parent_path, [])
         if not kids:
             return ""
@@ -1079,37 +1073,26 @@ def _render_lws_nav_tree_ul(
             aria_curr = ' aria-current="page"' if is_curr else ""
             label = html_lib.escape(child["title"])
 
-            # Always show Themes (L2) and Topics (L3) of active Theme; show L4 children of active Topic
+            # Match MUN Admissions: on Home show only top-level Themes; expand active Theme -> Topic -> Subpages
             show_children = False
-            if level == 2 and (is_branch or current_path == "/"):
-                show_children = True
-            elif level == 3 and is_branch:
+            if level in (2, 3) and is_branch:
                 show_children = True
 
-            sub_html = render_branch(c_path, depth_idx + 1) if show_children else ""
+            next_ul_depth = 0 if ul_depth is None else ul_depth + 1
+            sub_html = render_branch(c_path, next_ul_depth) if show_children else ""
             li_classes = [f"sidebar-level-{level}"]
             if is_curr:
                 li_classes.append("active")
             link_html = f'<a href="{html_lib.escape(href)}"{aria_curr}>{label}</a>'
-            if is_branch and sub_html:
-                span_cls = f"currentbranch{depth_idx + 1}" + (" active" if is_curr else "")
+            if is_branch and (sub_html or level in (2, 3)):
+                branch_depth = level - 2
+                span_cls = f"currentbranch{branch_depth}" + (" active" if is_curr else "")
                 link_html = f'<span class="{span_cls}">{link_html}</span>'
             items.append(f'<li class="{" ".join(li_classes)}">{link_html}{sub_html}</li>')
-        return f'<ul class="multilevel-linkul-{depth_idx}">' + "".join(items) + "</ul>"
+        ul_tag = "<ul>" if ul_depth is None else f'<ul class="multilevel-linkul-{ul_depth}">'
+        return ul_tag + "".join(items) + "</ul>"
 
-    home_href = _rel_href(current_path, "/")
-    home_curr = ' aria-current="page"' if current_path == "/" else ""
-    root_span_cls = "currentbranch0 active" if current_path == "/" else "currentbranch0"
-    return (
-        "<ul>"
-        "<li>"
-        f'<span class="{root_span_cls}">'
-        f'<a href="{html_lib.escape(home_href)}"{home_curr}>Learner Well-Being and Success</a>'
-        "</span>"
-        f"{render_branch('/', 0)}"
-        "</li>"
-        "</ul>"
-    )
+    return render_branch("/", None)
 
 
 def _render_sidebar(
@@ -1120,8 +1103,10 @@ def _render_sidebar(
     """Render authentic MUN desktop left sidebar (#left-menu) inside col-md-4 col-md-pull-8."""
     tree_html = _render_lws_nav_tree_ul(current_path, by_path, children_by_parent)
     return (
-        '<aside class="col-md-4 col-md-pull-8 hidden-sm hidden-xs" aria-label="LWS section">'
+        '<aside class="col-md-4 col-md-pull-8" aria-label="LWS section">'
+        '<div class="hidden-xs hidden-sm">'
         f'<nav id="left-menu" aria-label="LWS sidebar">{tree_html}</nav>'
+        "</div>"
         "</aside>"
     )
 
@@ -1130,13 +1115,12 @@ def _render_breadcrumbs(
     page: dict[str, Any],
     by_path: dict[str, dict[str, Any]],
 ) -> str:
-    """Render official MUN Faculty of Medicine ul.breadcrumb trail."""
+    """Render official MUN Faculty of Medicine top-level unit ul.breadcrumb trail (FoM Home > LWS > ...)."""
     ancestors = _ancestors_for_page(page, by_path)
     items: list[str] = [
         '<li><a href="https://www.mun.ca/medicine/">'
         '<span aria-hidden="true" class="glyphicon glyphicon-home"></span>'
         '<span class="sr-only">Faculty of Medicine Home</span></a></li>',
-        '<li><a href="https://www.mun.ca/medicine/administrative-departments/">Administrative Departments</a></li>',
     ]
     for idx, anc in enumerate(ancestors):
         title = html_lib.escape(
@@ -1172,9 +1156,9 @@ def _render_metadata_bar(page: dict[str, Any]) -> str:
     dup_paths = legacy.get("duplicate_menu_paths", [])
 
     prio_badge = (
-        f'<span class="meta-pill meta-pill-prio">Priority: {html_lib.escape(prio)}</span>'
+        f'<span class="meta-pill meta-pill-prio" title="Linked to one of the 10 Priority Structural Decisions (see Review Summary)">Priority Decision: {html_lib.escape(prio)}</span>'
         if prio and prio != "Low"
-        else '<span class="meta-pill">Priority: Low</span>'
+        else '<span class="meta-pill" title="Standard 1-to-1 relocation (not tied to a P-01 to P-10 structural decision)">Review Priority: Standard</span>'
     )
     old_link_html = (
         f'<a href="{html_lib.escape(old_url)}" target="_blank" rel="noopener">{html_lib.escape(old_url)}</a>'
@@ -1478,7 +1462,7 @@ def _render_mun_header() -> str:
               <li><a href="https://www.mun.ca/medicine/future-learners/">Future Learners</a></li>
               <li><a href="https://www.mun.ca/medicine/current-learners/">Current Learners</a></li>
               <li><a href="https://www.mun.ca/medicine/disciplines-and-divisions/">Disciplines and Divisions</a></li>
-              <li><span class="currentbranch0"><a href="https://www.mun.ca/medicine/administrative-departments/">Administrative Departments</a></span></li>
+              <li><a href="https://www.mun.ca/medicine/administrative-departments/">Administrative Departments</a></li>
               <li><a href="https://www.mun.ca/medicine/research/">Research</a></li>
               <li><a href="https://www.mun.ca/medicine/alumni/">Alumni</a></li>
             </ul>
@@ -1597,7 +1581,7 @@ def _render_html_shell(
         banner_sub = "(Non-live draft in MUN FoM frame)"
         audit_label = "Review Summary &amp; Priority Decisions (P-01–P-10)"
         title_suffix = "Faculty of Medicine | Memorial University (LWS Layer 1 Draft)"
-        footer_ver = "v0.1.1 · Phase 1, Layer 1"
+        footer_ver = "v0.1.2 · Phase 1, Layer 1"
 
     return f"""<!DOCTYPE html>
 <html lang="en-CA">
@@ -1917,7 +1901,6 @@ def _render_audit_page(
         '<li><a href="https://www.mun.ca/medicine/">'
         '<span aria-hidden="true" class="glyphicon glyphicon-home"></span>'
         '<span class="sr-only">Faculty of Medicine Home</span></a></li>'
-        '<li><a href="https://www.mun.ca/medicine/administrative-departments/">Administrative Departments</a></li>'
         f'<li><a href="{html_lib.escape(_rel_href(audit_path, "/"))}">Learner Well-Being and Success</a></li>'
         '<li aria-current="page">Review &amp; Audit Summary</li>'
         "</ul></nav></div></div>"

@@ -180,32 +180,57 @@ class TestTrackerAndBuild(unittest.TestCase):
             self.assertTrue(any("mun.ca/appinclude/stratum/css/bottom.css" in h for h in css_hrefs))
             self.assertTrue(any("medicine/facultyof/resources/css/site.css" in h for h in css_hrefs))
 
-            # Masthead, Faculty of Medicine banner, 7-tab top nav with Administrative Departments active
+            # Masthead, Faculty of Medicine banner, 7-tab top nav (none highlighted, matching top-level FoM unit like Admissions)
             self.assertIsNotNone(hsoup.find(id="masthead"))
             site_title = hsoup.find(id="site-title-desktop")
             self.assertIsNotNone(site_title)
             self.assertIn("Faculty of Medicine", site_title.get_text(" ", strip=True))
             top_items = hsoup.select("#top-menu > ul > li")
             self.assertEqual(len(top_items), 7)
-            active_tab = hsoup.select_one("#top-menu > ul > li > span.currentbranch0 > a")
-            self.assertIsNotNone(active_tab)
-            self.assertEqual(active_tab.get_text(" ", strip=True), "Administrative Departments")
+            self.assertIsNone(
+                hsoup.select_one("#top-menu .currentbranch0, #top-menu li.active"),
+                "Top-level FoM unit (like Admissions) must not highlight Administrative Departments",
+            )
             for a in hsoup.select("#top-menu a[href], #masthead a[href], footer#footer a[href]"):
                 self.assertTrue(
                     a["href"].startswith(("https://", "http://", "mailto:", "#")),
                     f"MUN global chrome link must be absolute, got {a['href']!r}",
                 )
 
-            # MUN breadcrumbs include Faculty of Medicine home icon + Administrative Departments + LWS
+            # MUN breadcrumbs start directly at FoM Home -> Learner Well-Being and Success (no Administrative Departments)
             bc_items = [li.get_text(" ", strip=True) for li in hsoup.select("ul.breadcrumb > li")]
-            self.assertIn("Administrative Departments", bc_items)
-            self.assertIn("Learner Well-Being and Success", bc_items)
+            self.assertNotIn("Administrative Departments", bc_items)
+            self.assertEqual(bc_items[1], "Learner Well-Being and Success")
             self.assertEqual(bc_items[-1], "Housing")
 
-            # MUN left sidebar + mobile sub-menu + footer
+            # MUN left sidebar starts directly with the 5 LWS Themes (no LWS office name wrapper at top level)
+            top_sidebar_links = [
+                a.get_text(" ", strip=True)
+                for a in hsoup.select("#left-menu > ul > li > a, #left-menu > ul > li > span > a")
+            ]
+            self.assertEqual(
+                top_sidebar_links,
+                [
+                    "Community",
+                    "Academics and Well-Being",
+                    "Career Development",
+                    "Finances and Funding",
+                    "About",
+                ],
+            )
+            self.assertNotIn("Learner Well-Being and Success", top_sidebar_links)
+            # Active branch on Housing expands Community -> Get Ready for Med School -> Housing
             self.assertIsNotNone(hsoup.select_one("#left-menu span.currentbranch0"))
+            self.assertIsNotNone(hsoup.select_one("#left-menu a[aria-current='page']"))
             self.assertIsNotNone(hsoup.find(id="sub-menu"))
             self.assertIsNotNone(hsoup.find("footer", id="footer"))
+
+            # On LWS Home, left sidebar shows only the 5 top-level Themes (matching MUN Admissions home)
+            home_soup = BeautifulSoup((dist_dir / "index.html").read_text(encoding="utf-8"), "html.parser")
+            self.assertEqual(len(home_soup.select("#left-menu ul ul")), 0)
+            home_bc = [li.get_text(" ", strip=True) for li in home_soup.select("ul.breadcrumb > li")]
+            self.assertEqual(home_bc[-1], "Learner Well-Being and Success")
+            self.assertNotIn("Administrative Departments", home_bc)
 
             # Check mobile-first in-page child navigation on parent hub
             get_ready_html = dist_dir / "community/get-ready-for-med-school/index.html"

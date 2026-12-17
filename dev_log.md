@@ -59,3 +59,17 @@
   - Full `dist/` audit across all **113** built HTML pages: **0** broken relative links, **0** missing `noindex, nofollow` tags, **0** nested `<details>`, **0** root-relative `/medicine/` links.
   - Browser visual QA verified desktop (`1280×900`) and mobile (`390×844`) viewports — caught and resolved mobile `#menu` absolute-positioning overlap with `.preview-banner` / `#site-title-mobile` so all header layers stack cleanly with zero overlap or horizontal overflow.
 - **Deployment:** Pushed to GitHub `main` (`v0.1.1`), triggering automatic GitHub Pages deployment at `https://weldon-bonnell.github.io/lws-website-redesign/`.
+
+## 2026-12-17 — Top-Level FoM Placement & Admissions-Style Sidebar (`v0.1.2`)
+
+- **Top-Level Faculty of Medicine Unit Pattern (matching `/medicine/admissions/`):**
+  - Removed the active highlight on `Administrative Departments` in `#top-menu` so all 7 Faculty of Medicine tabs remain uniform blue, matching how top-level FoM folders like Admissions appear.
+  - Updated `ul.breadcrumb` on all 113 pages (including `/_audit/`) to start directly at Faculty of Medicine Home (`🏠`) → `Learner Well-Being and Success` → `[Theme]` → `[Topic]` → `[Subpage]` (removing `Administrative Departments`).
+  - Removed `Learner Well-Being and Success` from the top level of `#left-menu` and `#sub-menu` so navigation starts directly with the **5 LWS Themes** (`Community`, `Academics and Well-Being`, `Career Development`, `Finances and Funding`, `About`), collapsed to the 5 Themes on LWS Home and expanding the active Theme → Topic → Subpage branch as you navigate.
+- **Authentic MUN Faculty of Medicine Sidebar Styling:**
+  - Replaced boxed/bordered sidebar styling with Memorial's native Faculty of Medicine `#left-menu` aesthetic (clean 18px Avenir Medium top-level links, 16px/15px nested links with 20px indentation, bold `#307fe2` active highlight, aligned flush with `h1.page-title`).
+  - Clarified metadata priority pills (`Priority Decision: P-01`–`P-10` vs. `Review Priority: Standard`).
+- **Verification & Deployment:**
+  - **13/13** automated tests passing (updated `tests/test_tracker_and_build.py` to assert top-level FoM breadcrumbs, non-highlighted `Administrative Departments`, and 5-Theme top-level sidebar).
+  - Browser visual QA confirmed exact H1/sidebar baseline alignment (`y: 310.34px`), 20px nested indentation, and clean collapsed metadata pill on desktop.
+  - Committed and tagged `v0.1.2` on `main`, auto-deploying to `https://weldon-bonnell.github.io/lws-website-redesign/`.
