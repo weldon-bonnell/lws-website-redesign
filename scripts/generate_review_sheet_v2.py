@@ -321,8 +321,8 @@ def export_streamlined_review_xlsx(
         # Auto-size Columns A & B to fit the longest chevron path on one clean line (no wrapping)
         max_cur_len = max([len(sec_headers[0][0])] + [len(e["current_label"]) for e in entries])
         max_new_len = max([len(sec_headers[1][0])] + [len(e["proposed_label"]) for e in entries])
-        ws.column_dimensions["A"].width = max(34, min(115, int(max_cur_len * 1.08) + 4))
-        ws.column_dimensions["B"].width = max(38, min(125, int(max_new_len * 1.08) + 4))
+        ws.column_dimensions["A"].width = max(30, min(95, int(max_cur_len * 1.02) + 2))
+        ws.column_dimensions["B"].width = max(34, min(105, int(max_new_len * 1.02) + 2))
 
         for r_idx, entry in enumerate(entries, start=2):
             row_fill = ZEBRA_FILL if r_idx % 2 == 1 else WHITE_FILL
