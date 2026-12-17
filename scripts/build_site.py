@@ -1146,20 +1146,11 @@ def _render_metadata_bar(page: dict[str, Any]) -> str:
     legacy = page.get("legacy", {})
     meta = page.get("metadata", {})
     page_id = html_lib.escape(page["page_id"])
-    scope = html_lib.escape(meta.get("audience_scope", "General"))
-    scope_note = meta.get("audience_note", "")
-    scope_label = f"{scope} ({html_lib.escape(scope_note)})" if scope_note else scope
-    prio = meta.get("priority_flag", "Low")
     status = html_lib.escape(meta.get("layer1_status", "Relocated 1-to-1"))
     old_url = legacy.get("old_live_url", "")
     legacy_bc = html_lib.escape(legacy.get("legacy_breadcrumb", ""))
     dup_paths = legacy.get("duplicate_menu_paths", [])
 
-    prio_badge = (
-        f'<span class="meta-pill meta-pill-prio" title="Linked to one of the 10 Priority Structural Decisions (see Review Summary)">Priority Decision: {html_lib.escape(prio)}</span>'
-        if prio and prio != "Low"
-        else '<span class="meta-pill" title="Standard 1-to-1 relocation (not tied to a P-01 to P-10 structural decision)">Review Priority: Standard</span>'
-    )
     old_link_html = (
         f'<a href="{html_lib.escape(old_url)}" target="_blank" rel="noopener">{html_lib.escape(old_url)}</a>'
         if old_url
@@ -1178,8 +1169,6 @@ def _render_metadata_bar(page: dict[str, Any]) -> str:
         "<summary>"
         '<span class="l1-meta-toggle-label">Review Metadata</span>'
         f'<span class="meta-pill meta-pill-id">{page_id}</span>'
-        f'<span class="meta-pill meta-pill-scope">{scope_label}</span>'
-        f"{prio_badge}"
         '<span class="l1-meta-caret" aria-hidden="true"></span>'
         "</summary>"
         '<div class="l1-meta-body">'
@@ -1581,7 +1570,7 @@ def _render_html_shell(
         banner_sub = "(Non-live draft in MUN FoM frame)"
         audit_label = "Review Summary &amp; Priority Decisions (P-01–P-10)"
         title_suffix = "Faculty of Medicine | Memorial University (LWS Layer 1 Draft)"
-        footer_ver = "v0.1.2 · Phase 1, Layer 1"
+        footer_ver = "v0.1.3 · Phase 1, Layer 1"
 
     return f"""<!DOCTYPE html>
 <html lang="en-CA">

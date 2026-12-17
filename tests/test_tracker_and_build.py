@@ -152,7 +152,7 @@ class TestTrackerAndBuild(unittest.TestCase):
                         f"Broken internal link {href!r} on {html_file.relative_to(dist_dir)}",
                     )
 
-            # Check collapsible relocated page metadata bar on Housing
+            # Check collapsible relocated page metadata bar on Housing (no priority or audience pills)
             housing_html = dist_dir / "community/get-ready-for-med-school/housing/index.html"
             self.assertTrue(housing_html.exists())
             hsoup = BeautifulSoup(housing_html.read_text(encoding="utf-8"), "html.parser")
@@ -161,9 +161,10 @@ class TestTrackerAndBuild(unittest.TestCase):
             self.assertFalse(meta_bar.has_attr("open"), "Metadata box should be collapsed by default")
             summary = meta_bar.find("summary")
             self.assertIsNotNone(summary)
-            self.assertIn("P-05", summary.get_text(" ", strip=True))
+            self.assertIsNone(meta_bar.select_one(".meta-pill-scope"), "Audience scope pill must be omitted")
+            self.assertIsNone(meta_bar.select_one(".meta-pill-prio"), "Priority pill must be omitted")
+            self.assertNotIn("Priority", summary.get_text(" ", strip=True))
             meta_text = meta_bar.get_text(" ", strip=True)
-            self.assertIn("P-05", meta_text)
             self.assertIn("Financial Guidance > Housing", meta_text)
             self.assertIsNotNone(meta_bar.find("a", href=LWS_ROOT_URL + "financial-guidance/housing/"))
 

@@ -73,3 +73,9 @@
   - **13/13** automated tests passing (updated `tests/test_tracker_and_build.py` to assert top-level FoM breadcrumbs, non-highlighted `Administrative Departments`, and 5-Theme top-level sidebar).
   - Browser visual QA confirmed exact H1/sidebar baseline alignment (`y: 310.34px`), 20px nested indentation, and clean collapsed metadata pill on desktop.
   - Committed and tagged `v0.1.2` on `main`, auto-deploying to `https://weldon-bonnell.github.io/lws-website-redesign/`.
+
+## 2026-12-17 — Simplified Collapsible Metadata Header (`v0.1.3`)
+
+- **Metadata Bar Cleanup (`scripts/build_site.py`):**
+  - Removed the Priority Decision pill and Audience Scope blue pill from the page-top collapsible `details.l1-meta-bar` summary (leaving just `Review Metadata`, `Page ID`, and `Show details +`), while retaining full Priority and Audience Scope metadata in `data/site_map_tracker.csv`, the Google Sheet review workbook, and `/_audit/`.
+  - Updated `tests/test_tracker_and_build.py` (**13/13** passing) and pushed `v0.1.3` to GitHub `main` for automated Pages deployment.
