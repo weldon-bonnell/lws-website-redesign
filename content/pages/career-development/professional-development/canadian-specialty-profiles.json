@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-042",
+  "title": "Canadian Specialty Profiles",
+  "slug": "canadian-specialty-profiles",
+  "new_draft_path": "/career-development/professional-development/canadian-specialty-profiles/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/professional-development/",
+  "nav_order": 111,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Professional Development",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Canadian Specialty Profiles",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 2 > Canadian Specialty Profiles",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/canadian-specialty-profiles/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__phase-2__canadian-specialty-profiles.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Career Advising -> Phase 2",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Combine into Phase 2 / Exploration subpage or accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p>The <a href=\"https://www.cma.ca/canadian-specialty-profiles\">Canadian Specialty Profiles</a> provide descriptions of various specialties available in Canada. They were prepared by the Canadian Medical Association (CMA) in collaboration with Dr. June Harris of Memorial University of Newfoundland.</p>\n<p>Profiles are available for family medicine and 38 of the 93 Royal College certified specialties, subspecialties, specialty programs and areas of focused competence.</p>\n<p>The Profiles provide a description and information on:</p>\n<ul>\n<li>practice environment</li>\n<li>time allocations</li>\n<li>expected income</li>\n<li>professional satisfaction</li>\n</ul>\n<p>This information may be used, in conjunction with other resources, to help medical learners decide which specialty may be of interest to them.</p>\n</div>"
+    }
+  ]
+}

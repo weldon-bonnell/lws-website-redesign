@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-018",
+  "title": "Well-Being Programs",
+  "slug": "well-being-programs",
+  "new_draft_path": "/community/well-being-programs/",
+  "sidebar_level": 3,
+  "parent_path": "/community/",
+  "nav_order": 4,
+  "proposed_theme": "Community",
+  "proposed_topic": "Well-Being Programs",
+  "working_alt": "",
+  "is_hub": true,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Well-Being Initiatives",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Well-Being Initiatives",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/well-being__well-being-initiatives.json"
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Student Life -> Well-Being Programs (L3)",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep as Level 3 Topic Hub under Theme 1"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><span style=\"font-weight: 400;\">Learner Well-Being and Success proactively enhances learner well-being through education and facilitation of well-being initiatives. <br/></span></p>\n<ul>\n<li style=\"font-weight: 400;\"><a href=\"/community/well-being-programs/the-gathering-rounds/\">The Gathering Rounds</a><span style=\"font-weight: 400;\"> </span></li>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\"><a href=\"/community/well-being-programs/on-being-human/\">On Being Human</a></span></li>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\"><a href=\"/community/well-being-programs/mug-up-podcast/\">Mug Up Podcast</a> </span></li>\n<li style=\"font-weight: 400;\"><a href=\"/community/well-being-programs/well-being-enthusiast-program/\">Well-Being Enthusiast</a><span style=\"font-weight: 400;\"> </span></li>\n</ul>\n</div>"
+    }
+  ]
+}

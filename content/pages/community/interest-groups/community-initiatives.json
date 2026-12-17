@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-015",
+  "title": "Community Initiatives",
+  "slug": "community-initiatives",
+  "new_draft_path": "/community/interest-groups/community-initiatives/",
+  "sidebar_level": 4,
+  "parent_path": "/community/interest-groups/",
+  "nav_order": 155,
+  "proposed_theme": "Community",
+  "proposed_topic": "Interest Groups",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Community Initiatives",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Interest Groups > Community Initiatives",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/community-initiatives/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/interest-groups__community-initiatives.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL & PEI (UGME)",
+    "charlotte_master_ref": "Interest Groups -> Initiatives",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into Student Initiatives accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<h4> </h4>\n<h4><span style=\"text-decoration: underline;\"><strong><a href=\"https://beyondthesurface-mun.my.canva.site/\">Beyond the Surface</a></strong></span></h4>\n<p>Beyond the Surface is a student-led initiative created by second-year medical learners Josheil Boparai and Jessica Canning, in partnership with the EDI Committee. Developed in response to gaps in medical education, the project brings much-needed attention to how health conditions—such as menopause, heart disease, and other common diagnoses—can present differently across ethnicities, sexes, and diverse demographic groups.By offering resources and conversations that highlight these variations, Beyond the Surface supports medical students in developing stronger cultural competence and a deeper understanding of health equity. The initiative aims to equip future physicians with the knowledge needed to provide informed, inclusive, and compassionate care to the diverse communities they will serve</p>\n<h4><span style=\"text-decoration: underline;\"><strong><a href=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Gateway Webpage.pdf\">Gateway</a></strong></span></h4>\n<p>Gateway is a student-run and faculty-led initiative that aims to provide first and second-year medical students with real-world clinical experiences in refugee and newcomer health. Students gain practical skills in navigating medical communication alongside interpreters and addressing newcomer health needs in a culturally sensitive and trauma-informed manner.</p>\n</div>"
+    }
+  ]
+}

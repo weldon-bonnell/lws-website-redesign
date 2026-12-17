@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-075",
+  "title": "Contact",
+  "slug": "contact",
+  "new_draft_path": "/career-development/physician-shadowing/contact/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/physician-shadowing/",
+  "nav_order": 131,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Physician Shadowing",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Contact",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Physician Shadowing > Contact",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/contact/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__physician-shadowing__contact.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Physician Shadowing",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into Physician Shadowing contacts or link About -> Contact"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p>Please do not hesitate to contact us via phone or email if you have any questions or concerns about our Physician Shadowing Program. </p>\n<p><strong>Office of Learner Well-Being and Success: </strong><br/>T: 709 864 6333 (or toll-free 1 877 794 9740)<br/>F: 709 864 6360<br/>E: <a href=\"mailto:lws@mun.ca\">lws@mun.ca</a></p>\n<p><strong>Career Advising: </strong><br/>Dr. Heather Flynn<br/>Dr. Rebecca King<br/>Dr. Heather Power<br/>Dr. Kaylee Murphy<br/>Dr. Paula slaney UC, Eastern Zone</p>\n<p><strong><a href=\"mailto:medadvising@mun.ca\">Email</a></strong><br/> </p>\n<p><strong>Senior Learner Shadowing Coordinator</strong> <br/>NL Campus: Tori Carter (<a href=\"mailto:tbcarter@mun.ca\">tbcarter@mun.ca</a>) <br/>PEI Campus: Muhammed Nogri (<a href=\"mailto:manaqvi@mun.ca\">manaqvi@mun.ca</a>)</p>\n<p><strong>Junior Learner Shadowing Coordinator<br/></strong>NL Campus: Devyb Hogg (<a href=\"mailto:dthogg@mun.ca\">dthogg@mun.ca</a>)<br/>PEI Campus: Ary Agrawal (<a href=\"mailto:aryaa@mun.ca\">aryaa@mun.ca</a>)</p>\n</div>"
+    }
+  ]
+}

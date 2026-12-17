@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-102",
+  "title": "PEI Campus",
+  "slug": "pei-campus",
+  "new_draft_path": "/about/mission/pei-campus/",
+  "sidebar_level": 4,
+  "parent_path": "/about/mission/",
+  "nav_order": 101,
+  "proposed_theme": "About",
+  "proposed_topic": "Mission",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "PEI Campus",
+    "legacy_breadcrumb": "Learner Well-Being and Success > About Us > PEI Campus",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/pei-campus/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/about-us__pei-campus.json"
+  },
+  "metadata": {
+    "audience_scope": "PEI",
+    "audience_note": "",
+    "charlotte_master_ref": "Distributed across PEI boxes",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "P-04",
+    "layer1_5_candidate_note": "Evaluate: Keep dedicated PEI Level 4 subpage vs. distribute across Topics"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div>\n\n<img alt=\"Sarah Hannah\" height=\"229\" src=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/pei-campus/HANNAH, Sarah headshot-160x229.jpg\" style=\"float:right;\" width=\"160\"/>\n<div class=\"profile-intro\">\n<span style=\"font-family:'Avenir LT W01 65 Medium', sans-serif;font-size:1.5em\"><strong>Sarah Hannah</strong></span>\n<br/>Manager\n\n        \r\n\r\n</div>\n<div class=\"profile-body\">\n</div>\n<div class=\"profile-contact\">\r\n\r\n\r\nE: peiLWSmanager@mun.ca | \r\n\r\n\r\n  <div class=\"profile-websites\" style=\"margin-top:7px;\">\n</div>\n</div>\n</div>\n<hr style=\"clear:right;\"/><div>\n\n<img alt=\"Jessica Bard\" height=\"229\" src=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/pei-campus/BARD Jessica headshot (003)-160x229.jpg\" style=\"float:right;\" width=\"160\"/>\n<div class=\"profile-intro\">\n<span style=\"font-family:'Avenir LT W01 65 Medium', sans-serif;font-size:1.5em\"><strong>Jessica Bard</strong></span>\n<br/>Events Coordinator\n\n                \r\n\r\n</div>\n<div class=\"profile-body\">\n</div>\n<div class=\"profile-contact\">\r\n\r\n\r\nE: peiLWSevents@mun.ca | \r\n\r\n\r\n  <div class=\"profile-websites\" style=\"margin-top:7px;\">\n</div>\n</div>\n</div>\n<hr style=\"clear:right;\"/><div>\n\n<img alt=\"Rebecca Scott\" height=\"229\" src=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/pei-campus/SCOTT, Rebecca headshot-160x229.png\" style=\"float:right;\" width=\"160\"/>\n<div class=\"profile-intro\">\n<span style=\"font-family:'Avenir LT W01 65 Medium', sans-serif;font-size:1.5em\"><strong>Rebecca Scott</strong></span>\n<br/>Administrative Assistant\n\n                \r\n\r\n</div>\n<div class=\"profile-body\">\n</div>\n<div class=\"profile-contact\">\r\n\r\n\r\nE: peiLWSassistant@mun.ca | \r\n\r\n\r\n  <div class=\"profile-websites\" style=\"margin-top:7px;\">\n</div>\n</div>\n</div>\n<hr style=\"clear:right;\"/><div>\n\n<img alt=\"Shelby McCarron\" height=\"229\" src=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/pei-campus/shelbyy-160x229.jpg\" style=\"float:right;\" width=\"160\"/>\n<div class=\"profile-intro\">\n<span style=\"font-family:'Avenir LT W01 65 Medium', sans-serif;font-size:1.5em\"><strong>Shelby McCarron</strong></span>\n<br/>LWS Consultant PEI\n\r\n\r\n</div>\n<div class=\"profile-body\">\n</div>\n<div class=\"profile-contact\">\r\n\r\n\r\nE: peiLWSconsultant@mun.ca | \r\n\r\n\r\n  <div class=\"profile-websites\" style=\"margin-top:7px;\">\n</div>\n</div>\n</div>\n<hr style=\"clear:right;\"/>"
+    }
+  ]
+}

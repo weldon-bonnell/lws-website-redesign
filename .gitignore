@@ -1,0 +1,21 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# macOS, iCloud conflict copies & IDE
+.DS_Store
+.vscode/
+.idea/
+* 2.json
+* 3.json
+
+# Internal planning docs (kept local-only)
+docs/
+
+# Generated static preview (built automatically by GitHub Actions for Pages)
+dist/
+
+# Logs
+logs/

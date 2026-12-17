@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-019",
+  "title": "Mug Up Podcast",
+  "slug": "mug-up-podcast",
+  "new_draft_path": "/community/well-being-programs/mug-up-podcast/",
+  "sidebar_level": 4,
+  "parent_path": "/community/well-being-programs/",
+  "nav_order": 178,
+  "proposed_theme": "Community",
+  "proposed_topic": "Well-Being Programs",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Mug Up Podcast",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Well-Being Initiatives > Mug Up Podcast",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/mug-up-podcast/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/well-being__well-being-initiatives__mug-up-podcast.json"
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Well-Being Programs",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into (+) Accordion on Well-Being Programs (+ cross-link Interest Groups)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><span style=\"font-weight: 400;\">This podcast is a learner-led initiative supported by Learner Well-being and Success. Grab a cup of your favorite beverage and listen to healthcare professionals and learners talk about well-being. </span></p>\n<p><span style=\"font-weight: 400;\">Click one of the links below to listen to our podcasts:</span></p>\n<p><a href=\"https://www.spreaker.com/show/the-mug-up\"><span style=\"font-weight: 400;\">The Mug Up (spreaker.com)</span></a></p>\n<p><a href=\"https://podcasters.spotify.com/dash/podcast/5rMxq1YSA9kMnDrMDV6Z5W/overview\"><span style=\"font-weight: 400;\">The Mug Up (spotify.com)</span></a></p>\n</div>"
+    }
+  ]
+}

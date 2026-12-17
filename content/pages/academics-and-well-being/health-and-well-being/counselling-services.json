@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-032",
+  "title": "Counselling Services",
+  "slug": "counselling-services",
+  "new_draft_path": "/academics-and-well-being/health-and-well-being/counselling-services/",
+  "sidebar_level": 4,
+  "parent_path": "/academics-and-well-being/health-and-well-being/",
+  "nav_order": 174,
+  "proposed_theme": "Academics and Well-Being",
+  "proposed_topic": "Health and Well-Being",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Counselling Services",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Counselling Services",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/counselling-services/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/well-being__counselling-services.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "Health and Well-Being -> Counselling",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Organize cleanly with NL / PEI / Resident static headings or accordions (no Level 5 nesting)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><span style=\"font-weight: 400;\">Free short-term counselling is available for registered undergraduate and postgraduate learners through the </span><a href=\"https://www.mun.ca/studentwellness/\"><span style=\"font-weight: 400;\">Student Wellness and Counselling Centre </span></a><span style=\"font-weight: 400;\">(SWCC), located on the Memorial University St. John’s campus, or through the Newfoundland and Labrador Medical Association’s (NLMA) </span><a href=\"https://nlma.nl.ca/physician-wellness/physician-health-program/\"><span style=\"font-weight: 400;\">Physician and Family Assistance Program</span></a><span style=\"font-weight: 400;\">. </span></p>\n<p><span style=\"font-weight: 400;\">Postgraduate learners can also access counselling through the </span><a href=\"https://www.easternhealth.ca/employees-and-physicians/ohs-efap/efap/\"><span style=\"font-weight: 400;\">Employee Family Assistance Program provided</span></a><span style=\"font-weight: 400;\"> by Newfoundland and Labrador Health Services. </span></p>\n<p><strong>For Memorial University undergraduate learners in PEI</strong><span style=\"font-weight: 400;\"><br/></span></p>\n<p><a href=\"https://www.princeedwardisland.ca/en/information/health-pei/mental-health-and-addictions-open-access-counselling\">Mental health clinics information</a></p>\n<hr/>\n<p><strong>UPEI Counselling Services:</strong></p>\n<p>All registered students at UPEI can access counselling services.<br/> Our counsellors will be happy to meet with students with any issues that are getting in the way of the university experience they want to have.</p>\n<p>We offer confidential, short term help to students dealing with personal, relational or mental health concerns.</p>\n<p><a href=\"https://www.upei.ca/student-affairs/counselling\">UPEI counselling services</a></p>\n<p><strong>Mental Health Support available through UPEI Student Union Student Wellness</strong> </p>\n<p>Student Wellness provides students with free, confidential access to a professional counsellor any time, anywhere, via phone or internet.  </p>\n<p>1-833-549-3281 <a href=\"http://studentbenefits.ca/studentwellness\">ca/studentwellness</a></p>\n<p><strong>UPEI Campus Peer Support</strong> is here for you (talk about what you are going through with someone who has been there before):<br/> January drop in hours are: Mondays and Wednesdays 6-9 PM; Thursdays 1-4 PM.</p>\n<p> </p>\n</div>"
+    }
+  ]
+}

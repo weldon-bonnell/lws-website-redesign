@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-110",
+  "title": "Contact Us",
+  "slug": "new-learners-contact-us",
+  "new_draft_path": "/about/contact/new-learners-contact-us/",
+  "sidebar_level": 4,
+  "parent_path": "/about/contact/",
+  "nav_order": 159,
+  "proposed_theme": "About",
+  "proposed_topic": "Contact",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Contact Us",
+    "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Contact Us",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/contact-us/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/new-learners__contact-us.json"
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Duplicate Contact",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Retire duplicate contact page (Say It Once)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><strong>OFFICE OF LEARNER WELL-BEING AND SUCCESS <br/>FACULTY OF MEDICINE<br/></strong>39 Clinch Crescent, Room M2M115 <br/>St. John's, NL, A1B 3V6<br/>T: 709 864 6333<br/>T: 1 (877) 794 9740 (toll-free anywhere in Canada)<br/>F: 709 864 6360<br/><a href=\"mailto:lws@mun.ca\">lws@mun.ca</a><br/><a href=\"https://www.mun.ca/medicine/\">www.mun.ca/medicine</a><br/> <br/><strong>Stay Up To Date</strong><br/> Want the latest information? Follow us on:</p>\n<p><a href=\"https://www.facebook.com/munmedLWS\">https://www.facebook.com/munmedLWS</a></p>\n<p><a href=\"https://www.instagram.com/munmed.lws/\">https://www.instagram.com/munmed.lws/</a> </p>\n<p> </p>\n</div>"
+    }
+  ]
+}

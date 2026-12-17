@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-017",
+  "title": "Monte Carlo",
+  "slug": "monte-carlo",
+  "new_draft_path": "/community/interest-groups/monte-carlo/",
+  "sidebar_level": 4,
+  "parent_path": "/community/interest-groups/",
+  "nav_order": 157,
+  "proposed_theme": "Community",
+  "proposed_topic": "Interest Groups",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Monte Carlo",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Interest Groups > Monte Carlo",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/monte-carlo/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/interest-groups__monte-carlo.json"
+  },
+  "metadata": {
+    "audience_scope": "NL",
+    "audience_note": "",
+    "charlotte_master_ref": "Interest Groups -> Initiatives",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into Student Initiatives accordion + cross-link Events"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<h3> Monte Carlo Charity Gala</h3>\n<p> </p>\n<h5>Event Date: November 28, 2026<br/>Event Location: Delta Hotel </h5>\n<p>More infomration found here: <a href=\"https://www.instagram.com/mc_charitygala/?hl=en\">https://www.instagram.com/mc_charitygala/?hl=en</a><br/><br/></p>\n</div>"
+    }
+  ]
+}

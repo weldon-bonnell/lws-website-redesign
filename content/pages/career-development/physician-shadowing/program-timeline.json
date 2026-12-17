@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-079",
+  "title": "Program Timeline",
+  "slug": "program-timeline",
+  "new_draft_path": "/career-development/physician-shadowing/program-timeline/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/physician-shadowing/",
+  "nav_order": 135,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Physician Shadowing",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Program Timeline",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Physician Shadowing > Program Timeline",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/program-timeline/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__physician-shadowing__program-timeline.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Physician Shadowing",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep as Level 4 subpage or fold into Physician Shadowing grouped accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><img alt=\"\" height=\"1887\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/MedCAREERS-timelines.jpg\" width=\"2630\"/></p>\n<div><strong>End August</strong>: Shadowing match completed for Phase 3 learners by Senior Shadowing Coordinator for learners shadowing during the months of September to December</div>\n<div> </div>\n<div><strong>September - December</strong>: Phase 3 learners are eligible to shadow</div>\n<div> </div>\n<div><strong>October</strong> (subject to change): <a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Shadowing-Presentation-2021-20210915.pptx\">Shadowing Orientation</a> held for Phase 1 learners who will participate in the Physician Shadowing program in Phase 2 (starting in January)</div>\n<div> </div>\n<div><strong>November</strong>: Shadowing match completed by Junior &amp; Senior Shadowing Coordinators for learners shadowing during the months of January to June</div>\n<div> </div>\n<div><strong>December</strong> (subject to change): OR Scrub Course completed by learners who will begin their first shadowing experience in January</div>\n<div> </div>\n<div><strong>January - June</strong>: Phase 2 and 3 learners are eligible to shadow</div>\n</div>"
+    }
+  ]
+}

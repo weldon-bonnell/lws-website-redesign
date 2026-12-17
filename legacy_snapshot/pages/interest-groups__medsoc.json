@@ -1,0 +1,37 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p style=\"font-weight: 400;\"><strong>MUN Medical Students' Society</strong></p>\n<p style=\"font-weight: 400;\">Memorial University's Medical Students' Society (MUN MedSoc) is run entirely by medical learners. Our goal is to represent the interests of undergraduate medical learners at Memorial University in all areas that affect them as a whole. We seek to ensure the needs and concerns of the medical learner body are considered, with the ultimate hope of enhancing their medical education experience. For more information, please visit the <a href=\"https://munmedsoc.wordpress.com/\" title=\"Use alt + click to follow the link\">MUN MedSoc website</a>.</p>\n<p style=\"font-weight: 400;\">Contact<br/>Abby Pace<br/>(Class of 2028)<br/>President <br/><a href=\"mailto:apace@mun.ca\">apace@mun.ca</a><a href=\"mailto:afjames@mun.ca\"> <br/></a><a href=\"mailto:munmedsoc@gmail.com\">munmedsoc@gmail.com</a></p>\n<p style=\"font-weight: 400;\"><a href=\"mailto:afjames@mun.ca\"> </a></p>\n</div>",
+  "body_markdown": "**MUN Medical Students' Society**\n\nMemorial University's Medical Students' Society (MUN MedSoc) is run entirely by medical learners. Our goal is to represent the interests of undergraduate medical learners at Memorial University in all areas that affect them as a whole. We seek to ensure the needs and concerns of the medical learner body are considered, with the ultimate hope of enhancing their medical education experience. For more information, please visit the [MUN MedSoc website](https://munmedsoc.wordpress.com/).\n\nContact\nAbby Pace\n(Class of 2028)\nPresident \n[apace@mun.ca](mailto:apace@mun.ca)[mailto:afjames@mun.ca](mailto:afjames@mun.ca)[munmedsoc@gmail.com](mailto:munmedsoc@gmail.com)\n\n[mailto:afjames@mun.ca](mailto:afjames@mun.ca)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/medsoc/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Interest Groups > MedSoc",
+  "legacy_title": "MedSoc",
+  "markdown_file": "markdown/interest-groups__medsoc.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/medsoc/",
+  "outbound_links": [
+    {
+      "href": "https://munmedsoc.wordpress.com/",
+      "kind": "external",
+      "text": "MUN MedSoc website"
+    },
+    {
+      "href": "mailto:apace@mun.ca",
+      "kind": "mailto",
+      "text": "apace@mun.ca"
+    },
+    {
+      "href": "mailto:afjames@mun.ca",
+      "kind": "mailto",
+      "text": ""
+    },
+    {
+      "href": "mailto:munmedsoc@gmail.com",
+      "kind": "mailto",
+      "text": "munmedsoc@gmail.com"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/medsoc/",
+  "sidebar_occurrences": [
+    "Interest Groups > MedSoc"
+  ],
+  "snapshot_file": "pages/interest-groups__medsoc.json"
+}

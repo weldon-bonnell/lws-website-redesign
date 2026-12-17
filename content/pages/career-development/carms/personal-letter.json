@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-065",
+  "title": "Personal Letter",
+  "slug": "personal-letter",
+  "new_draft_path": "/career-development/carms/personal-letter/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/carms/",
+  "nav_order": 116,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "CaRMS",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Personal Letter",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3 > CaRMS Documents > Personal Letter",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/personal-letter/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__phase-3__carms-documents__personal-letter.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "CaRMS -> Documents",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Combine into Level 4 CaRMS Application Documents subpage"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p>The personal letter is a statement of your career objectives in medicine. It should be succinct but still provide the reader with an overview of who you are and where you are headed. It should include the following:</p>\n<ul>\n<li>A statement of your professional background.</li>\n<li>A brief overview of your academic and clinical qualifications. Although this information is on your CV you will want to provide a summary here. Expand on what is in your CV and add additional information as appropriate.</li>\n<li>Most of the focus of the personal letter should reflect on why you chose medicine as a career and why you are committing to the specialty you are now applying for. You may also want the personal letter to focus on why you are pursuing a particular location in your search for a residency position.</li>\n<li>Discuss your career goals. Explain what you want to do in your career in this specialty. Discuss the qualities that attracted you to the program.</li>\n<li>Finally include any humanizing information that might let the reader see who you are as a person. If there are community activities or other experiences that may be relevant include them here.</li>\n</ul>\n<p><br/><span style=\"text-decoration: underline;\">Make sure your personal letter is:</span><br/><br/><strong>Personal</strong></p>\n<ul>\n<li>It should be a statement that reflects your personality and style.</li>\n</ul>\n<p><strong>Relevant</strong></p>\n<ul>\n<li>The information in your personal letter should be relevant to your residency and future training. This is not intended to be autobiographical.</li>\n</ul>\n<p><strong>Sincere</strong></p>\n<ul>\n<li>Be honest and clear in describing yourself and your goals.</li>\n</ul>\n<p><strong>Unique</strong></p>\n<ul>\n<li>Make your personal letter one that shows the unique qualities you bring to medicine and the residency.</li>\n</ul>\n<p><br/><strong>NOTE:</strong> The Director of MedCAREERS will be happy to be one of the people providing feedback to learners graduating from MUN Faculty of Medicine. Simply send your CV as a Word document to one of our <a href=\"/about/staff/\">Directors</a> and they will review it for you.</p>\n</div>"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<h4> </h4>\n<h4><span style=\"text-decoration: underline;\"><strong><a href=\"https://beyondthesurface-mun.my.canva.site/\">Beyond the Surface</a></strong></span></h4>\n<p>Beyond the Surface is a student-led initiative created by second-year medical learners Josheil Boparai and Jessica Canning, in partnership with the EDI Committee. Developed in response to gaps in medical education, the project brings much-needed attention to how health conditions—such as menopause, heart disease, and other common diagnoses—can present differently across ethnicities, sexes, and diverse demographic groups.By offering resources and conversations that highlight these variations, Beyond the Surface supports medical students in developing stronger cultural competence and a deeper understanding of health equity. The initiative aims to equip future physicians with the knowledge needed to provide informed, inclusive, and compassionate care to the diverse communities they will serve</p>\n<h4><span style=\"text-decoration: underline;\"><strong><a href=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Gateway Webpage.pdf\">Gateway</a></strong></span></h4>\n<p>Gateway is a student-run and faculty-led initiative that aims to provide first and second-year medical students with real-world clinical experiences in refugee and newcomer health. Students gain practical skills in navigating medical communication alongside interpreters and addressing newcomer health needs in a culturally sensitive and trauma-informed manner.</p>\n</div>",
+  "body_markdown": "#### **[Beyond the Surface](https://beyondthesurface-mun.my.canva.site/)**\n\nBeyond the Surface is a student-led initiative created by second-year medical learners Josheil Boparai and Jessica Canning, in partnership with the EDI Committee. Developed in response to gaps in medical education, the project brings much-needed attention to how health conditions—such as menopause, heart disease, and other common diagnoses—can present differently across ethnicities, sexes, and diverse demographic groups.By offering resources and conversations that highlight these variations, Beyond the Surface supports medical students in developing stronger cultural competence and a deeper understanding of health equity. The initiative aims to equip future physicians with the knowledge needed to provide informed, inclusive, and compassionate care to the diverse communities they will serve\n\n#### **[Gateway](https://www.mun.ca/medicine/media/production/medicine/images/lws/Gateway Webpage.pdf)**\n\nGateway is a student-run and faculty-led initiative that aims to provide first and second-year medical students with real-world clinical experiences in refugee and newcomer health. Students gain practical skills in navigating medical communication alongside interpreters and addressing newcomer health needs in a culturally sensitive and trauma-informed manner.",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/community-initiatives/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Interest Groups > Community Initiatives",
+  "legacy_title": "Community Initiatives",
+  "markdown_file": "markdown/interest-groups__community-initiatives.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/community-initiatives/",
+  "outbound_links": [
+    {
+      "href": "https://beyondthesurface-mun.my.canva.site/",
+      "kind": "external",
+      "text": "Beyond the Surface"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/images/lws/Gateway Webpage.pdf",
+      "kind": "document",
+      "text": "Gateway"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/community-initiatives/",
+  "sidebar_occurrences": [
+    "Interest Groups > Community Initiatives"
+  ],
+  "snapshot_file": "pages/interest-groups__community-initiatives.json"
+}

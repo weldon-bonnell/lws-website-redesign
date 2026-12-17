@@ -1,0 +1,47 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<ul>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/introduction/\">Introduction to MedCAREERS</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/cim-assessments/\">Careers in Medicine (CiM) Assessments</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/choosing-the-right-career/\">Choosing the RIGHT Career</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/personality-in-practice/\">Personality in Practice</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/\">Physician Shadowing</a></li>\n<li><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Dress Code.pdf\">Dress Code</a></li>\n</ul>\n</div>",
+  "body_markdown": "- [Introduction to MedCAREERS](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/introduction/)\n- [Careers in Medicine (CiM) Assessments](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/cim-assessments/)\n- [Choosing the RIGHT Career](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/choosing-the-right-career/)\n- [Personality in Practice](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/personality-in-practice/)\n- [Physician Shadowing](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/)\n- [Dress Code](https://www.mun.ca/medicine/media/production/medicine/documents/lws/Dress Code.pdf)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 1",
+  "legacy_title": "Phase 1",
+  "markdown_file": "markdown/career-advising__phase-1.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/introduction/",
+      "kind": "internal_lws",
+      "text": "Introduction to MedCAREERS"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/cim-assessments/",
+      "kind": "internal_lws",
+      "text": "Careers in Medicine (CiM) Assessments"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/choosing-the-right-career/",
+      "kind": "internal_lws",
+      "text": "Choosing the RIGHT Career"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/personality-in-practice/",
+      "kind": "internal_lws",
+      "text": "Personality in Practice"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/",
+      "kind": "internal_lws",
+      "text": "Physician Shadowing"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/Dress Code.pdf",
+      "kind": "document",
+      "text": "Dress Code"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/",
+  "sidebar_occurrences": [
+    "Career Advising > Phase 1"
+  ],
+  "snapshot_file": "pages/career-advising__phase-1.json"
+}

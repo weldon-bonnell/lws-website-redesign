@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-060",
+  "title": "Early MATCH Preparation",
+  "slug": "early-match-preparation",
+  "new_draft_path": "/career-development/carms/early-match-preparation/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/carms/",
+  "nav_order": 119,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "CaRMS",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Early MATCH Preparation",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3 > Early MATCH Preparation",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/early-match-preparation/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__phase-3__early-match-preparation.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "CaRMS -> Early Planning",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into CaRMS Early Planning accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p>Join Dr. Teri Stuckless, practicing physicians and recent residents for this interactive and informative session on <a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Early-Preparation-for-the-Match-2021.pdf\">Choosing a Specialty and Preparing for CaRMS</a>.<br/><br/>This session usually takes place in June and will assist you in making an informed decision about your specialty choice. Topics will include:</p>\n<ul>\n<li>Electives</li>\n<li>CaRMS Applications</li>\n<li>Resume</li>\n<li>Personal Letter</li>\n<li>References</li>\n<li>Interviews</li>\n<li>and more!</li>\n</ul>\n<p>This <a href=\"https://www.carms.ca/the-match/how-it-works/\">SHORT VIDEO</a> (provided by CaRMS) provides an overview on how the CaRMS matching algorithm works. Please take a minute to have a look at it.</p>\n</div>"
+    }
+  ]
+}

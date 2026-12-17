@@ -1,0 +1,37 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><span style=\"font-weight: 400;\">Learner Well-Being and Success proactively enhances learner well-being through education and facilitation of well-being initiatives. <br/></span></p>\n<ul>\n<li style=\"font-weight: 400;\"><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/the-gathering-rounds/\">The Gathering Rounds</a><span style=\"font-weight: 400;\"> </span></li>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\"><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/on-being-human/\">On Being Human</a></span></li>\n<li style=\"font-weight: 400;\"><span style=\"font-weight: 400;\"><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/mug-up-podcast/\">Mug Up Podcast</a> </span></li>\n<li style=\"font-weight: 400;\"><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/well-being-enthusiast-program/\">Well-Being Enthusiast</a><span style=\"font-weight: 400;\"> </span></li>\n</ul>\n</div>",
+  "body_markdown": "Learner Well-Being and Success proactively enhances learner well-being through education and facilitation of well-being initiatives.\n\n- [The Gathering Rounds](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/the-gathering-rounds/)\n- [On Being Human](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/on-being-human/)\n- [Mug Up Podcast](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/mug-up-podcast/)\n- [Well-Being Enthusiast](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/well-being-enthusiast-program/)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Well-Being Initiatives",
+  "legacy_title": "Well-Being Initiatives",
+  "markdown_file": "markdown/well-being__well-being-initiatives.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/the-gathering-rounds/",
+      "kind": "internal_lws",
+      "text": "The Gathering Rounds"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/on-being-human/",
+      "kind": "internal_lws",
+      "text": "On Being Human"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/mug-up-podcast/",
+      "kind": "internal_lws",
+      "text": "Mug Up Podcast"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/well-being-enthusiast-program/",
+      "kind": "internal_lws",
+      "text": "Well-Being Enthusiast"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/",
+  "sidebar_occurrences": [
+    "Well-Being > Well-Being Initiatives"
+  ],
+  "snapshot_file": "pages/well-being__well-being-initiatives.json"
+}

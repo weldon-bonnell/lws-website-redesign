@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-016",
+  "title": "MedSoc",
+  "slug": "medsoc",
+  "new_draft_path": "/community/interest-groups/medsoc/",
+  "sidebar_level": 4,
+  "parent_path": "/community/interest-groups/",
+  "nav_order": 156,
+  "proposed_theme": "Community",
+  "proposed_topic": "Interest Groups",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "MedSoc",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Interest Groups > MedSoc",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/medsoc/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/interest-groups__medsoc.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL & PEI (UGME)",
+    "charlotte_master_ref": "Interest Groups -> Organizations",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into Student Organizations accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p style=\"font-weight: 400;\"><strong>MUN Medical Students' Society</strong></p>\n<p style=\"font-weight: 400;\">Memorial University's Medical Students' Society (MUN MedSoc) is run entirely by medical learners. Our goal is to represent the interests of undergraduate medical learners at Memorial University in all areas that affect them as a whole. We seek to ensure the needs and concerns of the medical learner body are considered, with the ultimate hope of enhancing their medical education experience. For more information, please visit the <a href=\"https://munmedsoc.wordpress.com/\" title=\"Use alt + click to follow the link\">MUN MedSoc website</a>.</p>\n<p style=\"font-weight: 400;\">Contact<br/>Abby Pace<br/>(Class of 2028)<br/>President <br/><a href=\"mailto:apace@mun.ca\">apace@mun.ca</a><a href=\"mailto:afjames@mun.ca\"> <br/></a><a href=\"mailto:munmedsoc@gmail.com\">munmedsoc@gmail.com</a></p>\n<p style=\"font-weight: 400;\"><a href=\"mailto:afjames@mun.ca\"> </a></p>\n</div>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-025",
+  "title": "MUNMed Events Calendar",
+  "slug": "munmed-events-calendar",
+  "new_draft_path": "/community/events/munmed-events-calendar/",
+  "sidebar_level": 4,
+  "parent_path": "/community/events/",
+  "nav_order": 185,
+  "proposed_theme": "Community",
+  "proposed_topic": "Events",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "MUNMed Events Calendar",
+    "legacy_breadcrumb": "Learner Well-Being and Success > News & Events > MUNMed Events Calendar",
+    "old_live_url": "https://www.mun.ca/medicine/events/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": ""
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "Student Life -> Events",
+    "layer1_status": "External Sidebar Pointer",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "External sidebar pointer — Candidate: Direct link from Events (retire thin wrapper)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class='external-pointer-note'><p><strong>Legacy External / Cross-Unit Sidebar Pointer:</strong> On the current live LWS website, this sidebar menu item links directly to a page outside the LWS subtree (preserved without crawling outside LWS per Phase 1 guardrails).</p><p>Live destination: <a href='https://www.mun.ca/medicine/events/' target='_blank' rel='noopener'>https://www.mun.ca/medicine/events/</a></p></div>"
+    }
+  ]
+}

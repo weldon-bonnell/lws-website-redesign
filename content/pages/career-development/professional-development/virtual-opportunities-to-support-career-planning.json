@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-054",
+  "title": "Virtual Opportunities to Support Career Planning",
+  "slug": "virtual-opportunities-to-support-career-planning",
+  "new_draft_path": "/career-development/professional-development/virtual-opportunities-to-support-career-planning/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/professional-development/",
+  "nav_order": 130,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Professional Development",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Virtual Opportunities to Support Career Planning",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > Virtual Opportunities to Support Career Planning",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/virtual-opportunities-to-support-career-planning/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__phase-4__virtual-opportunities-to-support-career-planning.json"
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Audit currency",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "P-10",
+    "layer1_5_candidate_note": "Candidate: Audit currency -> Fold into accordion or retire"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p>During the COVID-19 pandemic, some residency programs may offer virtual events to allow learners an opportunity to learn about their program and connect with Program Directors or other members of their team.<br/><br/>Please view the calendar provided <a href=\"https://canprepp.ca/\">here</a> by the AFMC. This <strong>national web calendar of events</strong> links learners to sessions from residency programs across the country.<br/><br/>In response to these needs, AFMC has developed the Canadian Residency Virtual Promotion Guide that outlines general guidelines that pertain to virtual program promotion and applicant engagement for the 2021 R1 match cycle. The Guide was created by the Virtual Interview and Program Promotion Subcommittee of the AFMC Resident Matching Committee.</p>\n<ul>\n<li>AFMC <a href=\"https://canprepp.ca/canadian-residency-virtual-guide/\">Canadian Residency Virtual Guide</a></li>\n</ul>\n<p> </p>\n<p>Curious to learn about all the different medical specialties? There’s a new podcast for med students! Every two weeks, <a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Specialty-Cafe-A-podcast-for-medical-students.pdf\">Specialty Café</a> connects medical students to Royal College specialists and residents. Created and hosted by med students, this series provides a glimpse into the reality of a day in the life of both a specialist and a resident. </p>\n<ul>\n<li>Subscribe on <a href=\"https://podcasts.apple.com/ca/podcast/specialty-caf%C3%A9/id1569226861?utm_source=email\">iTunes</a> &amp; <a href=\"https://open.spotify.com/show/4lI4PCUEnT9lFRNoPovSgV?si=t4FCSc3EQtSekgg3tj7xqA&amp;dl_branch=1&amp;utm_source=email\">Spotify</a></li>\n</ul>\n<p><img alt=\"\" height=\"379\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/sp-cafe.png\" width=\"1081\"/></p>\n</div>"
+    }
+  ]
+}

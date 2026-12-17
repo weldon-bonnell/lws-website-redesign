@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-052",
+  "title": "Recruitment and Career Opportunities",
+  "slug": "recruitment-and-career-opportunities",
+  "new_draft_path": "/career-development/professional-development/recruitment-and-career-opportunities/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/professional-development/",
+  "nav_order": 137,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Professional Development",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Recruitment and Career Opportunities",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Recruitment and Career Opportunities",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/recruitment-and-career-opportunities/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__recruitment-and-career-opportunities.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "Career Advising -> Recruitment",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into Accordion or Keep as Level 4 Subpage"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><strong>Career Opportunities:</strong><br/><br/><a href=\"https://www.practicenl.ca/?/default.asp\">Employment Opportunities in Newfoundland and Labrador<br/></a><a href=\"https://www2.gnb.ca/content/gnb/en/corporate/promo/careers_in_healthcare.html\">Employment Opportunities in New Brunswick</a></p>\n<p><br/>Government of Canada Job Banks:</p>\n<ul>\n<li><a href=\"https://www.jobbank.gc.ca/marketreport/jobs/24432/ca\">Family Medicine</a></li>\n<li><a href=\"https://www.jobbank.gc.ca/marketreport/jobs/3972/NL\">Medical Specialist</a></li>\n</ul>\n<p><a href=\"https://www.physicianjobscanada.com/category/physician-jobs/\">Physician Jobs Canada</a><br/><br/><strong>Bursaries:</strong><br/><br/>The Government of Newfoundland and Labrador has a <a href=\"https://www.gov.nl.ca/hcs/grantsfunding/bursaries/\">provincial physician bursary program</a> available to learners in the third year of their medical program. This program is designed to attract learners to commence practise in designated areas of need in Newfoundland and Labrador upon obtaining full licensure in this province. The Department of Health and Community Services will provide bursaries to eligible medical learners to assist with academic and living expenses during training.<br/><br/></p>\n<p><strong>Provincial Recruitment Officer Contacts:</strong></p>\n<ul>\n<li>Eastern Health - <a href=\"mailto:physician.recruitment@easternhealth.ca\">physician.recruitment@easternhealth.ca</a></li>\n<li>Central Health - <a href=\"mailto:natalie.nichols@centralhealth.nl.ca\">natalie.nichols@centralhealth.nl.ca</a></li>\n<li>Western Health   <a href=\"mailto:jodidyke@westernhealth.nl.ca\">jodidyke@westernhealth.nl.ca</a>; <a href=\"mailto:carmelturpin@westernhealth.nl.ca\">carmelturpin@westernhealth.nl.ca</a></li>\n<li>Labrador – Grenfell - <a href=\"mailto:Michael.jones@lghealth.ca\">Michael.jones@lghealth.ca</a>; <a href=\"mailto:CarlaWhittle@gov.nl.ca\">CarlaWhittle@gov.nl.ca</a></li>\n</ul>\n</div>"
+    }
+  ]
+}

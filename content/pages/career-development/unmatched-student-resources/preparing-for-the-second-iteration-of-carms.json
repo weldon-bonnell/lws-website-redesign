@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-083",
+  "title": "Preparing for the Second Iteration of CaRMS",
+  "slug": "preparing-for-the-second-iteration-of-carms",
+  "new_draft_path": "/career-development/unmatched-student-resources/preparing-for-the-second-iteration-of-carms/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/unmatched-student-resources/",
+  "nav_order": 139,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Unmatched Student Resources",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Preparing for the Second Iteration of CaRMS",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Unmatched Student Resources > Preparing for the Second Iteration of CaRMS",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/unmatched-student-resources/preparing-for-the-second-iteration-of-carms/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__unmatched-student-resources__preparing-for-the-second-iteration-of-carms.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Unmatched Student Resources",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Evaluate: Keep as Level 4 subpage vs. Accordion under Unmatched"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<h2>The Second Iteration</h2>\n<p>After the first iteration results become available, CaRMS will publish a list of vacant positions by school and discipline. Unmatched learners are encouraged to meet with the team at the Office of Learner Well-Being and Success, who will assist with strategizing an approach to the second iteration.<br/><br/>The second iteration timelines are relatively quick. The timeline details are made available on the CaRMS website (R1 Match Timeline).<br/><br/>Our <a href=\"/about/staff/\">Directors</a> offers assistance with application preparation including CV revision and personal letter writing. The Office of Learner Well-Being and Success and UGME will work together to help learner manage any issues involving clerkship duties during this time. <br/><br/><strong>MSPRs</strong> may be updated to include information collected by UGME after the 1<sup>st</sup> iteration application deadline. Learners should contact the UGME office to indicate which version of the MSPR they would like to include in the 2<sup>nd</sup> iteration application.<br/><br/>There are often a limited number of disciplines available in the second round and some learners may feel there are no options left that they want to match to. The decision to match to a non-preferred program versus remaining unmatched and entering the first iteration of CaRMS the following year can be a difficult one. The Learner Well-Being and Successoffice offers support in this decision making process.<br/><br/><strong>2nd iteration interviews</strong></p>\n<ul>\n<li>Interviews are offered soon after the application deadline.</li>\n<li>Interviews are most often <strong><span style=\"text-decoration: underline;\">not</span></strong> in person. </li>\n<li>Candidates may still be ranked by a program if an interview is not offered, so learners are encouraged to rank all programs they apply to regardless of whether or not they were offered an interview.</li>\n<li>Please contact our <a href=\"/about/staff/\">Directors</a> of MedCAREERS to assist with timely organization of mock interviews.</li>\n</ul>\n<p><strong>The CMFS provides resources for unmatched Canadian Medical Graduates:</strong></p>\n<ul>\n<li>A mentorship network</li>\n<li>MD Financial Management (MDFM), a CMA company, provides unmatched CMGs with $150 towards second iteration application costs. </li>\n<li><span style=\"font-family: arial, helvetica, sans-serif;\">Follow this <a href=\"https://www.cfms.org/residency-and-match-support\">link</a> to access CFMS resources.</span></li>\n</ul>\n</div>"
+    }
+  ]
+}

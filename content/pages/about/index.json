@@ -1,0 +1,30 @@
+{
+  "page_id": "LWS-099",
+  "title": "About",
+  "slug": "about",
+  "new_draft_path": "/about/",
+  "sidebar_level": 2,
+  "parent_path": "/",
+  "nav_order": 5,
+  "proposed_theme": "About",
+  "proposed_topic": "About",
+  "working_alt": "",
+  "is_hub": true,
+  "is_relocated_legacy": false,
+  "legacy": {
+    "legacy_title": "",
+    "legacy_breadcrumb": "",
+    "old_live_url": "",
+    "duplicate_menu_paths": [],
+    "snapshot_file": ""
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Theme: About",
+    "layer1_status": "New Theme/Topic Hub",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Theme Hub — Intro + Mobile-first child navigation"
+  },
+  "blocks": []
+}

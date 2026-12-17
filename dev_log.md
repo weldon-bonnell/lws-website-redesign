@@ -1,0 +1,37 @@
+# Development Log — LWS Website Redesign
+
+## 2026-12-17 — Phase 1, Layer 1 (`v0.1.0`) Complete
+
+- **Environment:** Initialized Python 3.12 `.venv` with minimal pinned dependencies (`requests`, `beautifulsoup4`, `openpyxl`) in `requirements.txt`.
+- **Step 1 — Offline Legacy Snapshot (`/legacy_snapshot/`):**
+  - Built `scripts/common.py` and `scripts/scrape_legacy.py` (`v0.1.0`) tailored to MUN T4's real DOM (`<h1 class="page-title">`, `ul.breadcrumb`, `#sb-content-inside`, `#left-menu`).
+  - Crawled **97 live internal LWS HTML pages** with **0 HTTP errors or external redirects**, saving deterministic JSON + Git-diffable Markdown snapshots.
+  - Automatically detected **4 sidebar occurrences** of `Physician Shadowing` (deduplicated to 1 canonical page + 3 `Duplicate Menu Link` rows) and **6 external/cross-unit sidebar pointers** (`Mentorship`, `Professionalism & Mistreatment`, `Policies & Procedures`, `MUNMed Events Calendar`, `Student Life Events`, `Campus Events`) preserved without crawling outside the LWS subtree.
+- **Step 2 — 1-to-1 Relocation (`/content/pages/`):**
+  - Built declarative `data/layer1_mapping_rules.json` and `scripts/map_layer1.py` (`v0.1.0`).
+  - Mapped **112 canonical pages** across Levels 1–4 (`1` Home, `5` Themes, `19` merged Level 3 Topics, `87` Level 4 subpages; **0** Level 5 violations, **0** URL-unsafe slugs, **0** auto-discovered triage misses).
+  - Flattened legacy 5-level folders (`Phase 1–4`, `Well-Being Initiatives`, `For Distressed Learners`, `Med 8999`, `CaRMS Documents`, `Interviews`) to Level 4 while preserving intact legacy copy, full `legacy_breadcrumb`, and normalized `audience_scope`.
+- **Step 3 — Dual-Link Layer 1 Tracker (`/data/`):**
+  - Built `scripts/generate_tracker.py` (`v0.1.0`), exporting `data/site_map_tracker.csv` (115 rows) and Google Sheets-ready 3-tab `data/LWS_Layer1_Restructuring_Review.xlsx` (`START HERE - Priority Decisions`, `Full Legacy Tracker (Old-New)`, `Theme Roll-Up & Gap Check`) with native dropdown validations and clickable URLs.
+- **Step 4 — Wireframe-Plain Layer 1 Draft Site (`/dist/`):**
+  - Built `scripts/build_site.py` and `scripts/run_layer1_pipeline.py` (`v0.1.0`).
+  - Generated **113 responsive HTML pages** (112 canonical pages + `/_audit/index.html`) + `robots.txt` (`Disallow: /`).
+  - Verified: **12/12 unit & integration tests passing**, **0 broken relative links**, **0 missing `noindex, nofollow` tags**, **0 missing preview banners**, 100% mobile-first in-page child navigation on every parent hub, and metadata bars on all relocated pages.
+- **Next Gate:** Team Layer 1 review (`v0.1`) via Google Sheets + draft preview -> Gate 2 (Layer 1.5 Right-Sizing, `v0.2`).
+
+## 2026-12-17 — Phase 1, Layer 1.5 (`v0.2.0`) Complete
+
+- **New Layer 1.5 Engine & Config:**
+  - Added `data/layer1_5_config.json`, `data/marcomm_gap_checklist.json`, `scripts/apply_layer1_5.py`, `scripts/audit_gaps.py`, and `scripts/run_layer1_5_pipeline.py` (`v0.2.0`).
+  - Supports reading approved moves, confirmed Theme/Topic labels, and right-sizing decisions directly from `data/site_map_tracker.csv` or an exported Google Sheets `.xlsx`.
+  - Enforces hard safety guardrails blocking collapse/retirement of urgent/crisis pages (`For Distressed Learners`) and Level 3 `Mistreatment`, plus enforces strictly single-level `(+)` accordions (flattening any inner `<details>`).
+- **iCloud Duplicate Hardening:**
+  - Hardened `write_content_files()` / `load_content_files()` in `scripts/map_layer1.py` to overwrite in place and strip/ignore macOS iCloud `* 2.json` conflict copies (`0` remaining).
+- **Right-Sizing Results (`v0.2` Proposed Baseline — Fully Editable via `site_map_tracker.csv`):**
+  - Right-sized **112** Layer 1 pages into **50 active pages** (`1` Home, `5` Themes, `19` Topics, `25` dedicated Level 4 subpages), **52** folded single-level `(+)` accordion items grouped under static/audience headings, **3** merged parent prose sections, and **7** retired pages (`62` standalone JSONs safely archived in `/content/retired/`).
+  - Generated `data/redirect_map.csv` (**109** legacy URL mappings, preserving Admissions external-link alerts for *Cost of Medical School* and *Registration*).
+  - Completed internal MarComm Section 6 coverage audit: **6** covered, **11** missing `[LWS TO CONFIRM: Missing content — ...]` placeholders inserted under clean public headings and documented in `data/layer1_5_gap_report.md`.
+- **Verification:**
+  - **13/13** TDD unit & integration tests passing (`tests/test_layer1_5.py` + Layer 1 suite).
+  - Live `dist/` audit (**51** HTML pages): **0** broken relative links, **0** broken `#acc-*`/`#sec-*`/`#gap-*` fragments, **0** nested `<details>`, **0** missing `noindex, nofollow` tags, **0** missing Layer 1.5 banners; idempotent re-run from synced `data/site_map_tracker.csv` confirmed.
+- **Next Gate:** Team Layer 1.5 review on `v0.2` preview & `site_map_tracker.csv` -> Gate 3 (Layer 3 Pre-Populated Theme Docs, `v0.3`).

@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-031",
+  "title": "Health and Well-Being",
+  "slug": "health-and-well-being",
+  "new_draft_path": "/academics-and-well-being/health-and-well-being/",
+  "sidebar_level": 3,
+  "parent_path": "/academics-and-well-being/",
+  "nav_order": 2,
+  "proposed_theme": "Academics and Well-Being",
+  "proposed_topic": "Health and Well-Being",
+  "working_alt": "",
+  "is_hub": true,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Well-Being",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/well-being.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "Academics & Well-Being -> Health and Well-Being",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep as Core Topic Page (+ uncollapsed Urgent Callout)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><span style=\"font-weight: 400;\">We support learners with their academic and personal well-being, including referral to appropriate services and utilization of Memorial University and community support and services.</span></p>\n<p><strong>Andrea Keating</strong><span style=\"font-weight: 400;\"><strong><br/> </strong>Learner Well-Being Consultant<br/> UGME learners contact for an appointment.<br/> T: (709) 864-6349 | E: <a href=\"mailto:lwsconsultant@mun.ca\">lwsconsultant@mun.ca</a></span></p>\n<hr/>\n<p><strong>Janet Bartlett<br/></strong><span style=\"font-weight: 400;\">Learner Well-Being Wellness Navigator<br/>PGME learners contact for an appointment.<br/>T: (709) 864-6067 | E: <a href=\"mailto:lwswellbeing@mun.ca\">lwswellbeing@mun.ca</a> <br/></span></p>\n<h4><strong><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/LWSPG2Pager.pdf\">Resident Well-Being Resource Guide</a></strong></h4>\n<hr/>\n<h4><strong><a href=\"/about/contact/book-a-consultation/\">Book a Consultation</a></strong></h4>\n<h4><strong><a href=\"/academics-and-well-being/health-and-well-being/counselling-services/\">Counselling Services</a></strong></h4>\n<h4><strong><a href=\"/academics-and-well-being/health-and-well-being/well-being-resources/\">Well-Being Resources</a></strong></h4>\n<h4><strong><a href=\"/community/well-being-programs/\">Well-Being Initiatives</a></strong></h4>\n<p>  <strong>   </strong>- <a href=\"/community/well-being-programs/the-gathering-rounds/\">The Gathering Rounds</a><br/>     - <a href=\"/community/well-being-programs/on-being-human/\">On Being Human</a><br/>     - <a href=\"/community/well-being-programs/mug-up-podcast/\">Mug Up Podcast</a><br/>     - <a href=\"/community/well-being-programs/well-being-enthusiast-program/\">Well-Being Enthusiast Program</a></p>\n<h4><strong><a href=\"/academics-and-well-being/academic-supports/\">Academic Success</a></strong></h4>\n<h4><strong><a href=\"/academics-and-well-being/academic-supports/accommodations/\">Accommodations</a></strong></h4>\n<h4><strong><a href=\"/academics-and-well-being/health-and-well-being/diversity-and-inclusion/\">Diversity and Inclusion</a></strong></h4>\n</div>"
+    }
+  ]
+}

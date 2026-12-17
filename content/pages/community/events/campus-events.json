@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-024",
+  "title": "Campus Events",
+  "slug": "campus-events",
+  "new_draft_path": "/community/events/campus-events/",
+  "sidebar_level": 4,
+  "parent_path": "/community/events/",
+  "nav_order": 184,
+  "proposed_theme": "Community",
+  "proposed_topic": "Events",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Campus Events",
+    "legacy_breadcrumb": "Learner Well-Being and Success > News & Events > Campus Events",
+    "old_live_url": "https://gazette.mun.ca/events/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": ""
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "Student Life -> Events",
+    "layer1_status": "External Sidebar Pointer",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "External sidebar pointer — Candidate: Consolidate link into Events or retire if redundant"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class='external-pointer-note'><p><strong>Legacy External / Cross-Unit Sidebar Pointer:</strong> On the current live LWS website, this sidebar menu item links directly to a page outside the LWS subtree (preserved without crawling outside LWS per Phase 1 guardrails).</p><p>Live destination: <a href='https://gazette.mun.ca/events/' target='_blank' rel='noopener'>https://gazette.mun.ca/events/</a></p></div>"
+    }
+  ]
+}

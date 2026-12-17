@@ -1,0 +1,42 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p>CaRMS online applications typically open in November, the year prior to your Match year.<br/><br/>Information regarding the R1 Match is found <a href=\"https://www.carms.ca/match/r-1-main-residency-match/\">here</a>.</p>\n<ul>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/resume/\">Resume</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/personal-letter/\">Personal Letter</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/reference-letter/\">Reference Letter</a></li>\n</ul>\n<p>This <a href=\"https://www.carms.ca/the-match/how-it-works/\"><strong>SHORT VIDEO</strong></a> (provided by CaRMS) provides an overview on how the CaRMS matching algorithm works. Please take a minute to have a look at it.</p>\n</div>",
+  "body_markdown": "CaRMS online applications typically open in November, the year prior to your Match year.\n\nInformation regarding the R1 Match is found [here](https://www.carms.ca/match/r-1-main-residency-match/).\n\n- [Resume](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/resume/)\n- [Personal Letter](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/personal-letter/)\n- [Reference Letter](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/reference-letter/)\n\nThis [**SHORT VIDEO**](https://www.carms.ca/the-match/how-it-works/) (provided by CaRMS) provides an overview on how the CaRMS matching algorithm works. Please take a minute to have a look at it.",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3 > CaRMS Documents",
+  "legacy_title": "CaRMS Documents",
+  "markdown_file": "markdown/career-advising__phase-3__carms-documents.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/",
+  "outbound_links": [
+    {
+      "href": "https://www.carms.ca/match/r-1-main-residency-match/",
+      "kind": "external",
+      "text": "here"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/resume/",
+      "kind": "internal_lws",
+      "text": "Resume"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/personal-letter/",
+      "kind": "internal_lws",
+      "text": "Personal Letter"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/reference-letter/",
+      "kind": "internal_lws",
+      "text": "Reference Letter"
+    },
+    {
+      "href": "https://www.carms.ca/the-match/how-it-works/",
+      "kind": "external",
+      "text": "SHORT VIDEO"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/",
+  "sidebar_occurrences": [
+    "Career Advising > Phase 3 > CaRMS Documents"
+  ],
+  "snapshot_file": "pages/career-advising__phase-3__carms-documents.json"
+}

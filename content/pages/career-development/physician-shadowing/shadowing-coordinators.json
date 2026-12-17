@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-080",
+  "title": "Shadowing Coordinators",
+  "slug": "shadowing-coordinators",
+  "new_draft_path": "/career-development/physician-shadowing/shadowing-coordinators/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/physician-shadowing/",
+  "nav_order": 136,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Physician Shadowing",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Shadowing Coordinators",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Physician Shadowing > Shadowing Coordinators",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/shadowing-coordinators/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__physician-shadowing__shadowing-coordinators.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Physician Shadowing",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into Physician Shadowing contacts accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p>There are 2 learner coordinators for the Physician Shadowing Program here at MUN Med, a <em>Junior Learner Shadowing Coordinator </em>(from 1st year) and a <em>Senior Learner Shadowing Coordinator</em> (from 2nd year). If you are elected to the Junior role in 1st year, you will move into the Senior role in 2nd year. At the end of 2nd year, your role will end.<br/> <br/>If you are entering Phase 1 and are considering running for the position of Junior Learner Coordinator, here's a description of the role:<br/><br/><strong>What are the duties of the Learner Shadowing Coordinators?</strong></p>\n<ul>\n<li>Work with Learner Success Consultant and the Director(s) of Learner Well-Being and Success to coordinate the Phase 1 learner orientation session (usually held in October)</li>\n<li>Work with Learner Success Consultant and the Director(s) of Learner Well-Being and Success to coordinate the Phase 1 OR scrub course (usually held in December)</li>\n<li>Disseminate, collect and organize the electronic Shadowing Specialty Selection Forms from all learners </li>\n<li>Work with your Senior Learner Shadowing Coordinator to complete the Shadowing Match for all learners and compile results in an Excel spreadsheet (usually in November)</li>\n<li>Disseminate the results of the completed Shadowing Match to learners </li>\n<li>Ensure learner shadowing experiences run smoothly for the remainder of the school year</li>\n<li>Recruit new physicians into the Shadowing Program, on an ongoing basis</li>\n<li>Keep the Learner Well-Being and Success office up to date on any issues that arise within the program</li>\n<li>When you become the Senior Learner Shadowing Coordinator, you will also be responsible for orientating the incoming Junior Coordinator as they settle into their new role</li>\n</ul>\n<p><strong>What kind of skills are important for this job?</strong></p>\n<ul>\n<li>COMMUNICATION (with your Senior Learner Shadowing Coordinator, Learner Well-Being and Success, your classmates, physicians in the program, etc.)</li>\n<li>ORGANIZATION (keeping up to date on your duties [especially email], saving and organizing the Shadowing Specialty Form that each learner will send to you, etc.)</li>\n<li>TECHNOLOGICAL (mostly using email, Excel, Google Sheets, pdf files, Microsoft Word)</li>\n<li>CRITICAL THINKING (to find creative solutions to issues when they arise)</li>\n</ul>\n<p><strong>Are the Learner Coordinators financially compensated for their work?</strong></p>\n<ul>\n<li>Historically, these positions have been available through MUCEP (Memorial's Undergraduate Career Experience Program), but funding for these 2 positions vary from year to year. Visit <a href=\"https://www.mun.ca/student/career-services/build-work-experience/work-on-campus/memorials-undergraduate-career-experience-program/\">MUCEP</a> to learn more.</li>\n</ul>\n</div>"
+    }
+  ]
+}

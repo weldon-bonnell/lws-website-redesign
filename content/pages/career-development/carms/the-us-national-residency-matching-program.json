@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-073",
+  "title": "The US National Residency Matching Program",
+  "slug": "the-us-national-residency-matching-program",
+  "new_draft_path": "/career-development/carms/the-us-national-residency-matching-program/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/carms/",
+  "nav_order": 129,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "CaRMS",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "The US National Residency Matching Program",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > The US National Residency Matching Program",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/the-us-national-residency-matching-program/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__phase-4__the-us-national-residency-matching-program.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "CaRMS -> US NRMP",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into CaRMS Matching Options accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><a href=\"https://www.carms.ca/the-match/application-to-the-us-eras/\">Application to the US</a></p>\n</div>"
+    }
+  ]
+}

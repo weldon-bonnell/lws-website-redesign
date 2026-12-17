@@ -1,0 +1,57 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p>The <a href=\"https://www.cma.ca/resources/carms-prep\" title=\"Use alt + click to follow the link\">CaRMS Interview Prep Program</a> runs from November to January in locations across Canada.<span class=\"apple-converted-space\"> </span></p>\n<ul>\n<li>As a member of the CMA, you have access to a free program where you can practice your interview skills and get advice from residents who have been through the Match. </li>\n</ul>\n<p><span class=\"apple-converted-space\">RESOURCES FOR INTERVIEW PREPARATION:</span></p>\n<ul>\n<li><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/CaRMS-and-MSM-match-interview-guide-for-interviewees.pdf\">CaRMS advice for interview preparation</a></li>\n<li><span class=\"apple-converted-space\"><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Virtual_Interview_Tips_for_Applicants_05072020_1.pdf\">AAMC Virtual Interviews: Applicant Preparation Guide</a></span></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/interview-tips/\" title=\"Use alt + click to follow the link\">Interviewing Guidelines, Tips and Techniques</a></li>\n<li><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/md2017_-_carms_mock_interview_guide.pdf\">University of Ottawa CaRMS Mock Interview Guide</a></li>\n<li><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/OHPSA-CARMS-INTERVIEW-GUIDE-2021-(1).pdf\">OHPSA CaRMS Interview Guide 2020-2021</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/sample-questions/\" title=\"Use alt + click to follow the link\">Sample questions</a></li>\n</ul>\n<div>MUN Interview Skills Workshop</div>\n<ul>\n<li>To view these slides prepared by MUN, click <a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Interview-Skills-Workshop-Telephone-and-Online.pdf\">here</a>.</li>\n</ul>\n</div>",
+  "body_markdown": "The [CaRMS Interview Prep Program](https://www.cma.ca/resources/carms-prep) runs from November to January in locations across Canada.\n\n- As a member of the CMA, you have access to a free program where you can practice your interview skills and get advice from residents who have been through the Match.\n\nRESOURCES FOR INTERVIEW PREPARATION:\n\n- [CaRMS advice for interview preparation](https://www.mun.ca/medicine/media/production/medicine/documents/lws/CaRMS-and-MSM-match-interview-guide-for-interviewees.pdf)\n- [AAMC Virtual Interviews: Applicant Preparation Guide](https://www.mun.ca/medicine/media/production/medicine/documents/lws/Virtual_Interview_Tips_for_Applicants_05072020_1.pdf)\n- [Interviewing Guidelines, Tips and Techniques](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/interview-tips/)\n- [University of Ottawa CaRMS Mock Interview Guide](https://www.mun.ca/medicine/media/production/medicine/documents/lws/md2017_-_carms_mock_interview_guide.pdf)\n- [OHPSA CaRMS Interview Guide 2020-2021](https://www.mun.ca/medicine/media/production/medicine/documents/lws/OHPSA-CARMS-INTERVIEW-GUIDE-2021-(1).pdf)\n- [Sample questions](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/sample-questions/)\n\nMUN Interview Skills Workshop\n- To view these slides prepared by MUN, click [here](https://www.mun.ca/medicine/media/production/medicine/documents/lws/Interview-Skills-Workshop-Telephone-and-Online.pdf).",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > Interviews",
+  "legacy_title": "Interviews",
+  "markdown_file": "markdown/career-advising__phase-4__interviews.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/",
+  "outbound_links": [
+    {
+      "href": "https://www.cma.ca/resources/carms-prep",
+      "kind": "external",
+      "text": "CaRMS Interview Prep Program"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/CaRMS-and-MSM-match-interview-guide-for-interviewees.pdf",
+      "kind": "document",
+      "text": "CaRMS advice for interview preparation"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/Virtual_Interview_Tips_for_Applicants_05072020_1.pdf",
+      "kind": "document",
+      "text": "AAMC Virtual Interviews: Applicant Preparation Guide"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/interview-tips/",
+      "kind": "internal_lws",
+      "text": "Interviewing Guidelines, Tips and Techniques"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/md2017_-_carms_mock_interview_guide.pdf",
+      "kind": "document",
+      "text": "University of Ottawa CaRMS Mock Interview Guide"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/OHPSA-CARMS-INTERVIEW-GUIDE-2021-(1).pdf",
+      "kind": "document",
+      "text": "OHPSA CaRMS Interview Guide 2020-2021"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/sample-questions/",
+      "kind": "internal_lws",
+      "text": "Sample questions"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/Interview-Skills-Workshop-Telephone-and-Online.pdf",
+      "kind": "document",
+      "text": "here"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/",
+  "sidebar_occurrences": [
+    "Career Advising > Phase 4 > Interviews"
+  ],
+  "snapshot_file": "pages/career-advising__phase-4__interviews.json"
+}

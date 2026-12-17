@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-045",
+  "title": "Future Ready",
+  "slug": "future-ready",
+  "new_draft_path": "/career-development/professional-development/future-ready/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/professional-development/",
+  "nav_order": 104,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Professional Development",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Future Ready",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Future Ready",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/future-ready/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__future-ready.json"
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Audit currency",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "P-10",
+    "layer1_5_candidate_note": "Audit currency -> Fold into Accordion or Retire"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<h2>Develop new skills. Enhance your awareness and knowledge. Make a positive impact.</h2>\n<p>Mind Tools is one of the most popular digital, career and management learning solutions, helping you to learn essential management, leadership, and personal effectiveness skills.</p>\n<ul>\n<li><a href=\"https://www.mindtools.com/\">https://www.mindtools.com</a></li>\n</ul>\n<p>Join <em>Coursera</em> for free and learn online. Build skills with courses from top universities like Yale, Michigan, Stanford, and leading companies like Google and IBM.</p>\n<ul>\n<li><a href=\"https://www.coursera.org/\">https://www.coursera.org</a></li>\n</ul>\n<p>EdX is a massive open online course provider created by Harvard and MIT. It hosts online university-level courses in a wide range of disciplines to a worldwide student body, including some courses at no charge.</p>\n<ul>\n<li><a href=\"https://www.edx.org/\">https://www.edx.org</a></li>\n</ul>\n<p>Massachusetts Institute of Technology MOOCs. Free online courses in a variety of subjects. Massachusetts Institute of Technology courses found below can be audited free or students can choose to receive a verified certificate for a small fee.</p>\n<ul>\n<li><a href=\"https://openlearning.mit.edu/courses-programs/mitx-courses-edx\">https://openlearning.mit.edu/courses-programs/mitx-courses-edx</a></li>\n</ul>\n<p><img alt=\"\" height=\"821\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/chart.png\" width=\"1003\"/></p>\n</div>"
+    }
+  ]
+}

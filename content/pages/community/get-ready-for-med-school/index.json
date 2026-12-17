@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-003",
+  "title": "Get Ready for Med School",
+  "slug": "get-ready-for-med-school",
+  "new_draft_path": "/community/get-ready-for-med-school/",
+  "sidebar_level": 3,
+  "parent_path": "/community/",
+  "nav_order": 1,
+  "proposed_theme": "Community",
+  "proposed_topic": "Get Ready for Med School",
+  "working_alt": "",
+  "is_hub": true,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "New Learners",
+    "legacy_breadcrumb": "Learner Well-Being and Success > New Learners",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/new-learners.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (Incoming)",
+    "charlotte_master_ref": "Student Life -> Get Ready for Med School",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep as Core Topic Hub (alt subtitle: New Learners Q&A)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<h2>Welcome to Memorial University!</h2>\n<p><img alt=\"\" height=\"222\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/newlearners.png\" width=\"847\"/></p>\n<table>\n<tbody>\n<tr>\n<td><a href=\"https://www.mun.ca/ancillary/campuscard/GetYourCampusCard.php\"><img alt=\"\" height=\"320\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/CampusCard.png\" width=\"320\"/></a></td>\n<td><a href=\"https://my.mun.ca/student\"><img alt=\"\" height=\"320\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/MyMun.png\" width=\"320\"/></a></td>\n<td><a href=\"/community/get-ready-for-med-school/incoming-learners-faq/\"><img alt=\"\" height=\"320\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/faq.png\" width=\"320\"/></a></td>\n</tr>\n<tr>\n<td>\n<p><a href=\"https://shop.mun.ca/Course/campus\"><img alt=\"Purchase textbook clickable graphic\" height=\"320\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/LWBS WebsiteIcons_Purchase.png\" width=\"320\"/></a></p>\n</td>\n<td><a href=\"/community/get-ready-for-med-school/purchase-white-coats-and-surgical-greens/\"><img alt=\"\" height=\"320\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Purchase_WhiteCoat.png\" width=\"320\"/></a></td>\n<td><a href=\"https://www.mun.ca/medicine/administrative-departments/undergraduate-medical-education-ugme/curriculum/schedules/\"><img alt=\"\" height=\"320\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Phase1Schedule.png\" width=\"320\"/></a></td>\n</tr>\n<tr>\n<td> </td>\n<td> </td>\n<td> </td>\n</tr>\n</tbody>\n</table>\n<p><strong>For further important information and updates, please visit the following links:</strong><br/> <br/><a href=\"https://www.mun.ca/medicine/studenthandbook/\">Memorial University’s Student Handbook for Medical Students</a><br/><a href=\"https://www.mun.ca/medicine/administrative-departments/undergraduate-medical-education-ugme/\">The Office of Undergraduate Medical Education</a></p>\n<p><a href=\"https://www.mun.ca/cio/need-help/\">Having Trouble Setting-Up Your MyMUN Account? Get in Touch!</a></p>\n</div>"
+    }
+  ]
+}

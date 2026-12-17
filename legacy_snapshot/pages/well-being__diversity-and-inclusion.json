@@ -1,0 +1,27 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><span style=\"font-weight: 400;\">Learner Well-Being and Success is dedicated to supporting learner and learner-led initiatives that celebrate EDI-AR. Please reach out with your thoughts or concerns.</span></p>\n<ul>\n<li style=\"font-weight: 400;\"><a href=\"https://www.mun.ca/edi-ar/\"><span style=\"font-weight: 400;\">MUN EDI-AR</span></a></li>\n<li style=\"font-weight: 400;\"><a href=\"https://www.mun.ca/student/student-supports-and-services/respectful-campus-community/\"><span style=\"font-weight: 400;\">Respectful Campus community </span></a></li>\n</ul>\n</div>",
+  "body_markdown": "Learner Well-Being and Success is dedicated to supporting learner and learner-led initiatives that celebrate EDI-AR. Please reach out with your thoughts or concerns.\n\n- [MUN EDI-AR](https://www.mun.ca/edi-ar/)\n- [Respectful Campus community](https://www.mun.ca/student/student-supports-and-services/respectful-campus-community/)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/diversity-and-inclusion/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Diversity and Inclusion",
+  "legacy_title": "Diversity and Inclusion",
+  "markdown_file": "markdown/well-being__diversity-and-inclusion.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/diversity-and-inclusion/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/edi-ar/",
+      "kind": "internal_mun",
+      "text": "MUN EDI-AR"
+    },
+    {
+      "href": "https://www.mun.ca/student/student-supports-and-services/respectful-campus-community/",
+      "kind": "internal_mun",
+      "text": "Respectful Campus community"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/diversity-and-inclusion/",
+  "sidebar_occurrences": [
+    "Well-Being > Diversity and Inclusion"
+  ],
+  "snapshot_file": "pages/well-being__diversity-and-inclusion.json"
+}

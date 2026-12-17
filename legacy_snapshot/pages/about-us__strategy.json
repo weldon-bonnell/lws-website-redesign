@@ -1,0 +1,16 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><img alt=\"\" height=\"2318\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/LWS-StrategyMap_portraitLG.jpg\" width=\"750\"/></p>\n</div>",
+  "body_markdown": "![](https://www.mun.ca/medicine/media/production/medicine/images/lws/LWS-StrategyMap_portraitLG.jpg)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/strategy/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > About Us > Strategy",
+  "legacy_title": "Strategy",
+  "markdown_file": "markdown/about-us__strategy.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/strategy/",
+  "outbound_links": [],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/strategy/",
+  "sidebar_occurrences": [
+    "About Us > Strategy"
+  ],
+  "snapshot_file": "pages/about-us__strategy.json"
+}

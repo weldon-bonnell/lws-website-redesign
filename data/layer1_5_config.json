@@ -1,0 +1,427 @@
+{
+  "schema_version": "0.2.0",
+  "confirmed_theme_labels": {},
+  "confirmed_topic_labels": {},
+  "safety_guardrails": {
+    "never_collapse_paths": [
+      "/",
+      "/academics-and-well-being/mistreatment/",
+      "/academics-and-well-being/health-and-well-being/for-distressed-learners/"
+    ],
+    "never_retire_paths": [
+      "/",
+      "/academics-and-well-being/mistreatment/",
+      "/academics-and-well-being/health-and-well-being/for-distressed-learners/"
+    ],
+    "external_link_alerts": {
+      "financial-guidance/cost-of-medical-school/": "Redirect Alert: FoM Admissions FAQs link directly to Cost of Medical School.",
+      "new-learners/registration/": "Redirect Alert: FoM Admissions links directly to Registration / Letters of Enrollment."
+    }
+  },
+  "default_accordion_group_by_audience": {
+    "NL": "Newfoundland and Labrador (NL)",
+    "PEI": "Prince Edward Island (PEI)",
+    "Residents": "Postgraduate Learners / Residents (PGME)",
+    "Faculty and Staff": "For Faculty and Staff"
+  },
+  "cross_links_by_topic": {
+    "/community/get-ready-for-med-school/": [
+      {"label": "Orientation", "target_path": "/community/orientation/"},
+      {"label": "Personal Finances", "target_path": "/finances-and-funding/personal-finances/"}
+    ],
+    "/community/orientation/": [
+      {"label": "Events", "target_path": "/community/events/"},
+      {"label": "Get Ready for Med School", "target_path": "/community/get-ready-for-med-school/"}
+    ],
+    "/community/interest-groups/": [
+      {"label": "Events", "target_path": "/community/events/"},
+      {"label": "Well-Being Programs", "target_path": "/community/well-being-programs/"}
+    ],
+    "/community/well-being-programs/": [
+      {"label": "Health and Well-Being", "target_path": "/academics-and-well-being/health-and-well-being/"},
+      {"label": "Events", "target_path": "/community/events/"}
+    ],
+    "/community/events/": [
+      {"label": "Orientation", "target_path": "/community/orientation/"},
+      {"label": "Interest Groups", "target_path": "/community/interest-groups/"}
+    ],
+    "/academics-and-well-being/academic-supports/": [
+      {"label": "Health and Well-Being", "target_path": "/academics-and-well-being/health-and-well-being/"},
+      {"label": "Contact LWS", "target_path": "/about/contact/"}
+    ],
+    "/academics-and-well-being/health-and-well-being/": [
+      {"label": "Mistreatment", "target_path": "/academics-and-well-being/mistreatment/"},
+      {"label": "Professional Development (Strive)", "target_path": "/career-development/professional-development/"},
+      {"label": "Contact LWS", "target_path": "/about/contact/"}
+    ],
+    "/academics-and-well-being/mistreatment/": [
+      {"label": "Health and Well-Being", "target_path": "/academics-and-well-being/health-and-well-being/"}
+    ],
+    "/career-development/professional-development/": [
+      {"label": "CaRMS", "target_path": "/career-development/carms/"},
+      {"label": "Physician Shadowing", "target_path": "/career-development/physician-shadowing/"},
+      {"label": "Scholarships and Funding (Travel Funding)", "target_path": "/finances-and-funding/scholarships-and-funding/"}
+    ],
+    "/career-development/carms/": [
+      {"label": "Unmatched Student Resources", "target_path": "/career-development/unmatched-student-resources/"},
+      {"label": "Personal Finances", "target_path": "/finances-and-funding/personal-finances/"}
+    ],
+    "/career-development/physician-shadowing/": [
+      {"label": "Professional Development", "target_path": "/career-development/professional-development/"},
+      {"label": "CaRMS", "target_path": "/career-development/carms/"}
+    ],
+    "/career-development/unmatched-student-resources/": [
+      {"label": "Personal Finances", "target_path": "/finances-and-funding/personal-finances/"},
+      {"label": "Health and Well-Being", "target_path": "/academics-and-well-being/health-and-well-being/"}
+    ],
+    "/finances-and-funding/personal-finances/": [
+      {"label": "Scholarships and Funding", "target_path": "/finances-and-funding/scholarships-and-funding/"},
+      {"label": "CaRMS", "target_path": "/career-development/carms/"},
+      {"label": "Get Ready for Med School", "target_path": "/community/get-ready-for-med-school/"}
+    ],
+    "/finances-and-funding/scholarships-and-funding/": [
+      {"label": "Personal Finances", "target_path": "/finances-and-funding/personal-finances/"},
+      {"label": "Professional Development", "target_path": "/career-development/professional-development/"}
+    ],
+    "/about/mission/": [
+      {"label": "Staff", "target_path": "/about/staff/"},
+      {"label": "Contact", "target_path": "/about/contact/"}
+    ],
+    "/about/staff/": [
+      {"label": "Contact", "target_path": "/about/contact/"}
+    ],
+    "/about/contact/": [
+      {"label": "Health and Well-Being", "target_path": "/academics-and-well-being/health-and-well-being/"},
+      {"label": "Staff", "target_path": "/about/staff/"}
+    ],
+    "/about/lws-resource-guide/": [
+      {"label": "Events", "target_path": "/community/events/"},
+      {"label": "Academic Supports", "target_path": "/academics-and-well-being/academic-supports/"}
+    ],
+    "/about/list-of-acronyms/": [
+      {"label": "Get Ready for Med School", "target_path": "/community/get-ready-for-med-school/"}
+    ]
+  },
+  "proposed_baseline_decisions": {
+    "/community/get-ready-for-med-school/bls-course/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Pre-Entry Requirements and Onboarding"
+    },
+    "/community/get-ready-for-med-school/enrollment-fees/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/community/get-ready-for-med-school/housing/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/community/get-ready-for-med-school/immunization-information/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/community/get-ready-for-med-school/incoming-learners-faq/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/community/get-ready-for-med-school/medical-instruments/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Supplies and Equipment"
+    },
+    "/community/get-ready-for-med-school/purchase-white-coats-and-surgical-greens/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Supplies and Equipment"
+    },
+    "/community/get-ready-for-med-school/registration/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/community/get-ready-for-med-school/survival-guide/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Living and Relocation"
+    },
+    "/community/interest-groups/community-initiatives/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Student Initiatives"
+    },
+    "/community/interest-groups/medsoc/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Student Organizations"
+    },
+    "/community/interest-groups/monte-carlo/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Student Initiatives"
+    },
+    "/community/well-being-programs/mug-up-podcast/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "LWS Well-Being Programs"
+    },
+    "/community/well-being-programs/on-being-human/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "LWS Well-Being Programs"
+    },
+    "/community/well-being-programs/the-gathering-rounds/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "LWS Well-Being Programs"
+    },
+    "/community/well-being-programs/well-being-enthusiast-program/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "LWS Well-Being Programs"
+    },
+    "/community/events/campus-events/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Calendars and Campus Events"
+    },
+    "/community/events/munmed-events-calendar/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Calendars and Campus Events"
+    },
+    "/community/events/student-life-events/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Calendars and Campus Events"
+    },
+    "/academics-and-well-being/academic-supports/accommodations/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/academics-and-well-being/academic-supports/for-faculty-and-staff/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "For Faculty and Staff"
+    },
+    "/academics-and-well-being/health-and-well-being/counselling-services/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/academics-and-well-being/health-and-well-being/diversity-and-inclusion/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Well-Being Resources and Community Supports"
+    },
+    "/academics-and-well-being/health-and-well-being/for-distressed-learners/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/academics-and-well-being/health-and-well-being/learner-support/": {
+      "decision": "Retire / Redirect",
+      "redirect_target_path": "/academics-and-well-being/health-and-well-being/"
+    },
+    "/academics-and-well-being/health-and-well-being/physician-and-nursing-services/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/academics-and-well-being/health-and-well-being/well-being-resources/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Well-Being Resources and Community Supports"
+    },
+    "/academics-and-well-being/mistreatment/policies-procedures-and-professionalism/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Professionalism and FoM Policies"
+    },
+    "/career-development/professional-development/canadian-specialty-profiles/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Phase 2: Specialty Exploration"
+    },
+    "/career-development/professional-development/choosing-the-right-career/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Phase 1: Early Career Exploration and Coaching"
+    },
+    "/career-development/professional-development/cim-assessments/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Phase 1: Early Career Exploration and Coaching"
+    },
+    "/career-development/professional-development/future-ready/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Additional Career Programs (Audit Currency)"
+    },
+    "/career-development/professional-development/med-8999/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Additional Career Programs (Audit Currency)"
+    },
+    "/career-development/professional-development/mentorship/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/career-development/professional-development/military-medicine/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Additional Career Programs (Audit Currency)"
+    },
+    "/career-development/professional-development/personality-in-practice/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Phase 1: Early Career Exploration and Coaching"
+    },
+    "/career-development/professional-development/phase-1/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Phase 1: Early Career Exploration and Coaching"
+    },
+    "/career-development/professional-development/phase-2/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Phase 2: Specialty Exploration"
+    },
+    "/career-development/professional-development/recruitment-and-career-opportunities/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/career-development/professional-development/residents-and-specialty-night/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Phase 2: Specialty Exploration"
+    },
+    "/career-development/professional-development/virtual-opportunities-to-support-career-planning/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Additional Career Programs (Audit Currency)"
+    },
+    "/career-development/carms/carms-2024/": {
+      "decision": "Retire / Redirect",
+      "redirect_target_path": "/career-development/carms/"
+    },
+    "/career-development/carms/carms-documents/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/career-development/carms/carms-preparation/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Early Planning and CaRMS Basics"
+    },
+    "/career-development/carms/curriculum-vitae/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Application Documents Reference"
+    },
+    "/career-development/carms/early-match-preparation/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Early Planning and CaRMS Basics"
+    },
+    "/career-development/carms/electives-portal-videos/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Electives and Matching Options"
+    },
+    "/career-development/carms/electives/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/career-development/carms/interview-tips/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Interview Preparation"
+    },
+    "/career-development/carms/interviews/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/career-development/carms/personal-letter/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Application Documents Reference"
+    },
+    "/career-development/carms/phase-3/": {
+      "decision": "Retire / Redirect",
+      "redirect_target_path": "/career-development/carms/"
+    },
+    "/career-development/carms/phase-4/": {
+      "decision": "Retire / Redirect",
+      "redirect_target_path": "/career-development/carms/"
+    },
+    "/career-development/carms/reference-letter/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Application Documents Reference"
+    },
+    "/career-development/carms/research-opportunities/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Electives and Matching Options"
+    },
+    "/career-development/carms/resume/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Application Documents Reference"
+    },
+    "/career-development/carms/sample-questions/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Interview Preparation"
+    },
+    "/career-development/carms/talking-carms-with-grads/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Early Planning and CaRMS Basics"
+    },
+    "/career-development/carms/the-us-national-residency-matching-program/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Electives and Matching Options"
+    },
+    "/career-development/physician-shadowing/contact/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Coordinators and Contact"
+    },
+    "/career-development/physician-shadowing/important-documents/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Program Timeline and Documents"
+    },
+    "/career-development/physician-shadowing/learner-faqs/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/career-development/physician-shadowing/physician-faqs/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/career-development/physician-shadowing/program-timeline/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Program Timeline and Documents"
+    },
+    "/career-development/physician-shadowing/shadowing-coordinators/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Coordinators and Contact"
+    },
+    "/career-development/unmatched-student-resources/canadian-armed-forces-motp-residency-positions/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Pathways and Next Steps"
+    },
+    "/career-development/unmatched-student-resources/preparing-for-the-second-iteration-of-carms/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Pathways and Next Steps"
+    },
+    "/career-development/unmatched-student-resources/program-transfers/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Pathways and Next Steps"
+    },
+    "/career-development/unmatched-student-resources/unmatched-after-closure-of-carms/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Pathways and Next Steps"
+    },
+    "/finances-and-funding/personal-finances/cost-of-medical-school/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/finances-and-funding/personal-finances/financial-resources-video-series/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Financial Planning Resources (Audit Currency)"
+    },
+    "/finances-and-funding/personal-finances/health-insurance/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/finances-and-funding/personal-finances/personal-lines-of-credit/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "Costs and Financing"
+    },
+    "/finances-and-funding/personal-finances/refund-guidelines/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/finances-and-funding/personal-finances/student-loans/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/finances-and-funding/scholarships-and-funding/academic-awards/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/finances-and-funding/scholarships-and-funding/bursaries/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/finances-and-funding/scholarships-and-funding/learner-travel-guidelines/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/finances-and-funding/scholarships-and-funding/scholarships/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/about/mission/links/": {
+      "decision": "Retire / Redirect",
+      "redirect_target_path": "/about/mission/"
+    },
+    "/about/mission/pei-campus/": {
+      "decision": "Keep as Level 3/4 Page"
+    },
+    "/about/mission/policies-and-procedures/": {
+      "decision": "Fold into (+) Accordion",
+      "accordion_group": "FoM Policy Repository"
+    },
+    "/about/mission/research-and-policies/": {
+      "decision": "Retire / Redirect",
+      "redirect_target_path": "/about/mission/"
+    },
+    "/about/mission/strategy/": {
+      "decision": "Merge into Parent Page"
+    },
+    "/about/mission/structure/": {
+      "decision": "Merge into Parent Page"
+    },
+    "/about/contact/book-a-consultation/": {
+      "decision": "Merge into Parent Page"
+    },
+    "/about/contact/new-learners-contact-us/": {
+      "decision": "Retire / Redirect",
+      "redirect_target_path": "/about/contact/"
+    }
+  }
+}

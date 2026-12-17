@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-109",
+  "title": "Book a Consultation",
+  "slug": "book-a-consultation",
+  "new_draft_path": "/about/contact/book-a-consultation/",
+  "sidebar_level": 4,
+  "parent_path": "/about/contact/",
+  "nav_order": 173,
+  "proposed_theme": "About",
+  "proposed_topic": "Contact",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Book a Consultation",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Book a Consultation",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/book-a-consultation/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/well-being__book-a-consultation.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "About -> Contact / Bookings",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Consolidate into single booking pathway (LWS Bookings + NL/PEI/Resident notes)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><span style=\"font-weight: 400;\">Medical learners may experience a variety of personal, academic, or financial issues that can impact on their sense of well-being and their studies. The Office of Learner Well-Being and Success offers confidential consultations and referrals to on campus and community supports. </span><span style=\"font-weight: 400;\"><br/></span><span style=\"font-weight: 400;\"><br/></span><strong>Undergraduate Learners</strong><span style=\"font-weight: 400;\"> who are seeking support are encouraged to book an appointment with our <a href=\"https://outlook.office.com/book/bookingslws@MUNL.onmicrosoft.com/?ae=true&amp;login_hint\">Learner Well-Being Consultant</a>, E:lwsconsultant@mun.ca. <br/></span></p>\n<p><strong>Postgraduate</strong><span style=\"font-weight: 400;\"> learners who are seeking support or are expe</span><span style=\"font-weight: 400;\">riencing difficulties are encouraged to email our Learner Well-Being Specialist at </span><a href=\"mailto:lwswellbeing@mun.ca\">lwswellbeing@mun.ca</a><span style=\"font-weight: 400;\">.</span><span style=\"font-weight: 400;\"><br/></span></p>\n<p> </p>\n<p> </p>\n<p>View <a href=\"https://outlook.office365.com/owa/calendar/bookingslws@MUNL.onmicrosoft.com/bookings/\">LWS Bookings</a> to review our services and book an appointment (please use your @mun.ca email address to access)</p>\n<p> </p>\n</div>"
+    }
+  ]
+}

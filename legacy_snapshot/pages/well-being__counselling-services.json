@@ -1,0 +1,47 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><span style=\"font-weight: 400;\">Free short-term counselling is available for registered undergraduate and postgraduate learners through the </span><a href=\"https://www.mun.ca/studentwellness/\"><span style=\"font-weight: 400;\">Student Wellness and Counselling Centre </span></a><span style=\"font-weight: 400;\">(SWCC), located on the Memorial University St. John’s campus, or through the Newfoundland and Labrador Medical Association’s (NLMA) </span><a href=\"https://nlma.nl.ca/physician-wellness/physician-health-program/\"><span style=\"font-weight: 400;\">Physician and Family Assistance Program</span></a><span style=\"font-weight: 400;\">. </span></p>\n<p><span style=\"font-weight: 400;\">Postgraduate learners can also access counselling through the </span><a href=\"https://www.easternhealth.ca/employees-and-physicians/ohs-efap/efap/\"><span style=\"font-weight: 400;\">Employee Family Assistance Program provided</span></a><span style=\"font-weight: 400;\"> by Newfoundland and Labrador Health Services. </span></p>\n<p><strong>For Memorial University undergraduate learners in PEI</strong><span style=\"font-weight: 400;\"><br/></span></p>\n<p><a href=\"https://www.princeedwardisland.ca/en/information/health-pei/mental-health-and-addictions-open-access-counselling\">Mental health clinics information</a></p>\n<hr/>\n<p><strong>UPEI Counselling Services:</strong></p>\n<p>All registered students at UPEI can access counselling services.<br/> Our counsellors will be happy to meet with students with any issues that are getting in the way of the university experience they want to have.</p>\n<p>We offer confidential, short term help to students dealing with personal, relational or mental health concerns.</p>\n<p><a href=\"https://www.upei.ca/student-affairs/counselling\">UPEI counselling services</a></p>\n<p><strong>Mental Health Support available through UPEI Student Union Student Wellness</strong> </p>\n<p>Student Wellness provides students with free, confidential access to a professional counsellor any time, anywhere, via phone or internet.  </p>\n<p>1-833-549-3281 <a href=\"http://studentbenefits.ca/studentwellness\">ca/studentwellness</a></p>\n<p><strong>UPEI Campus Peer Support</strong> is here for you (talk about what you are going through with someone who has been there before):<br/> January drop in hours are: Mondays and Wednesdays 6-9 PM; Thursdays 1-4 PM.</p>\n<p> </p>\n</div>",
+  "body_markdown": "Free short-term counselling is available for registered undergraduate and postgraduate learners through the [Student Wellness and Counselling Centre](https://www.mun.ca/studentwellness/)(SWCC), located on the Memorial University St. John’s campus, or through the Newfoundland and Labrador Medical Association’s (NLMA) [Physician and Family Assistance Program](https://nlma.nl.ca/physician-wellness/physician-health-program/).\n\nPostgraduate learners can also access counselling through the [Employee Family Assistance Program provided](https://www.easternhealth.ca/employees-and-physicians/ohs-efap/efap/) by Newfoundland and Labrador Health Services.\n\n**For Memorial University undergraduate learners in PEI**\n\n[Mental health clinics information](https://www.princeedwardisland.ca/en/information/health-pei/mental-health-and-addictions-open-access-counselling)\n\n---\n\n**UPEI Counselling Services:**\n\nAll registered students at UPEI can access counselling services.\n Our counsellors will be happy to meet with students with any issues that are getting in the way of the university experience they want to have.\n\nWe offer confidential, short term help to students dealing with personal, relational or mental health concerns.\n\n[UPEI counselling services](https://www.upei.ca/student-affairs/counselling)\n\n**Mental Health Support available through UPEI Student Union Student Wellness**\n\nStudent Wellness provides students with free, confidential access to a professional counsellor any time, anywhere, via phone or internet.\n\n1-833-549-3281 [ca/studentwellness](http://studentbenefits.ca/studentwellness)\n\n**UPEI Campus Peer Support** is here for you (talk about what you are going through with someone who has been there before):\n January drop in hours are: Mondays and Wednesdays 6-9 PM; Thursdays 1-4 PM.",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/counselling-services/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Counselling Services",
+  "legacy_title": "Counselling Services",
+  "markdown_file": "markdown/well-being__counselling-services.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/counselling-services/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/studentwellness/",
+      "kind": "internal_mun",
+      "text": "Student Wellness and Counselling Centre"
+    },
+    {
+      "href": "https://nlma.nl.ca/physician-wellness/physician-health-program/",
+      "kind": "external",
+      "text": "Physician and Family Assistance Program"
+    },
+    {
+      "href": "https://www.easternhealth.ca/employees-and-physicians/ohs-efap/efap/",
+      "kind": "external",
+      "text": "Employee Family Assistance Program provided"
+    },
+    {
+      "href": "https://www.princeedwardisland.ca/en/information/health-pei/mental-health-and-addictions-open-access-counselling",
+      "kind": "external",
+      "text": "Mental health clinics information"
+    },
+    {
+      "href": "https://www.upei.ca/student-affairs/counselling",
+      "kind": "external",
+      "text": "UPEI counselling services"
+    },
+    {
+      "href": "http://studentbenefits.ca/studentwellness",
+      "kind": "external",
+      "text": "ca/studentwellness"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/counselling-services/",
+  "sidebar_occurrences": [
+    "Well-Being > Counselling Services"
+  ],
+  "snapshot_file": "pages/well-being__counselling-services.json"
+}

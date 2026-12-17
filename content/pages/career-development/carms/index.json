@@ -1,0 +1,30 @@
+{
+  "page_id": "LWS-055",
+  "title": "CaRMS",
+  "slug": "carms",
+  "new_draft_path": "/career-development/carms/",
+  "sidebar_level": 3,
+  "parent_path": "/career-development/",
+  "nav_order": 2,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "CaRMS",
+  "working_alt": "",
+  "is_hub": true,
+  "is_relocated_legacy": false,
+  "legacy": {
+    "legacy_title": "",
+    "legacy_breadcrumb": "",
+    "old_live_url": "",
+    "duplicate_menu_paths": [],
+    "snapshot_file": ""
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Career Development -> CaRMS",
+    "layer1_status": "New Theme/Topic Hub",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "CaRMS 101; timeline; couples match; CV, personal and reference letters; electives; interview preparation; research options; US NRMP; retire dated CaRMS 2024."
+  },
+  "blocks": []
+}

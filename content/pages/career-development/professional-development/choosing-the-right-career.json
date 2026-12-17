@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-043",
+  "title": "Choosing the RIGHT Career",
+  "slug": "choosing-the-right-career",
+  "new_draft_path": "/career-development/professional-development/choosing-the-right-career/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/professional-development/",
+  "nav_order": 107,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Professional Development",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Choosing the RIGHT Career",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 1 > Choosing the RIGHT Career",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/choosing-the-right-career/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__phase-1__choosing-the-right-career.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Career Advising -> Phase 1",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Combine into Phase 1 / Exploration subpage or accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p>During Phase 1, learners participate in a mandatory informative and interactive session: <a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/choosing-the-right-career-Oct-2019.pptx\">Choosing the RIGHT Career</a>.</p>\n<p>The RDoC website also provides other excellent resources for career planning, wellness and resiliency.<br/><br/>The <a href=\"https://www.cma.ca/canadian-specialty-profiles\">CMA Specialty Profiles</a> also provide valuable information.</p>\n</div>"
+    }
+  ]
+}

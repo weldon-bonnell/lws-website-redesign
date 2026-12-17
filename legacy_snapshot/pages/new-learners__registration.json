@@ -1,0 +1,27 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><img alt=\"\" height=\"295\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Registration.png\" width=\"770\"/></p>\n<p><strong>REGISTRATION IS AVAILABLE online <a href=\"https://www.mun.ca/regoff/registration-and-final-exams/medicine-registration/registering-for-medicine-courses/\">HERE</a></strong><br/><br/><strong>Phase 1 – Health and Its Promotions<br/>5710 – The Healthy Person<br/>5720 – Clinical Skills I<br/>5730 – Physician Competencies<br/>5740 – Community Engagement I</strong></p>\n<p>Once learners have registered for these courses, they will be enrolled in the Faculty of Medicine's Brightspace Online Orientation course within a couple of business days.  <br/><br/><a href=\"https://www.med.mun.ca/ugmecurriculum/default.aspx\">Undergraduate Medical Education - Curriculum Map (per year)</a></p>\n</div>",
+  "body_markdown": "![](https://www.mun.ca/medicine/media/production/medicine/images/lws/Registration.png)\n\n**REGISTRATION IS AVAILABLE online [HERE](https://www.mun.ca/regoff/registration-and-final-exams/medicine-registration/registering-for-medicine-courses/)**\n\n**Phase 1 – Health and Its Promotions\n5710 – The Healthy Person\n5720 – Clinical Skills I\n5730 – Physician Competencies\n5740 – Community Engagement I**\n\nOnce learners have registered for these courses, they will be enrolled in the Faculty of Medicine's Brightspace Online Orientation course within a couple of business days. \n\n[Undergraduate Medical Education - Curriculum Map (per year)](https://www.med.mun.ca/ugmecurriculum/default.aspx)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/registration/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Registration",
+  "legacy_title": "Registration",
+  "markdown_file": "markdown/new-learners__registration.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/registration/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/regoff/registration-and-final-exams/medicine-registration/registering-for-medicine-courses/",
+      "kind": "internal_mun",
+      "text": "HERE"
+    },
+    {
+      "href": "https://www.med.mun.ca/ugmecurriculum/default.aspx",
+      "kind": "external",
+      "text": "Undergraduate Medical Education - Curriculum Map (per year)"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/registration/",
+  "sidebar_occurrences": [
+    "New Learners > Registration"
+  ],
+  "snapshot_file": "pages/new-learners__registration.json"
+}

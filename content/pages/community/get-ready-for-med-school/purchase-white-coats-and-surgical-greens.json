@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-010",
+  "title": "Purchase White Coats and Surgical Greens",
+  "slug": "purchase-white-coats-and-surgical-greens",
+  "new_draft_path": "/community/get-ready-for-med-school/purchase-white-coats-and-surgical-greens/",
+  "sidebar_level": 4,
+  "parent_path": "/community/get-ready-for-med-school/",
+  "nav_order": 166,
+  "proposed_theme": "Community",
+  "proposed_topic": "Get Ready for Med School",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Purchase White Coats and Surgical Greens",
+    "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Purchase White Coats and Surgical Greens",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/purchase-white-coats-and-surgical-greens/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/new-learners__purchase-white-coats-and-surgical-greens.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (Incoming)",
+    "charlotte_master_ref": "Get Ready -> Scrubs/Supplies",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into Supplies & Equipment accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><strong><em>White</em></strong> <strong><em>Coats</em></strong></p>\n<p>The White Coat Ceremony is a special event for all medical students in the first year of the Doctor of Medicine (MD) program. It is the first event after entering medical school that officially welcomes you into the medical profession as you become a healthcare leader in the community. This event takes place in September—details will be provided. Please reach out to <a href=\"mailto:lwsevents@mun.ca\">lwsevents@mun.ca</a> for questions.</p>\n<p>Instructions for purchasing and embroidering your white coat are available in your D2L/Brightspace Class Shell.</p>\n<p><strong><img alt=\"\" height=\"372\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/white coat-498x372.jpg\" width=\"498\"/></strong></p>\n<p> </p>\n<p><strong>You should have your white coat purchased when you start Orientation. Arrangements will need to be made to have your coat embroidered before the White Coat Ceremony is held.</strong></p>\n<p> </p>\n</div>"
+    }
+  ]
+}

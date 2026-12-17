@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-008",
+  "title": "Incoming Learners FAQ",
+  "slug": "incoming-learners-faq",
+  "new_draft_path": "/community/get-ready-for-med-school/incoming-learners-faq/",
+  "sidebar_level": 4,
+  "parent_path": "/community/get-ready-for-med-school/",
+  "nav_order": 162,
+  "proposed_theme": "Community",
+  "proposed_topic": "Get Ready for Med School",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Incoming Learners FAQ",
+    "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Incoming Learners FAQ",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/incoming-learners-faq/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/new-learners__incoming-learners-faq.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (Incoming)",
+    "charlotte_master_ref": "Get Ready -> New Learners Q&A",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Evaluate: Keep as Level 4 FAQ or fold into grouped onboarding accordions"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><strong><span style=\"background-color: #ffa500;\">Q: When will we be receiving information about registering for courses? </span></strong><br/><br/>Registration for the MD program courses is completed via Memorial Self-Service. Refer to the <a data-cke-saved-href=\"https://www.mun.ca/regoff/registration/medicine/register.php\" href=\"https://www.mun.ca/regoff/registration/medicine/register.php\">Registrar’s Office website</a> for the courses you need to register for in Phase 1 Medical Studies and further instructions regarding registration. <br/><br/><strong><span style=\"background-color: #ffa500;\">Q: What if I'm having trouble setting up my MyMUN account?</span></strong><br/><br/>To create your account, please click <a data-cke-saved-href=\"https://www.mun.ca/cio/it-services/security-and-information-protection/mun-login/\" href=\"https://www.mun.ca/cio/it-services/security-and-information-protection/mun-login/\">here</a>. If you are experiencing technical difficulties or are unable to set up your MyMUN account, please contact the <a data-cke-saved-href=\"https://www.mun.ca/cio/need-help/\" href=\"https://www.mun.ca/cio/need-help/\">ITS Service Desk</a>. They will guide you through the process and can assist you via phone, email, or live chat.<br/><br/><strong><span style=\"background-color: #ffa500;\">Q: When is the deadline for tuition payments?</span></strong><br/> <br/>For new learners, please visit the <a data-cke-saved-href=\"https://www.mun.ca/finance/fees/tuition_fees/med_undergrad.php\" href=\"https://www.mun.ca/finance/fees/tuition_fees/med_undergrad.php\">Tuition and Fees Page for Undergraduate Medical Learners</a> for annual tuition fees and please see the <a data-cke-saved-href=\"https://www.mun.ca/regoff/registration-and-final-exams/important-dates-and-deadlines/\" href=\"https://www.mun.ca/regoff/registration-and-final-exams/important-dates-and-deadlines/\">Important Dates and Deadlines</a> page for further information on dates and deadlines.<br/><br/><strong><span style=\"background-color: #ffa500;\">Q: What is the start date for Orientation?</span></strong><br/><br/>Orientation takes place the second last week of August. You can find information on dates in your welcome letter, or email <a href=\"mailto:lws@mun.ca\">lws@mun.ca</a> if you are unsure. <br/><br/><strong><span style=\"background-color: #ffa500;\">Q: When do classes officially begin?</span></strong><br/><br/>Phase 1 learners will officially begin classes during the last week of August. <br/><br/><strong><span style=\"background-color: #ffa500;\">Q: When is the White Coat Ceremony? Also, do learners need to have their white coats purchased for Orientation Week, or can this be done at a later date? </span></strong><br/><br/>The White Coat Ceremony usally takes place the second last week of September. It is the first event after entering medical school that officially welcomes you into the medical profession as you become a health-care leader in the community. <em> </em></p>\n<p>You should have your white coat purchased when you start Orientation. Arrangements will need to be made to have your coat embroidered before the ceremony is held.</p>\n<p>Information, the official date, and how to buy and embroider your white coat is communicated in the D2L/Brightspace Class Shell. <br/><br/><strong><span style=\"background-color: #ffa500;\">Q: What is the schedule for Phase 1? When will the schedule be available?</span></strong><br/> <br/>The Phase 1 schedule will be distributed from the <a data-cke-saved-href=\"https://www.med.mun.ca/UGradME/Contacts.aspx\" href=\"https://www.mun.ca/medicine/administrative-departments/undergraduate-medical-education-ugme/\">UGME Office</a>. It will be distributed to learners in August.</p>\n</div>"
+    }
+  ]
+}

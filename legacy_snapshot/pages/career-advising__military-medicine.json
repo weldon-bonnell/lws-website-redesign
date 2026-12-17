@@ -1,0 +1,27 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p>The <strong>Canadian Forces (CF)</strong> offers many financial advantages to medical learners and residents if they are willing to serve in the Forces after they complete their training. You may wish to consider this option at some point in your medical education.<br/><br/>The <strong>Medical Officer Training Plan (MOTP) </strong>provides a path to a challenging and rewarding career.<br/><br/>Some of the paid benefits are :</p>\n<ul>\n<li>tuition and textbooks will be subsidized</li>\n<li>salary while in medical school and residency</li>\n<li>sizable recruitment bonus</li>\n<li>pension plan starts as soon as you join the program (includes medical school)</li>\n</ul>\n<p>In return, you will be required to apply to a Family Medicine Residency program, you will have a four-year return of service to the CAF, upon completion of your Family Medicine Residency, you could be posted to any military base in Canada. You will be expected to deploy on missions (e.g., conflict, post-conflict, humanitarian, etc.)</p>\n<p>You can view additional information <a href=\"https://www.cfms.org/what-we-do/student-affairs/motp\">here</a>. Contact <a href=\"mailto:lws@mun.ca\"><span style=\"color: #000080;\">LWS</span></a> for additional information.</p>\n<p> </p>\n<p> </p>\n</div>",
+  "body_markdown": "The **Canadian Forces (CF)** offers many financial advantages to medical learners and residents if they are willing to serve in the Forces after they complete their training. You may wish to consider this option at some point in your medical education.\n\nThe **Medical Officer Training Plan (MOTP)**provides a path to a challenging and rewarding career.\n\nSome of the paid benefits are :\n\n- tuition and textbooks will be subsidized\n- salary while in medical school and residency\n- sizable recruitment bonus\n- pension plan starts as soon as you join the program (includes medical school)\n\nIn return, you will be required to apply to a Family Medicine Residency program, you will have a four-year return of service to the CAF, upon completion of your Family Medicine Residency, you could be posted to any military base in Canada. You will be expected to deploy on missions (e.g., conflict, post-conflict, humanitarian, etc.)\n\nYou can view additional information [here](https://www.cfms.org/what-we-do/student-affairs/motp). Contact [LWS](mailto:lws@mun.ca) for additional information.",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/military-medicine/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Military Medicine",
+  "legacy_title": "Military Medicine",
+  "markdown_file": "markdown/career-advising__military-medicine.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/military-medicine/",
+  "outbound_links": [
+    {
+      "href": "https://www.cfms.org/what-we-do/student-affairs/motp",
+      "kind": "external",
+      "text": "here"
+    },
+    {
+      "href": "mailto:lws@mun.ca",
+      "kind": "mailto",
+      "text": "LWS"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/military-medicine/",
+  "sidebar_occurrences": [
+    "Career Advising > Military Medicine"
+  ],
+  "snapshot_file": "pages/career-advising__military-medicine.json"
+}

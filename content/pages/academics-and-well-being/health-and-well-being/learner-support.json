@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-035",
+  "title": "Learner Support",
+  "slug": "learner-support",
+  "new_draft_path": "/academics-and-well-being/health-and-well-being/learner-support/",
+  "sidebar_level": 4,
+  "parent_path": "/academics-and-well-being/health-and-well-being/",
+  "nav_order": 163,
+  "proposed_theme": "Academics and Well-Being",
+  "proposed_topic": "Health and Well-Being",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Learner Support",
+    "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Learner Support",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/learner-support/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/new-learners__learner-support.json"
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Redundant overview",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "P-10",
+    "layer1_5_candidate_note": "Candidate: Retire redundant overview page in Layer 1.5"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p>The Office of Learner Well-Being and Success presentation will take place during orientation which will provide a more in-depth overview of what the Office of Learner Well-Being and Success has to offer students. Here is a look at some of our supports and services.<br/><br/><strong>Well-Being</strong><br/> <br/>The primary mandate of the Office of Learner Well-Being and Success is to support undergraduate learners. Our office is a confidential space where learners can feel free to discuss personal matters without fear of judgement or retribution. </p>\n<p>LWS offers:</p>\n<ul>\n<li>Confidential counsultants and well-being coaching</li>\n<li>Referrals to appropriate services </li>\n<li>Support during academic remediation</li>\n<li>Disability and accommodation support</li>\n<li>Well-being programming and workshops</li>\n<li>Well-being events</li>\n</ul>\n<p><strong>Financial Support</strong><br/> <br/>Our staff provides learners with access to education about financial awareness and debt management. Our goal is to help you manage your debt and provide a practical cost and debt projection during your degree and understand how this will impact you as you start residency.<br/>  <br/>Medical learners may face unique financial challenges and are encouraged to contact us early in your program to help develop a practical plan to finance the cost of medical school.<br/><br/>Visit our <a href=\"/finances-and-funding/\">website</a> for more information about <a href=\"/finances-and-funding/personal-finances/cost-of-medical-school/\">the cost of medical school</a>, <a href=\"/finances-and-funding/personal-finances/health-insurance/\">health insurance</a>, <a href=\"/finances-and-funding/scholarships-and-funding/\">scholarships and bursaries</a>, and <a href=\"/finances-and-funding/scholarships-and-funding/academic-awards/\">other academic awards</a>. You can also feel free to consult our <a href=\"/finances-and-funding/personal-finances/financial-resources-video-series/\">Financial Resources Video Series</a>.<br/> </p>\n</div>"
+    }
+  ]
+}

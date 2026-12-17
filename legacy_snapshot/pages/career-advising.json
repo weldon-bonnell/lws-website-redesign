@@ -1,0 +1,22 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><strong>Career Advising </strong></p>\n<ul>\n<li>Our Directors will provide virtual meetings for learners requesting career advising services at this time. </li>\n<li><strong>To request an appointment with our Associate Dean or one of our Directors, please email </strong><strong><a href=\"mailto:lws@mun.ca?subject=Meeting%20Request\">lws@mun.ca</a>.</strong>​</li>\n</ul>\n<p><img alt=\"\" height=\"1920\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/CA-jan-2021.jpg\" width=\"2880\"/></p>\n<p><strong>MUN MedCAREERS</strong> is a career advising and planning program that will help you make a well-informed decision about your future medical speciality.<br/><br/>There are 4 phases to this program that roughly correspond to the 4 years of medical school.  The first 2 phases incorporate activities/events that occur mainly in the pre-clerkship years.  The last 2 phases provide resources primarily for learners in clerkship.<br/><br/>The <strong>MUN MedCAREERS</strong> career advising program:</p>\n<ul>\n<li>takes you through personality and self-assessment exercises that determine what motivates and inspires you</li>\n<li>offers presentations and seminars in a variety of specialty-related areas</li>\n<li>provides physician contacts who can guide you on elective selection and specialty choice</li>\n<li>provides access to other programs and resources related to residency application</li>\n</ul>\n<p>Contact us at <strong><a href=\"mailto:lws@mun.ca?subject=Meeting%20Request\">lws@mun.ca</a></strong></p>\n</div>",
+  "body_markdown": "**Career Advising**\n\n- Our Directors will provide virtual meetings for learners requesting career advising services at this time.\n- **To request an appointment with our Associate Dean or one of our Directors, please email****[lws@mun.ca](mailto:lws@mun.ca?subject=Meeting%20Request).**​\n\n![](https://www.mun.ca/medicine/media/production/medicine/images/lws/CA-jan-2021.jpg)\n\n**MUN MedCAREERS** is a career advising and planning program that will help you make a well-informed decision about your future medical speciality.\n\nThere are 4 phases to this program that roughly correspond to the 4 years of medical school. The first 2 phases incorporate activities/events that occur mainly in the pre-clerkship years. The last 2 phases provide resources primarily for learners in clerkship.\n\nThe **MUN MedCAREERS** career advising program:\n\n- takes you through personality and self-assessment exercises that determine what motivates and inspires you\n- offers presentations and seminars in a variety of specialty-related areas\n- provides physician contacts who can guide you on elective selection and specialty choice\n- provides access to other programs and resources related to residency application\n\nContact us at **[lws@mun.ca](mailto:lws@mun.ca?subject=Meeting%20Request)**",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising",
+  "legacy_title": "Career Advising",
+  "markdown_file": "markdown/career-advising.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/",
+  "outbound_links": [
+    {
+      "href": "mailto:lws@mun.ca?subject=Meeting%20Request",
+      "kind": "mailto",
+      "text": "lws@mun.ca"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/",
+  "sidebar_occurrences": [
+    "Career Advising"
+  ],
+  "snapshot_file": "pages/career-advising.json"
+}

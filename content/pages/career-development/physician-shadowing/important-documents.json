@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-076",
+  "title": "Important Documents",
+  "slug": "important-documents",
+  "new_draft_path": "/career-development/physician-shadowing/important-documents/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/physician-shadowing/",
+  "nav_order": 132,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Physician Shadowing",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Important Documents",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Physician Shadowing > Important Documents",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/important-documents/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__physician-shadowing__important-documents.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Physician Shadowing",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep as Level 4 subpage or fold into Physician Shadowing grouped accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<ul>\n<li><a href=\"https://www.mun.ca/medicine/about-us/policies-and-procedures/browse-policies/university-policy/\">Physican Shadowing Guidelines</a></li>\n</ul>\n<p>Please download, complete and submit the forms below if necessary, to The Office of LWS at medadvising@mun.ca. </p>\n<ul>\n<li><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Registration-Form-20221209.pdf\">Registration Form</a></li>\n<li><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Shadowing Presentation 2022.pptx\">Shadowing Presentation</a></li>\n<li><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Physician-Participation-Form-20211021.pdf\">Physician Participation Form</a></li>\n<li><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Learner Speciality Selection Form_11-30-22.pdf\">Learner Speciality Selection Form</a></li>\n<li><a href=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Shadowing Hours Log.docx\">Shadowing Hours Log </a></li>\n</ul>\n</div>"
+    }
+  ]
+}

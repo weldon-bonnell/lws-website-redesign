@@ -1,0 +1,16 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p> </p>\n<p><img alt=\"\" height=\"361\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/FinancialServicesBanner-(4).jpg\" width=\"770\"/></p>\n<p>If you would like to discuss your financial needs and goals or <br/>need more information about our financial resources, services and programs, please contact us:<br/><strong>lwsfinancial@mun.ca</strong></p>\n<p><img alt=\"\" height=\"400\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/learntheropes.jpg\" width=\"800\"/></p>\n<p>Explore the sidebar tabs for more information about our financial resources, services and programs.</p>\n</div>",
+  "body_markdown": "![](https://www.mun.ca/medicine/media/production/medicine/images/lws/FinancialServicesBanner-(4).jpg)\n\nIf you would like to discuss your financial needs and goals or \nneed more information about our financial resources, services and programs, please contact us:\n**lwsfinancial@mun.ca**\n\n![](https://www.mun.ca/medicine/media/production/medicine/images/lws/learntheropes.jpg)\n\nExplore the sidebar tabs for more information about our financial resources, services and programs.",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance",
+  "legacy_title": "Financial Guidance",
+  "markdown_file": "markdown/financial-guidance.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/",
+  "outbound_links": [],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/",
+  "sidebar_occurrences": [
+    "Financial Guidance"
+  ],
+  "snapshot_file": "pages/financial-guidance.json"
+}

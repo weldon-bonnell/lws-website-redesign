@@ -1,0 +1,30 @@
+{
+  "page_id": "LWS-002",
+  "title": "Community",
+  "slug": "community",
+  "new_draft_path": "/community/",
+  "sidebar_level": 2,
+  "parent_path": "/",
+  "nav_order": 1,
+  "proposed_theme": "Community",
+  "proposed_topic": "Community",
+  "working_alt": "Student Life / Learner Life",
+  "is_hub": true,
+  "is_relocated_legacy": false,
+  "legacy": {
+    "legacy_title": "",
+    "legacy_breadcrumb": "",
+    "old_live_url": "",
+    "duplicate_menu_paths": [],
+    "snapshot_file": ""
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Theme: Community",
+    "layer1_status": "New Theme/Topic Hub",
+    "priority_flag": "P-01",
+    "layer1_5_candidate_note": "Theme Hub — Intro + Mobile-first child navigation"
+  },
+  "blocks": []
+}

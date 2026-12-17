@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-062",
+  "title": "Electives",
+  "slug": "electives",
+  "new_draft_path": "/career-development/carms/electives/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/carms/",
+  "nav_order": 124,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "CaRMS",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Electives",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > Electives",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/electives/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__phase-4__electives.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "CaRMS -> Electives",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Evaluate: Keep as Level 4 Subpage vs. Accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p>Electives can be used to explore a specific specialty in order to see if it is a good match for you. The Electives and Selectives Coordinators also give an information session on '<a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/ElecSelec_Class_2016_1.pptx\">Electives and Selectives</a>' each year.</p>\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/CURRENT SELECTIVES ONE PAGER v June 8 2022.pdf\">The Selective Experience – One Pager</a></p>\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/CURRENT P2P One Pager v Nov 27 2021.pdf\">The Progression to Postgraduate Experience – One Pager</a></p>\n<p>For questions regarding arrangement of electives and selectives, please email <a href=\"mailto:ugme.electives@med.mun.ca\">ugme.electives@med.mun.ca</a>.<br/><br/><strong>The AFMC Student Portal</strong> <br/><br/>To facilitate application for visiting electives, AFMC has developed the <a href=\"https://www.afmcstudentportal.ca/\">Student Portal</a> where learners can register and see what electives are available as well as information regarding processes, cancellation dates, etc. The Portal will roll out at different times for each university.<br/><br/>AFMC has a number of useful videos to help you navigate the portal. <br/><br/>These <span style=\"text-decoration: underline;\"><strong>videos</strong></span> will enable you to:</p>\n<ul>\n<li>outline the visiting electives applications procedures for Canadian medical schools.</li>\n<li>find the Canadian medical school websites and contact the appropriate personnel for further information on visiting electives opportunities at each school.</li>\n<li>recognize the time-sensitive nature of application submission, cancellation and other deadlines.</li>\n<li>identify that certain behaviours (e.g., double-booking, not following cancellation deadlines, forbidden preceptor contact for electives planning purposes) may reflect negatively on a learner's professional record.</li>\n<li>delineate the purpose and benefit of the AFMC Student Portal.</li>\n</ul>\n<p><strong>Elective Guidance</strong></p>\n<p>Our LWS <a href=\"/about/staff/\">Directors</a> are available to provide advice regarding elective choices. Learners can request an appointment through <a href=\"https://outlook.office365.com/owa/calendar/bookingslws@MUNL.onmicrosoft.com/bookings/\">LWS Bookings</a> (please use your @mun.ca email address to access) or <a href=\"mailto:medadvising@mun.ca?subject=Electives%20Guidance\">medadvising@mun.ca</a>. Learners are also encouraged to seek advice from senior medical learners, residents and preceptors.</p>\n</div>"
+    }
+  ]
+}

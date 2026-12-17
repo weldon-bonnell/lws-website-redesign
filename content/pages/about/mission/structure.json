@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-106",
+  "title": "Structure",
+  "slug": "structure",
+  "new_draft_path": "/about/mission/structure/",
+  "sidebar_level": 4,
+  "parent_path": "/about/mission/",
+  "nav_order": 103,
+  "proposed_theme": "About",
+  "proposed_topic": "Mission",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Structure",
+    "legacy_breadcrumb": "Learner Well-Being and Success > About Us > Structure",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/structure/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/about-us__structure.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "About -> Structure Charts",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep Structure Charts (NL, PEI, Residents) cleanly under Mission or dedicated Level 4 subpage"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Org chart LWS w PEI August 2026.pptx\">The Office of Learner Well-Being &amp; Success Organizational Chart</a></p>\n</div>"
+    }
+  ]
+}

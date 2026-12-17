@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-105",
+  "title": "Strategy",
+  "slug": "strategy",
+  "new_draft_path": "/about/mission/strategy/",
+  "sidebar_level": 4,
+  "parent_path": "/about/mission/",
+  "nav_order": 102,
+  "proposed_theme": "About",
+  "proposed_topic": "Mission",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Strategy",
+    "legacy_breadcrumb": "Learner Well-Being and Success > About Us > Strategy",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/strategy/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/about-us__strategy.json"
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "About -> Mission",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into Mission section / PDF link"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><img alt=\"\" height=\"2318\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/LWS-StrategyMap_portraitLG.jpg\" width=\"750\"/></p>\n</div>"
+    }
+  ]
+}

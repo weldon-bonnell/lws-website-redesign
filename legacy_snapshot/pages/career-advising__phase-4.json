@@ -1,0 +1,52 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><strong>Getting into Residency</strong><br/><br/>If you have navigated through the first 3 Phases and participated in most, or all, of the activities and events, you are well on your way to the CaRMS Match.  <br/><br/>These additional links are intended to complete Phase 4 and assist you with the interview process - the last step on your way to the residency of your choice.</p>\n<ul>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/electives/\">Electives</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/carms-preparation/\">CaRMS Preparation</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/\">Interviews</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/virtual-opportunities-to-support-career-planning/\">Virtual opportunities to support your career planning</a></li>\n</ul>\n<p><strong>Preparing for Residency</strong><br/><br/><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/National-Residency-Registration-Requirements-EN-2021.pdf\">National Residency Registration Requirements</a></p>\n<p><a href=\"https://www.carms.ca/match/r-1-main-residency-match/program-descriptions/\">CaRMS Program Descriptions</a></p>\n<p>Dress Code: The Faculty of Medicine is attached to The Health Sciences Centre which adheres to the following <a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Dress Code.pdf\">dress code</a>, please ensure you adhere to this dress code at all times.</p>\n<p> </p>\n<p> </p>\n</div>",
+  "body_markdown": "**Getting into Residency**\n\nIf you have navigated through the first 3 Phases and participated in most, or all, of the activities and events, you are well on your way to the CaRMS Match. \n\nThese additional links are intended to complete Phase 4 and assist you with the interview process - the last step on your way to the residency of your choice.\n\n- [Electives](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/electives/)\n- [CaRMS Preparation](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/carms-preparation/)\n- [Interviews](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/)\n- [Virtual opportunities to support your career planning](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/virtual-opportunities-to-support-career-planning/)\n\n**Preparing for Residency**\n\n[National Residency Registration Requirements](https://www.mun.ca/medicine/media/production/medicine/documents/lws/National-Residency-Registration-Requirements-EN-2021.pdf)\n\n[CaRMS Program Descriptions](https://www.carms.ca/match/r-1-main-residency-match/program-descriptions/)\n\nDress Code: The Faculty of Medicine is attached to The Health Sciences Centre which adheres to the following [dress code](https://www.mun.ca/medicine/media/production/medicine/documents/lws/Dress Code.pdf), please ensure you adhere to this dress code at all times.",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4",
+  "legacy_title": "Phase 4",
+  "markdown_file": "markdown/career-advising__phase-4.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/electives/",
+      "kind": "internal_lws",
+      "text": "Electives"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/carms-preparation/",
+      "kind": "internal_lws",
+      "text": "CaRMS Preparation"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/",
+      "kind": "internal_lws",
+      "text": "Interviews"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/virtual-opportunities-to-support-career-planning/",
+      "kind": "internal_lws",
+      "text": "Virtual opportunities to support your career planning"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/National-Residency-Registration-Requirements-EN-2021.pdf",
+      "kind": "document",
+      "text": "National Residency Registration Requirements"
+    },
+    {
+      "href": "https://www.carms.ca/match/r-1-main-residency-match/program-descriptions/",
+      "kind": "external",
+      "text": "CaRMS Program Descriptions"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/Dress Code.pdf",
+      "kind": "document",
+      "text": "dress code"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/",
+  "sidebar_occurrences": [
+    "Career Advising > Phase 4"
+  ],
+  "snapshot_file": "pages/career-advising__phase-4.json"
+}

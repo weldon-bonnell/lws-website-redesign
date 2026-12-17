@@ -1,0 +1,37 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><img alt=\"\" height=\"276\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/ImmunizationInformation.png\" width=\"779\"/></p>\n<p><strong>Immunizations</strong> required for medical school are explained in detail below. These are to be completed and submitted to <a href=\"mailto:immunize@mun.ca\">Missy Power</a> at Memorial’s Student Wellness and Counselling Centre as soon as they are completed. Due to the nature of your program, you will require ongoing immunizations and require appropriate documentation for the same. It is in your best interest to have all immunizations related to your program administered at the Student Wellness and Counselling Centre as this ensures all your records are up to date and in one database. The Student Wellness and Counselling Centre will not verify ANY immunizations not properly documented, that was not given at the Student Wellness and Counselling Centre.<br/><br/><strong><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Medical Student Immunization Requirements 2026.docx\">MUN Students NL Campus</a></strong></p>\n<p><strong><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/PEI Medical Student Immunization Requirements 2026.docx\">MUN Students PEI Campus</a></strong></p>\n<p><br/>If you have any questions at all relating to Immunization and Communicable Disease Requirements, please contact:<br/><br/><strong>Missy Power RN BN MPH</strong><br/>Student Wellness and Counselling Centre UC- 5000<br/>Memorial University of Newfoundland<br/>St. John’s, Newfoundland<br/>A1C 5S7<br/>Fax: 709-864-2087<br/><a href=\"mailto:immunize@mun.ca\">immunize@mun.ca</a></p>\n</div>",
+  "body_markdown": "![](https://www.mun.ca/medicine/media/production/medicine/images/lws/ImmunizationInformation.png)\n\n**Immunizations** required for medical school are explained in detail below. These are to be completed and submitted to [Missy Power](mailto:immunize@mun.ca) at Memorial’s Student Wellness and Counselling Centre as soon as they are completed. Due to the nature of your program, you will require ongoing immunizations and require appropriate documentation for the same. It is in your best interest to have all immunizations related to your program administered at the Student Wellness and Counselling Centre as this ensures all your records are up to date and in one database. The Student Wellness and Counselling Centre will not verify ANY immunizations not properly documented, that was not given at the Student Wellness and Counselling Centre.\n\n**[MUN Students NL Campus](https://www.mun.ca/medicine/media/production/medicine/documents/lws/Medical Student Immunization Requirements 2026.docx)**\n\n**[MUN Students PEI Campus](https://www.mun.ca/medicine/media/production/medicine/documents/lws/PEI Medical Student Immunization Requirements 2026.docx)**\n\nIf you have any questions at all relating to Immunization and Communicable Disease Requirements, please contact:\n\n**Missy Power RN BN MPH**\nStudent Wellness and Counselling Centre UC- 5000\nMemorial University of Newfoundland\nSt. John’s, Newfoundland\nA1C 5S7\nFax: 709-864-2087\n[immunize@mun.ca](mailto:immunize@mun.ca)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/immunization-information/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Immunization Information",
+  "legacy_title": "Immunization Information",
+  "markdown_file": "markdown/new-learners__immunization-information.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/immunization-information/",
+  "outbound_links": [
+    {
+      "href": "mailto:immunize@mun.ca",
+      "kind": "mailto",
+      "text": "Missy Power"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/Medical Student Immunization Requirements 2026.docx",
+      "kind": "document",
+      "text": "MUN Students NL Campus"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/PEI Medical Student Immunization Requirements 2026.docx",
+      "kind": "document",
+      "text": "MUN Students PEI Campus"
+    },
+    {
+      "href": "mailto:immunize@mun.ca",
+      "kind": "mailto",
+      "text": "immunize@mun.ca"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/immunization-information/",
+  "sidebar_occurrences": [
+    "New Learners > Immunization Information"
+  ],
+  "snapshot_file": "pages/new-learners__immunization-information.json"
+}

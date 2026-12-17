@@ -1,0 +1,32 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><span style=\"font-weight: 400;\">The office of Learner Well-being and Success can help you excel in your academic journey, whether through university-wide resources or personalized support from our team. We offer tailored services like time management workshops, feedback sessions and strengths-based coaching.</span></p>\n<p><span style=\"font-weight: 400;\">From preparation to post-meeting debrief, we’ll help you navigate discussions about your academic progress with faculty. Reach out to learn how we can support your academic success, </span><a href=\"mailto:lws@mun.ca\"><span style=\"font-weight: 400;\">lws@mun.ca</span></a><span style=\"font-weight: 400;\">.  <br/></span></p>\n<p><span style=\"font-weight: 400;\">Undergraduate university wide-resources: </span><span style=\"font-weight: 400;\"><a href=\"https://www.mun.ca/munup/academic-success-centre/\">Academic Success Centre </a></span></p>\n<p><span style=\"font-weight: 400;\">Postgraduate academic resources: <a href=\"https://www.mun.ca/medicine/pgme/\">Postgraduate Medical Education Office</a> </span></p>\n</div>",
+  "body_markdown": "The office of Learner Well-being and Success can help you excel in your academic journey, whether through university-wide resources or personalized support from our team. We offer tailored services like time management workshops, feedback sessions and strengths-based coaching.\n\nFrom preparation to post-meeting debrief, we’ll help you navigate discussions about your academic progress with faculty. Reach out to learn how we can support your academic success, [lws@mun.ca](mailto:lws@mun.ca).\n\nUndergraduate university wide-resources: [Academic Success Centre](https://www.mun.ca/munup/academic-success-centre/)\n\nPostgraduate academic resources: [Postgraduate Medical Education Office](https://www.mun.ca/medicine/pgme/)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/academic-success/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Academic Success",
+  "legacy_title": "Academic Success",
+  "markdown_file": "markdown/well-being__academic-success.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/academic-success/",
+  "outbound_links": [
+    {
+      "href": "mailto:lws@mun.ca",
+      "kind": "mailto",
+      "text": "lws@mun.ca"
+    },
+    {
+      "href": "https://www.mun.ca/munup/academic-success-centre/",
+      "kind": "internal_mun",
+      "text": "Academic Success Centre"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/pgme/",
+      "kind": "internal_mun",
+      "text": "Postgraduate Medical Education Office"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/academic-success/",
+  "sidebar_occurrences": [
+    "Well-Being > Academic Success"
+  ],
+  "snapshot_file": "pages/well-being__academic-success.json"
+}

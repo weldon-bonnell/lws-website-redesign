@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-030",
+  "title": "For Faculty & Staff",
+  "slug": "for-faculty-and-staff",
+  "new_draft_path": "/academics-and-well-being/academic-supports/for-faculty-and-staff/",
+  "sidebar_level": 4,
+  "parent_path": "/academics-and-well-being/academic-supports/",
+  "nav_order": 154,
+  "proposed_theme": "Academics and Well-Being",
+  "proposed_topic": "Academic Supports",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "For Faculty & Staff",
+    "legacy_breadcrumb": "Learner Well-Being and Success > For Faculty & Staff",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/for-faculty--staff/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/for-faculty--staff.json"
+  },
+  "metadata": {
+    "audience_scope": "Faculty and Staff",
+    "audience_note": "",
+    "charlotte_master_ref": "Omitted in MASTER (Restored)",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "P-07",
+    "layer1_5_candidate_note": "Distribute into labelled For Faculty and Staff sections on Academic Supports, Mistreatment, and Professional Development (or retain concise referral page)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<h2>The Office of Learner Well-Being &amp; Success Resources for Faculty and Staff</h2>\n<p>We work closely with all faculty and staff to foster environments in which all learners can thrive.</p>\n<ul>\n<li>\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/LWS-InfoPoster.pdf\">Office of Learner Well-Being &amp; Success</a></p>\n</li>\n<li>\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Org chart LWS October 2026.pptx\">Office of Learner Well-Being and Success Organizational Chart </a></p>\n</li>\n<li>\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/LWS by topic then staff info for learners October 2026.docx\">Office Contacts General Inquiries and Assistance</a></p>\n</li>\n<li>\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/The Office of Learner Well-Being  Success (53).pdf\">Postgraduate Medical Learner Well-Being Network</a></p>\n</li>\n<li><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/UGME Learner Well-Being Process Map.pdf\">UGME Learner Well-Being Process Map</a></li>\n<li>\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/The Office of Learner Well-Being  Success (30).pdf\">PGME Learner Well-Being Access Points Map</a></p>\n</li>\n<li>\n<p><a href=\"https://www.practicenl.ca/?/default.asp\">Connect our Learners with Employers in Newfoundland and Labrador</a></p>\n</li>\n<li>\n<p><a href=\"mailto:lws@mun.ca?subject=LWS%20Meeting%20Request\">Invite us to Speak to Your Clinical Discipline or Residency Program</a> </p>\n</li>\n</ul>\n<ul>\n<li>\n<p><a href=\"https://www.mun.ca/student/faculty-staff/\">Bring Well-Being &amp; Success into the Learning Environment</a></p>\n</li>\n<li>\n<p><a href=\"https://www.mun.ca/student/faculty-staff/accessible/\">Make Your Learning Environment Accessible</a></p>\n</li>\n<li>\n<p><a href=\"https://www.mun.ca/student/faculty-staff/accessible/materials.php\">Creating Accessible Materials</a></p>\n</li>\n<li>\n<p><a href=\"https://www.mun.ca/student/faculty-staff/accessible/support.php\">Test &amp; Exam Accommodation Support</a></p>\n</li>\n<li>\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Medical-student-wellbeing-consensus-statement-from-Australia-and-New-Zealand.pdf\">Medical Student Well-Being Consensus Statement</a></p>\n</li>\n<li><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Implementing-a-well-being-program.pdf\">Guideline for Implementing a Well-Being Program</a></li>\n<li>\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Inclusive-Medical-Education-Guidance-on-medical-program-applicants-and-students-with-a-disability-Apr-2021-1.pdf\">Guidance on medical program applicants and students with a disability</a></p>\n</li>\n</ul>\n<p>​The Office of Learner Well-Being &amp; Success is committed to providing resources and support for undergraduate and postgraduate medical learners to realize their full potential. To help program directors and faculty better understand how we do this and enable them to also foster well-being and success in the learning environment, we have organized here in a concise format the information and resources that they might find most useful. We encourage users of this site to <a href=\"mailto:lws@mun.ca\">provide feedback</a> so that we may continue to enhance our content. </p>\n<div></div>\n<div><img alt=\"\" height=\"557\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/For-the-sake-of-your-success.png\" width=\"750\"/></div>\n</div>"
+    }
+  ]
+}

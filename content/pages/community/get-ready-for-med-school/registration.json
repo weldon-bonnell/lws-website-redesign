@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-011",
+  "title": "Registration",
+  "slug": "registration",
+  "new_draft_path": "/community/get-ready-for-med-school/registration/",
+  "sidebar_level": 4,
+  "parent_path": "/community/get-ready-for-med-school/",
+  "nav_order": 167,
+  "proposed_theme": "Community",
+  "proposed_topic": "Get Ready for Med School",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Registration",
+    "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Registration",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/registration/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/new-learners__registration.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (Incoming)",
+    "charlotte_master_ref": "Get Ready -> Registration",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Evaluate: Keep as Level 4 Subpage vs. Accordion — Redirect Alert: Admissions links directly here"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><img alt=\"\" height=\"295\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Registration.png\" width=\"770\"/></p>\n<p><strong>REGISTRATION IS AVAILABLE online <a href=\"https://www.mun.ca/regoff/registration-and-final-exams/medicine-registration/registering-for-medicine-courses/\">HERE</a></strong><br/><br/><strong>Phase 1 – Health and Its Promotions<br/>5710 – The Healthy Person<br/>5720 – Clinical Skills I<br/>5730 – Physician Competencies<br/>5740 – Community Engagement I</strong></p>\n<p>Once learners have registered for these courses, they will be enrolled in the Faculty of Medicine's Brightspace Online Orientation course within a couple of business days.  <br/><br/><a href=\"https://www.med.mun.ca/ugmecurriculum/default.aspx\">Undergraduate Medical Education - Curriculum Map (per year)</a></p>\n</div>"
+    }
+  ]
+}

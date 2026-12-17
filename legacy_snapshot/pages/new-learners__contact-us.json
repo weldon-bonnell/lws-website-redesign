@@ -1,0 +1,37 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><strong>OFFICE OF LEARNER WELL-BEING AND SUCCESS <br/>FACULTY OF MEDICINE<br/></strong>39 Clinch Crescent, Room M2M115 <br/>St. John's, NL, A1B 3V6<br/>T: 709 864 6333<br/>T: 1 (877) 794 9740 (toll-free anywhere in Canada)<br/>F: 709 864 6360<br/><a href=\"mailto:lws@mun.ca\">lws@mun.ca</a><br/><a href=\"https://www.mun.ca/medicine/\">www.mun.ca/medicine</a><br/> <br/><strong>Stay Up To Date</strong><br/> Want the latest information? Follow us on:</p>\n<p><a href=\"https://www.facebook.com/munmedLWS\">https://www.facebook.com/munmedLWS</a></p>\n<p><a href=\"https://www.instagram.com/munmed.lws/\">https://www.instagram.com/munmed.lws/</a> </p>\n<p> </p>\n</div>",
+  "body_markdown": "**OFFICE OF LEARNER WELL-BEING AND SUCCESS \nFACULTY OF MEDICINE**39 Clinch Crescent, Room M2M115 \nSt. John's, NL, A1B 3V6\nT: 709 864 6333\nT: 1 (877) 794 9740 (toll-free anywhere in Canada)\nF: 709 864 6360\n[lws@mun.ca](mailto:lws@mun.ca)\n[www.mun.ca/medicine](https://www.mun.ca/medicine/)\n \n**Stay Up To Date**\n Want the latest information? Follow us on:\n\n[https://www.facebook.com/munmedLWS](https://www.facebook.com/munmedLWS)\n\n[https://www.instagram.com/munmed.lws/](https://www.instagram.com/munmed.lws/)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/contact-us/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Contact Us",
+  "legacy_title": "Contact Us",
+  "markdown_file": "markdown/new-learners__contact-us.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/contact-us/",
+  "outbound_links": [
+    {
+      "href": "mailto:lws@mun.ca",
+      "kind": "mailto",
+      "text": "lws@mun.ca"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/",
+      "kind": "internal_mun",
+      "text": "www.mun.ca/medicine"
+    },
+    {
+      "href": "https://www.facebook.com/munmedLWS",
+      "kind": "external",
+      "text": "https://www.facebook.com/munmedLWS"
+    },
+    {
+      "href": "https://www.instagram.com/munmed.lws/",
+      "kind": "external",
+      "text": "https://www.instagram.com/munmed.lws/"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/contact-us/",
+  "sidebar_occurrences": [
+    "New Learners > Contact Us"
+  ],
+  "snapshot_file": "pages/new-learners__contact-us.json"
+}

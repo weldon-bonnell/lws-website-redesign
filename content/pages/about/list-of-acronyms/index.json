@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-112",
+  "title": "List of Acronyms",
+  "slug": "list-of-acronyms",
+  "new_draft_path": "/about/list-of-acronyms/",
+  "sidebar_level": 3,
+  "parent_path": "/about/",
+  "nav_order": 5,
+  "proposed_theme": "About",
+  "proposed_topic": "List of Acronyms",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "List of Acronyms (Homepage Element)",
+    "legacy_breadcrumb": "Learner Well-Being and Success > List of Acronyms (Homepage Element)",
+    "old_live_url": "https://drive.google.com/file/d/1oza97UOxbUsy9ZRqIr6OnB3jkIqe8F74/view?usp=sharing",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/index.json"
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "About -> List of Acronyms (L3)",
+    "layer1_status": "Homepage Element",
+    "priority_flag": "P-10",
+    "layer1_5_candidate_note": "Audit currency; confirm standalone Level 3 page vs. accordion under About / Get Ready"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<p><a href=\"https://drive.google.com/file/d/1oza97UOxbUsy9ZRqIr6OnB3jkIqe8F74/view?usp=sharing\">Click Here for a list of Acronyms</a></p>"
+    }
+  ]
+}

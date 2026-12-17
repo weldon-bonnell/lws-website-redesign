@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-038",
+  "title": "Mistreatment",
+  "slug": "mistreatment",
+  "new_draft_path": "/academics-and-well-being/mistreatment/",
+  "sidebar_level": 3,
+  "parent_path": "/academics-and-well-being/",
+  "nav_order": 3,
+  "proposed_theme": "Academics and Well-Being",
+  "proposed_topic": "Mistreatment",
+  "working_alt": "",
+  "is_hub": true,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Professionalism & Mistreatment",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Research & Policies > Professionalism & Mistreatment",
+    "old_live_url": "https://www.mun.ca/medicine/current-learners/professionalism-and-mistreatment/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": ""
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "Restored to L3 (Accreditation)",
+    "layer1_status": "External Sidebar Pointer",
+    "priority_flag": "P-03",
+    "layer1_5_candidate_note": "External FoM sidebar pointer — keep Mistreatment prominently at Level 3 and on Homepage"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class='external-pointer-note'><p><strong>Legacy External / Cross-Unit Sidebar Pointer:</strong> On the current live LWS website, this sidebar menu item links directly to a page outside the LWS subtree (preserved without crawling outside LWS per Phase 1 guardrails).</p><p>Live destination: <a href='https://www.mun.ca/medicine/current-learners/professionalism-and-mistreatment/' target='_blank' rel='noopener'>https://www.mun.ca/medicine/current-learners/professionalism-and-mistreatment/</a></p></div>"
+    }
+  ]
+}

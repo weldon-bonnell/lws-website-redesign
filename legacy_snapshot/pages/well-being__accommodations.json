@@ -1,0 +1,32 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><em><span style=\"font-weight: 400;\">Supporting students with disabilities and neurodivergent students</span></em><span style=\"font-weight: 400;\">  <br/></span></p>\n<p><a href=\"https://www.mun.ca/student/accessibility-services/\"><span style=\"font-weight: 400;\">Undergraduate and postgraduate medical learners can access academic accommodations from the Blundon centre </span></a></p>\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/pgme/NLHS%20-%20Initial%20Request%20for%20Medical%20Accommodation.pdf\">Postgraduate learners can access workplace/clinical accommodations through NLHS</a></p>\n<p><span style=\"font-weight: 400;\">Learner Well-being and Success staff can help you navigate the accommodation process, and how to access support. <br/></span><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/book-a-consultation/\">Click here to book a consultation</a>.<span style=\"font-weight: 400;\"> <br/></span></p>\n</div>",
+  "body_markdown": "*Supporting students with disabilities and neurodivergent students*\n\n[Undergraduate and postgraduate medical learners can access academic accommodations from the Blundon centre](https://www.mun.ca/student/accessibility-services/)\n\n[Postgraduate learners can access workplace/clinical accommodations through NLHS](https://www.mun.ca/medicine/media/production/medicine/documents/pgme/NLHS%20-%20Initial%20Request%20for%20Medical%20Accommodation.pdf)\n\nLearner Well-being and Success staff can help you navigate the accommodation process, and how to access support. \n[Click here to book a consultation](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/book-a-consultation/).",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/accommodations/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Accommodations",
+  "legacy_title": "Accommodations",
+  "markdown_file": "markdown/well-being__accommodations.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/accommodations/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/student/accessibility-services/",
+      "kind": "internal_mun",
+      "text": "Undergraduate and postgraduate medical learners can access academic accommodations from the Blundon centre"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/pgme/NLHS%20-%20Initial%20Request%20for%20Medical%20Accommodation.pdf",
+      "kind": "document",
+      "text": "Postgraduate learners can access workplace/clinical accommodations through NLHS"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/book-a-consultation/",
+      "kind": "internal_lws",
+      "text": "Click here to book a consultation"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/accommodations/",
+  "sidebar_occurrences": [
+    "Well-Being > Accommodations"
+  ],
+  "snapshot_file": "pages/well-being__accommodations.json"
+}

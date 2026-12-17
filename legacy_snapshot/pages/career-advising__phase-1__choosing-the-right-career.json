@@ -1,0 +1,27 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p>During Phase 1, learners participate in a mandatory informative and interactive session: <a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/choosing-the-right-career-Oct-2019.pptx\">Choosing the RIGHT Career</a>.</p>\n<p>The RDoC website also provides other excellent resources for career planning, wellness and resiliency.<br/><br/>The <a href=\"https://www.cma.ca/canadian-specialty-profiles\">CMA Specialty Profiles</a> also provide valuable information.</p>\n</div>",
+  "body_markdown": "During Phase 1, learners participate in a mandatory informative and interactive session: [Choosing the RIGHT Career](https://www.mun.ca/medicine/media/production/medicine/documents/lws/choosing-the-right-career-Oct-2019.pptx).\n\nThe RDoC website also provides other excellent resources for career planning, wellness and resiliency.\n\nThe [CMA Specialty Profiles](https://www.cma.ca/canadian-specialty-profiles) also provide valuable information.",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/choosing-the-right-career/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 1 > Choosing the RIGHT Career",
+  "legacy_title": "Choosing the RIGHT Career",
+  "markdown_file": "markdown/career-advising__phase-1__choosing-the-right-career.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/choosing-the-right-career/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/choosing-the-right-career-Oct-2019.pptx",
+      "kind": "document",
+      "text": "Choosing the RIGHT Career"
+    },
+    {
+      "href": "https://www.cma.ca/canadian-specialty-profiles",
+      "kind": "external",
+      "text": "CMA Specialty Profiles"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/choosing-the-right-career/",
+  "sidebar_occurrences": [
+    "Career Advising > Phase 1 > Choosing the RIGHT Career"
+  ],
+  "snapshot_file": "pages/career-advising__phase-1__choosing-the-right-career.json"
+}

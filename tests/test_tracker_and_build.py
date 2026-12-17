@@ -1,0 +1,174 @@
+"""Integration tests for tracker CSV/XLSX export and static HTML site build (v0.1.0)."""
+
+import csv
+import tempfile
+import unittest
+from pathlib import Path
+
+from bs4 import BeautifulSoup
+import openpyxl
+
+from scripts.build_site import build_static_site
+from scripts.common import LWS_ROOT_URL
+from scripts.generate_tracker import export_tracker_csv, export_tracker_xlsx
+from scripts.map_layer1 import map_snapshot_to_content
+
+
+class TestTrackerAndBuild(unittest.TestCase):
+    """Verify CSV/XLSX tracker output and wireframe-plain mobile-first HTML build."""
+
+    def setUp(self):
+        self.snapshot = {
+            "root_url": LWS_ROOT_URL,
+            "pages": [
+                {
+                    "old_live_url": LWS_ROOT_URL,
+                    "final_url": LWS_ROOT_URL,
+                    "http_status": 200,
+                    "legacy_title": "Learner Well-Being and Success",
+                    "legacy_breadcrumb": "Learner Well-Being and Success",
+                    "body_html": "<p>Welcome message.</p>",
+                    "body_markdown": "Welcome message.",
+                    "sidebar_occurrences": ["Learner Well-Being and Success"],
+                    "outbound_links": [],
+                    "snapshot_file": "pages/index.json",
+                },
+                {
+                    "old_live_url": LWS_ROOT_URL + "financial-guidance/housing/",
+                    "final_url": LWS_ROOT_URL + "financial-guidance/housing/",
+                    "http_status": 200,
+                    "legacy_title": "Housing",
+                    "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Housing",
+                    "body_html": "<p>Housing details for St. John's and PEI.</p>",
+                    "body_markdown": "Housing details.",
+                    "sidebar_occurrences": ["Financial Guidance > Housing"],
+                    "outbound_links": [],
+                    "snapshot_file": "pages/financial-guidance__housing.json",
+                },
+                {
+                    "old_live_url": LWS_ROOT_URL + "career-advising/physician-shadowing/",
+                    "final_url": LWS_ROOT_URL + "career-advising/physician-shadowing/",
+                    "http_status": 200,
+                    "legacy_title": "Physician Shadowing",
+                    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Physician Shadowing",
+                    "body_html": "<p>Shadowing guide.</p>",
+                    "body_markdown": "Shadowing guide.",
+                    "sidebar_occurrences": [
+                        "Career Advising > Physician Shadowing",
+                        "Career Advising > Phase 1 > Physician Shadowing",
+                    ],
+                    "outbound_links": [],
+                    "snapshot_file": "pages/career-advising__physician-shadowing.json",
+                },
+            ],
+            "external_sidebar_pointers": [],
+        }
+        self.pages, self.tracker_rows = map_snapshot_to_content(self.snapshot)
+
+    def test_csv_and_xlsx_export_structure(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            csv_path = tmp_path / "site_map_tracker.csv"
+            xlsx_path = tmp_path / "LWS_Layer1_Restructuring_Review.xlsx"
+
+            export_tracker_csv(self.tracker_rows, csv_path, base_url="http://localhost:8000")
+            export_tracker_xlsx(self.tracker_rows, self.pages, xlsx_path, base_url="http://localhost:8000")
+
+            # Verify CSV columns
+            with csv_path.open("r", encoding="utf-8") as fh:
+                reader = csv.DictReader(fh)
+                headers = reader.fieldnames or []
+                for col in [
+                    "page_id",
+                    "legacy_title",
+                    "legacy_breadcrumb",
+                    "old_live_url",
+                    "new_draft_url",
+                    "proposed_theme",
+                    "proposed_topic",
+                    "sidebar_level",
+                    "audience_scope",
+                    "charlotte_master_ref",
+                    "layer1_status",
+                    "priority_flag",
+                    "layer1_review_decision",
+                    "layer1_5_decision",
+                ]:
+                    self.assertIn(col, headers)
+                rows = list(reader)
+                self.assertGreaterEqual(len(rows), 25)
+                housing_rows = [r for r in rows if r["legacy_title"] == "Housing"]
+                self.assertEqual(len(housing_rows), 1)
+                self.assertEqual(
+                    housing_rows[0]["new_draft_url"],
+                    "http://localhost:8000/community/get-ready-for-med-school/housing/",
+                )
+
+            # Verify 3-tab XLSX workbook & data validations
+            wb = openpyxl.load_workbook(xlsx_path)
+            self.assertEqual(len(wb.sheetnames), 3)
+            self.assertEqual(wb.sheetnames[0], "START HERE - Priority Decisions")
+            self.assertEqual(wb.sheetnames[1], "Full Legacy Tracker (Old-New)")
+            self.assertEqual(wb.sheetnames[2], "Theme Roll-Up & Gap Check")
+
+            tab2 = wb[wb.sheetnames[1]]
+            self.assertGreaterEqual(len(tab2.data_validations.dataValidation), 3)
+
+    def test_static_html_build_meets_layer1_and_mobile_guardrails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dist_dir = Path(tmp) / "dist"
+            build_static_site(self.pages, self.tracker_rows, dist_dir)
+
+            # Verify robots.txt blocks indexing
+            robots = (dist_dir / "robots.txt").read_text(encoding="utf-8")
+            self.assertIn("Disallow: /", robots)
+
+            # Inspect every generated HTML page
+            html_files = sorted(dist_dir.rglob("*.html"))
+            self.assertGreaterEqual(len(html_files), 25)
+
+            for html_file in html_files:
+                soup = BeautifulSoup(html_file.read_text(encoding="utf-8"), "html.parser")
+                # Mandatory noindex meta tag
+                meta = soup.find("meta", attrs={"name": "robots"})
+                self.assertIsNotNone(meta, f"Missing robots meta on {html_file}")
+                self.assertEqual(meta.get("content"), "noindex, nofollow")
+
+                # Mandatory Layer 1 preview top banner
+                banner = soup.select_one(".preview-banner")
+                self.assertIsNotNone(banner, f"Missing preview banner on {html_file}")
+                self.assertIn("LAYER 1 STRUCTURE PREVIEW", banner.get_text(" ", strip=True))
+
+                # Verify all relative internal links resolve to an existing file in dist_dir
+                for a in soup.find_all("a", href=True):
+                    href = a["href"]
+                    if href.startswith(("http://", "https://", "mailto:", "tel:", "#")):
+                        continue
+                    target = (html_file.parent / href).resolve()
+                    if target.is_dir():
+                        target = target / "index.html"
+                    self.assertTrue(
+                        target.exists(),
+                        f"Broken internal link {href!r} on {html_file.relative_to(dist_dir)}",
+                    )
+
+            # Check relocated page metadata bar on Housing
+            housing_html = dist_dir / "community/get-ready-for-med-school/housing/index.html"
+            self.assertTrue(housing_html.exists())
+            hsoup = BeautifulSoup(housing_html.read_text(encoding="utf-8"), "html.parser")
+            meta_bar = hsoup.select_one(".l1-meta-bar")
+            self.assertIsNotNone(meta_bar)
+            meta_text = meta_bar.get_text(" ", strip=True)
+            self.assertIn("P-05", meta_text)
+            self.assertIn("Financial Guidance > Housing", meta_text)
+            self.assertIsNotNone(meta_bar.find("a", href=LWS_ROOT_URL + "financial-guidance/housing/"))
+
+            # Check mobile-first in-page child navigation on parent hub
+            get_ready_html = dist_dir / "community/get-ready-for-med-school/index.html"
+            gsoup = BeautifulSoup(get_ready_html.read_text(encoding="utf-8"), "html.parser")
+            main_links = [a.get_text(" ", strip=True) for a in gsoup.select("main .child-nav-list a")]
+            self.assertIn("Housing", main_links)
+
+
+if __name__ == "__main__":
+    unittest.main()

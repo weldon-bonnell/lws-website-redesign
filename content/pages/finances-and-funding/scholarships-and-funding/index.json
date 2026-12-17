@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-094",
+  "title": "Scholarships and Funding",
+  "slug": "scholarships-and-funding",
+  "new_draft_path": "/finances-and-funding/scholarships-and-funding/",
+  "sidebar_level": 3,
+  "parent_path": "/finances-and-funding/",
+  "nav_order": 2,
+  "proposed_theme": "Finances and Funding",
+  "proposed_topic": "Scholarships and Funding",
+  "working_alt": "",
+  "is_hub": true,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Scholarships & Bursaries",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Scholarships & Bursaries",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/scholarships--bursaries/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/financial-guidance__scholarships--bursaries.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL & PEI",
+    "charlotte_master_ref": "Finances -> Scholarships and Funding (L3)",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep Level 3 Topic Hub with NL & PEI guidance"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p style=\"font-weight: 400;\">Learners in the Faculty of Medicine at Memorial University of Newfoundland (MUN) are eligible to receive a wide range of scholarships, bursaries and awards. Many of these have been established in honour of past learners. Others are offered by professional associations such as the Newfoundland and Labrador Medical Association.<br/><br/><em><strong>Questions regarding scholarships, bursaries and awards can be directed to <a href=\"http://scholarshipsugme@mun.ca./\" title=\"Use alt + click to follow the link\">s</a><a href=\"mailto:ScholarshipsUGME@mun.ca\" title=\"Use alt + click to follow the link\">cholarshipsUGME@mun.ca</a><a href=\"http://scholarshipsugme@mun.ca./\" title=\"Use alt + click to follow the link\">.</a></strong></em><br/><br/><strong>Scholarships/Bursaries for Learners in Financial Need:</strong> To apply for a bursary, scholarship or award that requires a demonstration of financial need, you will need to complete an <a href=\"https://mun.az1.qualtrics.com/jfe/form/SV_8cDeEGcWvQWR3p4\" title=\"Use alt + click to follow the link\"><strong>online bursary application</strong>. </a>The form will be available in the fall and winter semesters when the application process opens. <em>By completing this bursary form you will be automatically considered for all recognitions available to your graduating class that require ONLY a demonstration of financial need. ​</em></p>\n<p style=\"font-weight: 400;\">Please explore the following links for detailed listings of the scholarships, bursaries and awards available to you, as a Memorial Medical Learner. The specific requirements can be found by exploring individual opportunities. </p>\n<ul style=\"font-weight: 400;\">\n<li>\n<p><a href=\"https://www.mun.ca/scholarships/current-students/academic-unit-and-campus-specific-awards/faculty-of-medicine/\">Faculty of Medicine Scholarships, Bursaries &amp; Awards Descriptions</a></p>\n</li>\n<li>\n<p><a href=\"https://www.mun.ca/university-calendar/university-regulations-undergraduate/8/2/\" title=\"Use alt + click to follow the link\">Definition of Scholarship Standing</a></p>\n</li>\n</ul>\n<p> <strong>Vera Griffin Contingency Fund</strong></p>\n<p>This fund is named in honour of Vera Griffin’s commitment to medical learners well-being during her long career with the Student Affairs Office at the Faculty of Medicine (1974–2007). <br/> <br/>This fund is intended to provide financial assistance to learner(s) in the doctor of medicine degree program when challenged with unexpected and exceptional circumstances. Learners may apply for these funds when they have exhausted all other resources. The amount of funds available each year is valued at a portion of the income on the endowment. The application form is available <a href=\"https://mun.az1.qualtrics.com/jfe/form/SV_d6G1o7xS5QCejC6\" title=\"Use alt + click to follow the link\">here</a>.</p>\n</div>"
+    }
+  ]
+}

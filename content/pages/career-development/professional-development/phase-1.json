@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-050",
+  "title": "Phase 1",
+  "slug": "phase-1",
+  "new_draft_path": "/career-development/professional-development/phase-1/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/professional-development/",
+  "nav_order": 106,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Professional Development",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Phase 1",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 1",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__phase-1.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Career Advising -> Phase 1",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold/combine into Phase 1 Exploration subpage or accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<ul>\n<li><a href=\"/career-development/professional-development/\">Introduction to MedCAREERS</a></li>\n<li><a href=\"/career-development/professional-development/cim-assessments/\">Careers in Medicine (CiM) Assessments</a></li>\n<li><a href=\"/career-development/professional-development/choosing-the-right-career/\">Choosing the RIGHT Career</a></li>\n<li><a href=\"/career-development/professional-development/personality-in-practice/\">Personality in Practice</a></li>\n<li><a href=\"/career-development/physician-shadowing/\">Physician Shadowing</a></li>\n<li><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Dress Code.pdf\">Dress Code</a></li>\n</ul>\n</div>"
+    }
+  ]
+}

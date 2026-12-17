@@ -1,0 +1,37 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><strong>Choosing a Specialty</strong><br/><br/>Now that you have a better sense of who you are and have explored some of the specialties, you are better equipped to make a decision about the specialty that you would like to practice.<br/><br/>These additional resources are intended to help prepare you for the CaRMS Match.</p>\n<ul>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/early-match-preparation/\">Early MATCH Preparation</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/\">CaRMS Documents</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/talking-carms-with-grads/\">Talking CaRMS with Grads</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/\">Physician Shadowing</a></li>\n</ul>\n</div>",
+  "body_markdown": "**Choosing a Specialty**\n\nNow that you have a better sense of who you are and have explored some of the specialties, you are better equipped to make a decision about the specialty that you would like to practice.\n\nThese additional resources are intended to help prepare you for the CaRMS Match.\n\n- [Early MATCH Preparation](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/early-match-preparation/)\n- [CaRMS Documents](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/)\n- [Talking CaRMS with Grads](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/talking-carms-with-grads/)\n- [Physician Shadowing](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3",
+  "legacy_title": "Phase 3",
+  "markdown_file": "markdown/career-advising__phase-3.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/early-match-preparation/",
+      "kind": "internal_lws",
+      "text": "Early MATCH Preparation"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/",
+      "kind": "internal_lws",
+      "text": "CaRMS Documents"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/talking-carms-with-grads/",
+      "kind": "internal_lws",
+      "text": "Talking CaRMS with Grads"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/",
+      "kind": "internal_lws",
+      "text": "Physician Shadowing"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/",
+  "sidebar_occurrences": [
+    "Career Advising > Phase 3"
+  ],
+  "snapshot_file": "pages/career-advising__phase-3.json"
+}

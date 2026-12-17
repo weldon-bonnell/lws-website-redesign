@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-108",
+  "title": "Contact",
+  "slug": "contact",
+  "new_draft_path": "/about/contact/",
+  "sidebar_level": 3,
+  "parent_path": "/about/",
+  "nav_order": 3,
+  "proposed_theme": "About",
+  "proposed_topic": "Contact",
+  "working_alt": "",
+  "is_hub": true,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Office Contact Block (Homepage Element)",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Office Contact Block (Homepage Element)",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/index.json"
+  },
+  "metadata": {
+    "audience_scope": "NL",
+    "audience_note": "",
+    "charlotte_master_ref": "About -> Contact (Say It Once)",
+    "layer1_status": "Homepage Element",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Centralize NL & PEI contact details, office hours, and LWS Bookings in About -> Contact"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<p><strong><span style=\"text-decoration: underline;\"><br/></span>Office of Learner Well-Being and Success <br/></strong>t:(709) 864-6333 <br/>e:<a href=\"mailto:lws@mun.ca\">lws@mun.ca</a>     <strong>                   </strong><br/>Faculty of Medicine, Room M2M115<br/>300 Prince Philip Drive, St. John’s, NL, A1B 3V6</p>\n<p><strong>Office Hours:</strong><br/>Monday through Friday<br/>8:30 -4:30 NST (Winter)<br/>8:30 -4:00 NST (Summer)</p>"
+    }
+  ]
+}

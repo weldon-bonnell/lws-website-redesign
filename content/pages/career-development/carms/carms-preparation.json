@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-058",
+  "title": "CaRMS Preparation",
+  "slug": "carms-preparation",
+  "new_draft_path": "/career-development/carms/carms-preparation/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/carms/",
+  "nav_order": 122,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "CaRMS",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "CaRMS Preparation",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > CaRMS Preparation",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/carms-preparation/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__phase-4__carms-preparation.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "CaRMS -> Preparation",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into CaRMS hub / evergreen timeline"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><a href=\"/career-development/carms/carms-documents/\">CaRMS document prep resources</a><br/><br/><strong>Review the information provided during your<br/><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Early-Preparation-for-the-Match-June-2020.pdf\">Early Prep for the Match</a> presentation!<br/><br/>MINC requirement</strong><br/>All learners participating in the R-1 Main Residency Match are required to include their Medical Identification Number for Canada (<a href=\"https://carms.zendesk.com/hc/en-us/articles/360044088211\">MINC</a>) within their CaRMS Online application.<br/><br/>Learners can contact the <a href=\"https://mcc.ca/\">Medical Council of Canada</a> (MCC) to register for a future <a href=\"https://mcc.ca/examinations/mccqe-part-i/\">MCCQE1 examination</a>.<br/>Learners are not expected to write this exam for the purpose of the match but registering for it allows the MCC to provide them with a MINC as part of the process. <br/><a href=\"https://carms.zendesk.com/hc/en-us/articles/360043640752\">How can an applicant get a MINC?</a><br/><br/><strong>Feb 20 - Rank Order Lists due!<br/>March 3 - MATCH DAY!</strong><br/><br/><a href=\"https://www.youtube.com/watch?v=Ugk5kuvse7I\"><strong>CaRMS Match Year Information Video</strong></a><br/>This package provides information on what students can expect during the match year, including direct links to resources on carms.ca, FAQs, Help Centre articles and more. </p>\n<p>Stay up to date with the <a href=\"https://afmcstudentportal.ca/news-resources\">AFMC Learner News</a><br/><br/><a href=\"/career-development/carms/carms-2024/\">CaRMS Timeline </a><br/><br/></p>\n</div>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-028",
+  "title": "Academic Supports",
+  "slug": "academic-supports",
+  "new_draft_path": "/academics-and-well-being/academic-supports/",
+  "sidebar_level": 3,
+  "parent_path": "/academics-and-well-being/",
+  "nav_order": 1,
+  "proposed_theme": "Academics and Well-Being",
+  "proposed_topic": "Academic Supports",
+  "working_alt": "",
+  "is_hub": true,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Academic Success",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Academic Success",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/academic-success/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/well-being__academic-success.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "Academics & Well-Being -> Academic Supports",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep as Core Topic Page (+ Strengths-based coaching for NL & PEI)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><span style=\"font-weight: 400;\">The office of Learner Well-being and Success can help you excel in your academic journey, whether through university-wide resources or personalized support from our team. We offer tailored services like time management workshops, feedback sessions and strengths-based coaching.</span></p>\n<p><span style=\"font-weight: 400;\">From preparation to post-meeting debrief, we’ll help you navigate discussions about your academic progress with faculty. Reach out to learn how we can support your academic success, </span><a href=\"mailto:lws@mun.ca\"><span style=\"font-weight: 400;\">lws@mun.ca</span></a><span style=\"font-weight: 400;\">.  <br/></span></p>\n<p><span style=\"font-weight: 400;\">Undergraduate university wide-resources: </span><span style=\"font-weight: 400;\"><a href=\"https://www.mun.ca/munup/academic-success-centre/\">Academic Success Centre </a></span></p>\n<p><span style=\"font-weight: 400;\">Postgraduate academic resources: <a href=\"https://www.mun.ca/medicine/pgme/\">Postgraduate Medical Education Office</a> </span></p>\n</div>"
+    }
+  ]
+}

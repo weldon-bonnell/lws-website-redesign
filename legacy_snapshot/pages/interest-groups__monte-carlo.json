@@ -1,0 +1,22 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<h3> Monte Carlo Charity Gala</h3>\n<p> </p>\n<h5>Event Date: November 28, 2026<br/>Event Location: Delta Hotel </h5>\n<p>More infomration found here: <a href=\"https://www.instagram.com/mc_charitygala/?hl=en\">https://www.instagram.com/mc_charitygala/?hl=en</a><br/><br/></p>\n</div>",
+  "body_markdown": "### Monte Carlo Charity Gala\n\n##### Event Date: November 28, 2026 Event Location: Delta Hotel\n\nMore infomration found here: [https://www.instagram.com/mc_charitygala/?hl=en](https://www.instagram.com/mc_charitygala/?hl=en)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/monte-carlo/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Interest Groups > Monte Carlo",
+  "legacy_title": "Monte Carlo",
+  "markdown_file": "markdown/interest-groups__monte-carlo.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/monte-carlo/",
+  "outbound_links": [
+    {
+      "href": "https://www.instagram.com/mc_charitygala/?hl=en",
+      "kind": "external",
+      "text": "https://www.instagram.com/mc_charitygala/?hl=en"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/monte-carlo/",
+  "sidebar_occurrences": [
+    "Interest Groups > Monte Carlo"
+  ],
+  "snapshot_file": "pages/interest-groups__monte-carlo.json"
+}

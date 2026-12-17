@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-086",
+  "title": "Finances and Funding",
+  "slug": "finances-and-funding",
+  "new_draft_path": "/finances-and-funding/",
+  "sidebar_level": 2,
+  "parent_path": "/",
+  "nav_order": 4,
+  "proposed_theme": "Finances and Funding",
+  "proposed_topic": "Finances and Funding",
+  "working_alt": "",
+  "is_hub": true,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Financial Guidance",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/financial-guidance.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "Finances and Funding (L2)",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep concise hub intro (+ financial advising pointer)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p> </p>\n<p><img alt=\"\" height=\"361\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/FinancialServicesBanner-(4).jpg\" width=\"770\"/></p>\n<p>If you would like to discuss your financial needs and goals or <br/>need more information about our financial resources, services and programs, please contact us:<br/><strong>lwsfinancial@mun.ca</strong></p>\n<p><img alt=\"\" height=\"400\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/learntheropes.jpg\" width=\"800\"/></p>\n<p>Explore the sidebar tabs for more information about our financial resources, services and programs.</p>\n</div>"
+    }
+  ]
+}

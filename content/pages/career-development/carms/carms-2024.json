@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-056",
+  "title": "CaRMS 2024",
+  "slug": "carms-2024",
+  "new_draft_path": "/career-development/carms/carms-2024/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/carms/",
+  "nav_order": 123,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "CaRMS",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "CaRMS 2024",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > CaRMS Preparation > CaRMS 2024",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/carms-preparation/carms-2024/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__phase-4__carms-preparation__carms-2024.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Dated cycle page",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "P-10",
+    "layer1_5_candidate_note": "Candidate: Retire/Replace dated CaRMS 2024 with evergreen CaRMS content"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p>The schedule below provides a quick overview of the annual CaRMS schedule. For the most up-to-date information, please visit:<a href=\"https://www.carms.ca/match/r-1-main-residency-match/faculty-programs/r-1-first-iteration-program-timelines/\">R-1 Main Residency Match (First Iteration) — Program timeline - CaRMS</a> </p>\n<table width=\"0\">\n<tbody>\n<tr>\n<td width=\"76\">\n<p>September</p>\n</td>\n<td width=\"242\">\n<p>CaRMS Open</p>\n</td>\n</tr>\n<tr>\n<td width=\"76\">\n<p>Mid-October</p>\n</td>\n<td width=\"242\">\n<p>Program Selection opens</p>\n</td>\n</tr>\n<tr>\n<td width=\"76\">\n<p>Mid-November</p>\n</td>\n<td width=\"242\">\n<p>Filter and file reviewer setup</p>\n</td>\n</tr>\n<tr>\n<td width=\"76\">\n<p>Late-November</p>\n</td>\n<td width=\"242\">\n<p>File review begins</p>\n</td>\n</tr>\n<tr>\n<td width=\"76\">\n<p>Mid-January</p>\n</td>\n<td width=\"242\">\n<p>DEADLINE: Interview offer status updates in CaRMS Online (prior to sending interview invitations)</p>\n</td>\n</tr>\n<tr>\n<td width=\"76\">\n<p>January  - February</p>\n</td>\n<td width=\"242\">\n<p>Interview period</p>\n</td>\n</tr>\n<tr>\n<td width=\"76\">\n<p>Late-January</p>\n</td>\n<td width=\"242\">\n<p>Ranking period begins</p>\n</td>\n</tr>\n<tr>\n<td width=\"76\">\n<p>Mid-February</p>\n</td>\n<td width=\"242\">\n<p>Deadline for rank order list</p>\n</td>\n</tr>\n<tr>\n<td width=\"76\">\n<p>Early March </p>\n</td>\n<td width=\"242\">\n<p>Pre-match day, followed by Match day </p>\n</td>\n</tr>\n<tr>\n<td width=\"76\">\n<p>Mid-April</p>\n</td>\n<td width=\"242\">\n<p>Match day second iteration</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><a href=\"https://www.carms.ca/match/r-1-main-residency-match/program-descriptions/\">CaRMS Program Descriptions</a></p>\n<p> </p>\n</div>"
+    }
+  ]
+}

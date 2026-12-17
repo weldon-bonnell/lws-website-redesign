@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-088",
+  "title": "Cost of Medical School",
+  "slug": "cost-of-medical-school",
+  "new_draft_path": "/finances-and-funding/personal-finances/cost-of-medical-school/",
+  "sidebar_level": 4,
+  "parent_path": "/finances-and-funding/personal-finances/",
+  "nav_order": 144,
+  "proposed_theme": "Finances and Funding",
+  "proposed_topic": "Personal Finances",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Cost of Medical School",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Cost of Medical School",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/cost-of-medical-school/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/financial-guidance__cost-of-medical-school.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Personal Finances -> Cost of Med School",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep as Level 4 Subpage (tables) — Redirect Alert: Admissions FAQs link directly here"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<h2>Estimated Cost of Medical School at MUN</h2>\n<p>Each year we attempt to provide learners with an estimate of the costs associated with undergraduate medical education. We hope this information will enable you to plan your financial situation and budget appropriately.</p>\n<table width=\"555\">\n<tbody>\n<tr>\n<td width=\"299\"> </td>\n<td width=\"69\">Year 1</td>\n<td width=\"122\">Years 2, 3 and 4</td>\n<td width=\"65\">Total</td>\n</tr>\n<tr>\n<td width=\"299\">Orientation Fee</td>\n<td width=\"69\">$630</td>\n<td width=\"122\">$0</td>\n<td width=\"65\">$630</td>\n</tr>\n<tr>\n<td width=\"299\">College of Physicians and Surgeons (NL)</td>\n<td width=\"69\">$150</td>\n<td width=\"122\">$0</td>\n<td width=\"65\">$150</td>\n</tr>\n<tr>\n<td width=\"299\">BLS Course</td>\n<td width=\"69\">$150</td>\n<td width=\"122\">$0</td>\n<td width=\"65\">$150</td>\n</tr>\n<tr>\n<td width=\"299\">Tuition</td>\n<td width=\"69\">$14,250</td>\n<td width=\"122\">$14,250</td>\n<td width=\"65\">$57,000</td>\n</tr>\n<tr>\n<td width=\"299\">Campus Renewal Fee</td>\n<td width=\"69\">$0</td>\n<td width=\"122\">$750</td>\n<td width=\"65\">$2,250</td>\n</tr>\n<tr>\n<td width=\"299\">Student Services Fees</td>\n<td width=\"69\">$150</td>\n<td width=\"122\">$150</td>\n<td width=\"65\">$600</td>\n</tr>\n<tr>\n<td width=\"299\">Student Organization Fees</td>\n<td width=\"69\">$206</td>\n<td width=\"122\">$206</td>\n<td width=\"65\">$824</td>\n</tr>\n<tr>\n<td width=\"299\">Health &amp; Dental Insurance</td>\n<td width=\"69\">$537</td>\n<td width=\"122\">$537</td>\n<td width=\"65\">$2,148</td>\n</tr>\n<tr>\n<td width=\"299\">Recreation Fee</td>\n<td width=\"69\">$222</td>\n<td width=\"122\">$222</td>\n<td width=\"65\">$888</td>\n</tr>\n<tr>\n<td width=\"299\">Undergraduate Student Refugee Program (SRP)</td>\n<td width=\"69\">$6</td>\n<td width=\"122\">$6</td>\n<td width=\"65\">$24</td>\n</tr>\n<tr>\n<td width=\"299\">Instruments &amp; Books</td>\n<td width=\"69\">$3,620</td>\n<td width=\"122\">$485</td>\n<td width=\"65\">$4,104</td>\n</tr>\n<tr>\n<td width=\"299\">LMCC &amp; CaRMS Fees (one time fees in year 4)</td>\n<td width=\"69\">$0</td>\n<td width=\"122\">$2,349</td>\n<td width=\"65\">$2,349</td>\n</tr>\n<tr>\n<td width=\"299\">Subtotal  : </td>\n<td width=\"69\">$19,921</td>\n<td width=\"122\">$18,954</td>\n<td width=\"65\">$71,116</td>\n</tr>\n<tr>\n<td colspan=\"2\">Questimate of $1,000 for tools and instruments in year one</td>\n</tr>\n</tbody>\n</table>\n<p><br/>In addition to the direct cost of medical school you need to consider housing costs, which averages around $750.00 s month. Bear in mind that the estimates may be higher or lower than your actual costs, depending upon your particular circumstances. This is based on the assumption that learners are renting modest housing or sharing a larger unit with other paying residents. If you are living at home, or renting a more expensive unit, your costs may be significantly different.<br/><br/>Other points you may want to consider:</p>\n<ul>\n<li>If you are renting an apartment it is important that you <strong>purchase tenants' insurance.</strong> The cost is usually minimal (our estimate is about $20.00 per month) and can certainly save you a lot of hardship in the event of a fire or some other unforeseen circumstance.<br/> </li>\n<li>We have not included estimates of costs associated with operating a car, which typically ranges around $500,00 a month. Many learners deem a car to be essential in medical school. However, learners should explore other options where possible (i.e. living close to the university so that walking is a possibility; using public transportation; car pooling; etc.). If you are considering purchasing a vehicle, we encourage you to discuss this with a financial advisor so that you can be fully apprised of the potential financial implications. </li>\n</ul>\n<ul>\n<li>The only form of interest free financial assistance available to finance medical education is through the National Provincial Student Loans Programs. However, unless you have financial help from somewhere else, the Canada / Newfoundland Student Loans Programs will not meet your expenses. If you do not have access to additional resources, you may want to consider a Personal Line of Credit (PLC) from a financial institution. Currently, most banks in St. John's are willing to provide PLCs to medical learners who have a good credit history.</li>\n</ul>\n<ul>\n<li>\n<p>Remember to keep all receipts for books and instruments. You may use them for income tax deductions during the first year you have an income.</p>\n</li>\n</ul>\n</div>"
+    }
+  ]
+}

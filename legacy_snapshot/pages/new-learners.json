@@ -1,0 +1,62 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<h2>Welcome to Memorial University!</h2>\n<p><img alt=\"\" height=\"222\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/newlearners.png\" width=\"847\"/></p>\n<table>\n<tbody>\n<tr>\n<td><a href=\"https://www.mun.ca/ancillary/campuscard/GetYourCampusCard.php\"><img alt=\"\" height=\"320\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/CampusCard.png\" width=\"320\"/></a></td>\n<td><a href=\"https://my.mun.ca/student\"><img alt=\"\" height=\"320\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/MyMun.png\" width=\"320\"/></a></td>\n<td><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/incoming-learners-faq/\"><img alt=\"\" height=\"320\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/faq.png\" width=\"320\"/></a></td>\n</tr>\n<tr>\n<td>\n<p><a href=\"https://shop.mun.ca/Course/campus\"><img alt=\"Purchase textbook clickable graphic\" height=\"320\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/LWBS WebsiteIcons_Purchase.png\" width=\"320\"/></a></p>\n</td>\n<td><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/purchase-white-coats-and-surgical-greens/\"><img alt=\"\" height=\"320\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Purchase_WhiteCoat.png\" width=\"320\"/></a></td>\n<td><a href=\"https://www.mun.ca/medicine/administrative-departments/undergraduate-medical-education-ugme/curriculum/schedules/\"><img alt=\"\" height=\"320\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Phase1Schedule.png\" width=\"320\"/></a></td>\n</tr>\n<tr>\n<td> </td>\n<td> </td>\n<td> </td>\n</tr>\n</tbody>\n</table>\n<p><strong>For further important information and updates, please visit the following links:</strong><br/> <br/><a href=\"https://www.mun.ca/medicine/studenthandbook/\">Memorial University’s Student Handbook for Medical Students</a><br/><a href=\"https://www.mun.ca/medicine/administrative-departments/undergraduate-medical-education-ugme/\">The Office of Undergraduate Medical Education</a></p>\n<p><a href=\"https://www.mun.ca/cio/need-help/\">Having Trouble Setting-Up Your MyMUN Account? Get in Touch!</a></p>\n</div>",
+  "body_markdown": "## Welcome to Memorial University!\n\n![](https://www.mun.ca/medicine/media/production/medicine/images/lws/newlearners.png)\n\n| [![](https://www.mun.ca/medicine/media/production/medicine/images/lws/CampusCard.png)](https://www.mun.ca/ancillary/campuscard/GetYourCampusCard.php) | [![](https://www.mun.ca/medicine/media/production/medicine/images/lws/MyMun.png)](https://my.mun.ca/student) | [![](https://www.mun.ca/medicine/media/production/medicine/images/lws/faq.png)](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/incoming-learners-faq/) |\n| --- | --- | --- |\n| [![Purchase textbook clickable graphic](https://www.mun.ca/medicine/media/production/medicine/images/lws/LWBS WebsiteIcons_Purchase.png)](https://shop.mun.ca/Course/campus) | [![](https://www.mun.ca/medicine/media/production/medicine/images/lws/Purchase_WhiteCoat.png)](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/purchase-white-coats-and-surgical-greens/) | [![](https://www.mun.ca/medicine/media/production/medicine/images/lws/Phase1Schedule.png)](https://www.mun.ca/medicine/administrative-departments/undergraduate-medical-education-ugme/curriculum/schedules/) |\n|  |  |  |\n\n**For further important information and updates, please visit the following links:**\n \n[Memorial University’s Student Handbook for Medical Students](https://www.mun.ca/medicine/studenthandbook/)\n[The Office of Undergraduate Medical Education](https://www.mun.ca/medicine/administrative-departments/undergraduate-medical-education-ugme/)\n\n[Having Trouble Setting-Up Your MyMUN Account? Get in Touch!](https://www.mun.ca/cio/need-help/)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > New Learners",
+  "legacy_title": "New Learners",
+  "markdown_file": "markdown/new-learners.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/ancillary/campuscard/GetYourCampusCard.php",
+      "kind": "internal_mun",
+      "text": ""
+    },
+    {
+      "href": "https://my.mun.ca/student",
+      "kind": "external",
+      "text": ""
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/incoming-learners-faq/",
+      "kind": "internal_lws",
+      "text": ""
+    },
+    {
+      "href": "https://shop.mun.ca/Course/campus",
+      "kind": "external",
+      "text": "Purchase textbook clickable graphic"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/purchase-white-coats-and-surgical-greens/",
+      "kind": "internal_lws",
+      "text": ""
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/undergraduate-medical-education-ugme/curriculum/schedules/",
+      "kind": "internal_mun",
+      "text": ""
+    },
+    {
+      "href": "https://www.mun.ca/medicine/studenthandbook/",
+      "kind": "internal_mun",
+      "text": "Memorial University’s Student Handbook for Medical Students"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/undergraduate-medical-education-ugme/",
+      "kind": "internal_mun",
+      "text": "The Office of Undergraduate Medical Education"
+    },
+    {
+      "href": "https://www.mun.ca/cio/need-help/",
+      "kind": "internal_mun",
+      "text": "Having Trouble Setting-Up Your MyMUN Account? Get in Touch!"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/",
+  "sidebar_occurrences": [
+    "New Learners"
+  ],
+  "snapshot_file": "pages/new-learners.json"
+}

@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-103",
+  "title": "Policies and Procedures",
+  "slug": "policies-and-procedures",
+  "new_draft_path": "/about/mission/policies-and-procedures/",
+  "sidebar_level": 4,
+  "parent_path": "/about/mission/",
+  "nav_order": 187,
+  "proposed_theme": "About",
+  "proposed_topic": "Mission",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Policies & Procedures",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Research & Policies > Policies & Procedures",
+    "old_live_url": "https://www.mun.ca/medicine/about-us/policies-and-procedures/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": ""
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Link directly to FoM Repository",
+    "layer1_status": "External Sidebar Pointer",
+    "priority_flag": "P-03",
+    "layer1_5_candidate_note": "External FoM Policy Repository pointer — link directly rather than duplicating policy text"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class='external-pointer-note'><p><strong>Legacy External / Cross-Unit Sidebar Pointer:</strong> On the current live LWS website, this sidebar menu item links directly to a page outside the LWS subtree (preserved without crawling outside LWS per Phase 1 guardrails).</p><p>Live destination: <a href='https://www.mun.ca/medicine/about-us/policies-and-procedures/' target='_blank' rel='noopener'>https://www.mun.ca/medicine/about-us/policies-and-procedures/</a></p></div>"
+    }
+  ]
+}

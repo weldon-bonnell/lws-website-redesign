@@ -1,0 +1,47 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p>During medical school interest that accrues on a Personal Line of Credit (PLC) is capitalized. This means that every month the bank calculates the interest owing on your PLC balance and then adds that amount directly to the PLC. This increases the amount owing on your line of credit and means that you are paying interest on interest. The links below provide information on the Personal Lines of Credit available for Student Professionals:<br/><br/><a href=\"http://www.scotiabank.com/ca/en/0,,628,00.html\">Scotiabank</a><br/><a href=\"https://www.cibc.com/ca/loans/prof-edg-st-pers-ln-credit.html\">CIBC</a><br/><a href=\"http://www.tdcanadatrust.com/products-services/banking/student-life/stline.jsp\">TD Canada Trust</a><br/><a href=\"http://www.rbcroyalbank.com/student/medical-dental/\">RBC Royal Bank</a><br/><a href=\"http://www.bmo.com/home/personal/banking/mortgages-loans/loans-loc/loc/student-loc\">BMO Bank of Montreal</a><br/><a href=\"https://invested.mdm.ca/md-articles/the-ultimate-guide-to-financing-your-medical-school-education\">MD Management</a></p>\n</div>",
+  "body_markdown": "During medical school interest that accrues on a Personal Line of Credit (PLC) is capitalized. This means that every month the bank calculates the interest owing on your PLC balance and then adds that amount directly to the PLC. This increases the amount owing on your line of credit and means that you are paying interest on interest. The links below provide information on the Personal Lines of Credit available for Student Professionals:\n\n[Scotiabank](http://www.scotiabank.com/ca/en/0,,628,00.html)\n[CIBC](https://www.cibc.com/ca/loans/prof-edg-st-pers-ln-credit.html)\n[TD Canada Trust](http://www.tdcanadatrust.com/products-services/banking/student-life/stline.jsp)\n[RBC Royal Bank](http://www.rbcroyalbank.com/student/medical-dental/)\n[BMO Bank of Montreal](http://www.bmo.com/home/personal/banking/mortgages-loans/loans-loc/loc/student-loc)\n[MD Management](https://invested.mdm.ca/md-articles/the-ultimate-guide-to-financing-your-medical-school-education)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/personal-lines-of-credit/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Personal Lines of Credit",
+  "legacy_title": "Personal Lines of Credit",
+  "markdown_file": "markdown/financial-guidance__personal-lines-of-credit.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/personal-lines-of-credit/",
+  "outbound_links": [
+    {
+      "href": "http://www.scotiabank.com/ca/en/0,,628,00.html",
+      "kind": "external",
+      "text": "Scotiabank"
+    },
+    {
+      "href": "https://www.cibc.com/ca/loans/prof-edg-st-pers-ln-credit.html",
+      "kind": "external",
+      "text": "CIBC"
+    },
+    {
+      "href": "http://www.tdcanadatrust.com/products-services/banking/student-life/stline.jsp",
+      "kind": "external",
+      "text": "TD Canada Trust"
+    },
+    {
+      "href": "http://www.rbcroyalbank.com/student/medical-dental/",
+      "kind": "external",
+      "text": "RBC Royal Bank"
+    },
+    {
+      "href": "http://www.bmo.com/home/personal/banking/mortgages-loans/loans-loc/loc/student-loc",
+      "kind": "external",
+      "text": "BMO Bank of Montreal"
+    },
+    {
+      "href": "https://invested.mdm.ca/md-articles/the-ultimate-guide-to-financing-your-medical-school-education",
+      "kind": "external",
+      "text": "MD Management"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/personal-lines-of-credit/",
+  "sidebar_occurrences": [
+    "Financial Guidance > Personal Lines of Credit"
+  ],
+  "snapshot_file": "pages/financial-guidance__personal-lines-of-credit.json"
+}

@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-023",
+  "title": "Events",
+  "slug": "events",
+  "new_draft_path": "/community/events/",
+  "sidebar_level": 3,
+  "parent_path": "/community/",
+  "nav_order": 5,
+  "proposed_theme": "Community",
+  "proposed_topic": "Events",
+  "working_alt": "",
+  "is_hub": true,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Events",
+    "legacy_breadcrumb": "Learner Well-Being and Success > News & Events",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/news--events/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/news--events.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "Student Life -> Events (L3)",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep as Core Topic Page (+ add White Coat, Shingles Night, Medical Student Research Forum)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<h3>Orientation </h3>\n<p>Orientation Week consists of a series of presentations and activities that occur the week before classes commence. Many of these sessions are mandatory as they provide essential information regarding resources, policies, important deadlines, and necessary preparations before starting classes. Additionally, the week is dedicated to fostering social connections, allowing you to meet and interact with your classmates.</p>\n<hr/>\n<h3>White Coat<strong> </strong></h3>\n<p>At the White Coat Ceremony, incoming medical learners are invited to engage in the presentation of their first White Coat and join in reciting the Declaration of Geneva. Traditionally held in September, this event serves as a celebratory welcome for the incoming class to the medical profession, providing an opportunity to reflect on the journey that brought them to medical school.</p>\n<hr/>\n<h3>Shingles Night </h3>\n<p>The Shingles and Convocation is a celebratory event for the graduating class held on the evening of their convocation date. The ceremony includes the presentation of Shingles, which are wooden name plates, as well as awards, and the class reciting the Hippocratic Oath. This is a celebratory event for the graduating class as they embark on their residency programs, providing an opportunity to reflect on their medical school journey.</p>\n<hr/>\n<h3>Medical Student Research Forum</h3>\n<p><strong><span style=\"font-weight: 400;\">The Medical Student Research Forum is a competition where medical students showcase their research conducted at Memorial University during the UGME curriculum and are judged by a panel of medical faculty. This annual event serves as a platform for students to gain experience in presenting their work, receive feedback, and network with others in the medical community.</span></strong></p>\n<p> </p>\n<p><strong><span style=\"font-weight: 400;\">Questions about our events? email <a href=\"mailto:lwsevents@mun.ca\">lwsevents@mun.ca</a> </span></strong></p>\n</div>"
+    }
+  ]
+}

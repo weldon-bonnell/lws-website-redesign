@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-029",
+  "title": "Accommodations",
+  "slug": "accommodations",
+  "new_draft_path": "/academics-and-well-being/academic-supports/accommodations/",
+  "sidebar_level": 4,
+  "parent_path": "/academics-and-well-being/academic-supports/",
+  "nav_order": 172,
+  "proposed_theme": "Academics and Well-Being",
+  "proposed_topic": "Academic Supports",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Accommodations",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Accommodations",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/accommodations/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/well-being__accommodations.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "Academic Supports -> Accommodations",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep as Dedicated Level 4 Subpage with NL / PEI / Resident headings or accordions"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><em><span style=\"font-weight: 400;\">Supporting students with disabilities and neurodivergent students</span></em><span style=\"font-weight: 400;\">  <br/></span></p>\n<p><a href=\"https://www.mun.ca/student/accessibility-services/\"><span style=\"font-weight: 400;\">Undergraduate and postgraduate medical learners can access academic accommodations from the Blundon centre </span></a></p>\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/pgme/NLHS%20-%20Initial%20Request%20for%20Medical%20Accommodation.pdf\">Postgraduate learners can access workplace/clinical accommodations through NLHS</a></p>\n<p><span style=\"font-weight: 400;\">Learner Well-being and Success staff can help you navigate the accommodation process, and how to access support. <br/></span><a href=\"/about/contact/book-a-consultation/\">Click here to book a consultation</a>.<span style=\"font-weight: 400;\"> <br/></span></p>\n</div>"
+    }
+  ]
+}

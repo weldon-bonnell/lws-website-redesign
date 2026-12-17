@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-047",
+  "title": "Mentorship",
+  "slug": "mentorship",
+  "new_draft_path": "/career-development/professional-development/mentorship/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/professional-development/",
+  "nav_order": 183,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Professional Development",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Mentorship",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Mentorship",
+    "old_live_url": "https://www.mun.ca/medicine/faculty-and-staff-resources/mentorship/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": ""
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "Omitted in MASTER (Restored)",
+    "layer1_status": "External Sidebar Pointer",
+    "priority_flag": "P-06",
+    "layer1_5_candidate_note": "External FoM sidebar pointer — confirm canonical home under Career Development vs. Community"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class='external-pointer-note'><p><strong>Legacy External / Cross-Unit Sidebar Pointer:</strong> On the current live LWS website, this sidebar menu item links directly to a page outside the LWS subtree (preserved without crawling outside LWS per Phase 1 guardrails).</p><p>Live destination: <a href='https://www.mun.ca/medicine/faculty-and-staff-resources/mentorship/' target='_blank' rel='noopener'>https://www.mun.ca/medicine/faculty-and-staff-resources/mentorship/</a></p></div>"
+    }
+  ]
+}

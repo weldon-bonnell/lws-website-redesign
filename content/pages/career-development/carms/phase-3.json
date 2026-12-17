@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-066",
+  "title": "Phase 3",
+  "slug": "phase-3",
+  "new_draft_path": "/career-development/carms/phase-3/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/carms/",
+  "nav_order": 114,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "CaRMS",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Phase 3",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__phase-3.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Career Advising -> Phase 3",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into CaRMS Early Planning overview or retire wrapper"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><strong>Choosing a Specialty</strong><br/><br/>Now that you have a better sense of who you are and have explored some of the specialties, you are better equipped to make a decision about the specialty that you would like to practice.<br/><br/>These additional resources are intended to help prepare you for the CaRMS Match.</p>\n<ul>\n<li><a href=\"/career-development/carms/early-match-preparation/\">Early MATCH Preparation</a></li>\n<li><a href=\"/career-development/carms/carms-documents/\">CaRMS Documents</a></li>\n<li><a href=\"/career-development/carms/talking-carms-with-grads/\">Talking CaRMS with Grads</a></li>\n<li><a href=\"/career-development/physician-shadowing/\">Physician Shadowing</a></li>\n</ul>\n</div>"
+    }
+  ]
+}

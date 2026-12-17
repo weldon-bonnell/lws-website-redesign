@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-084",
+  "title": "Program Transfers",
+  "slug": "program-transfers",
+  "new_draft_path": "/career-development/unmatched-student-resources/program-transfers/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/unmatched-student-resources/",
+  "nav_order": 140,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Unmatched Student Resources",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Program Transfers",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Unmatched Student Resources > Program Transfers",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/unmatched-student-resources/program-transfers/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__unmatched-student-resources__program-transfers.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Unmatched Student Resources",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Evaluate: Keep as Level 4 subpage vs. Accordion under Unmatched"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<ul>\n<li>Transfers should NOT be used as an approach to subvert the match.</li>\n<li>Success rate is low and unpredictable.</li>\n<li>May only be considered for a transfer after completing PGY1.</li>\n<li>First point of contact is the PGME office at the home university to be added to the transfer list.\n<ul>\n<li>Inter-Provincial Transfers</li>\n</ul>\n</li>\n<li>Guidelines exist: <a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/national-transfer-guidelines_en.pdf\">AFMC National Transfer Guidelines</a></li>\n<li>Please review the <a href=\"https://www.afmc.ca/resources-data/education/residency-post-graduate-students/\">AFMC Resident Transfer Program</a> webpage for more information.</li>\n</ul>\n</div>"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-007",
+  "title": "Immunization Information",
+  "slug": "immunization-information",
+  "new_draft_path": "/community/get-ready-for-med-school/immunization-information/",
+  "sidebar_level": 4,
+  "parent_path": "/community/get-ready-for-med-school/",
+  "nav_order": 161,
+  "proposed_theme": "Community",
+  "proposed_topic": "Get Ready for Med School",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Immunization Information",
+    "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Immunization Information",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/immunization-information/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/new-learners__immunization-information.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (Incoming)",
+    "charlotte_master_ref": "Get Ready -> Immunization",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Evaluate: Keep as Level 4 Subpage (if detailed forms/deadlines) vs. Accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><img alt=\"\" height=\"276\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/ImmunizationInformation.png\" width=\"779\"/></p>\n<p><strong>Immunizations</strong> required for medical school are explained in detail below. These are to be completed and submitted to <a href=\"mailto:immunize@mun.ca\">Missy Power</a> at Memorial’s Student Wellness and Counselling Centre as soon as they are completed. Due to the nature of your program, you will require ongoing immunizations and require appropriate documentation for the same. It is in your best interest to have all immunizations related to your program administered at the Student Wellness and Counselling Centre as this ensures all your records are up to date and in one database. The Student Wellness and Counselling Centre will not verify ANY immunizations not properly documented, that was not given at the Student Wellness and Counselling Centre.<br/><br/><strong><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Medical Student Immunization Requirements 2026.docx\">MUN Students NL Campus</a></strong></p>\n<p><strong><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/PEI Medical Student Immunization Requirements 2026.docx\">MUN Students PEI Campus</a></strong></p>\n<p><br/>If you have any questions at all relating to Immunization and Communicable Disease Requirements, please contact:<br/><br/><strong>Missy Power RN BN MPH</strong><br/>Student Wellness and Counselling Centre UC- 5000<br/>Memorial University of Newfoundland<br/>St. John’s, Newfoundland<br/>A1C 5S7<br/>Fax: 709-864-2087<br/><a href=\"mailto:immunize@mun.ca\">immunize@mun.ca</a></p>\n</div>"
+    }
+  ]
+}

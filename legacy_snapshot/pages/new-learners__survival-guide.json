@@ -1,0 +1,27 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p>Are you a new medical student? Do you want advice from current students, residents, instructors, faculty and more? Then this book is for you!</p>\n<p><img alt=\"\" height=\"1080\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Untitled-design-(1).png\" width=\"1080\"/></p>\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/wave_over_wave_final_updated.pdf\">wave_over_wave_final_updated</a></p>\n<p>In an effort to assist new learners transition into medical school, Melissa Tobin (MUN Med Class of 2023) has created an invaluable survival guide to help answer all your questions and provide the encouragement you need to make the most of your time at MUN. Drawing on the experiences of over 150 learners, residents, instructors, faculty, and staff, this collection of stories, activities, and resources will help you strike the right balance, ensuring you are taking care of yourself while staying on top of your academic goals.</p>\n<p>Please review a letter from the author <a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Wave-Over-Wave-text.pdf\">here</a>.</p>\n</div>",
+  "body_markdown": "Are you a new medical student? Do you want advice from current students, residents, instructors, faculty and more? Then this book is for you!\n\n![](https://www.mun.ca/medicine/media/production/medicine/images/lws/Untitled-design-(1).png)\n\n[wave_over_wave_final_updated](https://www.mun.ca/medicine/media/production/medicine/images/lws/wave_over_wave_final_updated.pdf)\n\nIn an effort to assist new learners transition into medical school, Melissa Tobin (MUN Med Class of 2023) has created an invaluable survival guide to help answer all your questions and provide the encouragement you need to make the most of your time at MUN. Drawing on the experiences of over 150 learners, residents, instructors, faculty, and staff, this collection of stories, activities, and resources will help you strike the right balance, ensuring you are taking care of yourself while staying on top of your academic goals.\n\nPlease review a letter from the author [here](https://www.mun.ca/medicine/media/production/medicine/documents/lws/Wave-Over-Wave-text.pdf).",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/survival-guide/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Survival Guide",
+  "legacy_title": "Survival Guide",
+  "markdown_file": "markdown/new-learners__survival-guide.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/survival-guide/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/images/lws/wave_over_wave_final_updated.pdf",
+      "kind": "document",
+      "text": "wave_over_wave_final_updated"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/Wave-Over-Wave-text.pdf",
+      "kind": "document",
+      "text": "here"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/survival-guide/",
+  "sidebar_occurrences": [
+    "New Learners > Survival Guide"
+  ],
+  "snapshot_file": "pages/new-learners__survival-guide.json"
+}

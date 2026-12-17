@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-069",
+  "title": "Research Opportunities",
+  "slug": "research-opportunities",
+  "new_draft_path": "/career-development/carms/research-opportunities/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/carms/",
+  "nav_order": 171,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "CaRMS",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Research Opportunities",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Research & Policies > Research Opportunities",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/research--policies/research-opportunities/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/research--policies__research-opportunities.json"
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Omitted in MASTER (Restored)",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "P-09",
+    "layer1_5_candidate_note": "Candidate: Fold into Accordion + link to FoM Research & Grad Studies"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p> </p>\n<h1>Collaborative Work with Student Wellness and Counselling Centre</h1>\n<p>We understand that innovative work often requires building collaborations across various disciplines and perspectives. Our faculty demonstrate their commitment to advancing knowledge through many unique local, national and international partnerships. The Office of Learner Well-Being and Success' special connection to the Student Wellness and Counselling Centre gives our faculty members and students the opportunity to participate in exciting, groundbreaking research across diverse disciplines. Contact <a href=\"mailto:lws@mun.ca\">lws@mun.ca</a> for more infomration. <br/> </p>\n<hr/>\n<p><br/>Memorial offers many other opportunities for research for medical learners. For more information on some of the research opportunities offered, please see the following links:</p>\n<ul>\n<li><strong><a href=\"https://www.mun.ca/medicine/research/research-and-graduate-studies/sura/\">Medical Student Summer Opportunities</a> </strong></li>\n<li><strong>Funded Research Opportunities</strong></li>\n<li><strong><a href=\"https://www.mun.ca/medicine/research/research-and-graduate-studies/research/\">MUN Research in Medicine</a></strong></li>\n<li><strong><a href=\"https://www.mun.ca/medicine/research/research-and-graduate-studies/scholarship-opportunities/\">Scholarship and Research Grant Opportunities</a></strong></li>\n</ul>\n<p> <br/>There are a wide variety of research opportunities available to our medical learners. For more specific information, please contact the faculty and staff involved in the research programs you are interested in, as indicated on the sites above. If you have any further questions, or require any assistance with this, please contact our office and we will gladly assist you.</p>\n</div>"
+    }
+  ]
+}

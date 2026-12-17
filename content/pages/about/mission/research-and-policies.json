@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-104",
+  "title": "Research & Policies",
+  "slug": "research-and-policies",
+  "new_draft_path": "/about/mission/research-and-policies/",
+  "sidebar_level": 4,
+  "parent_path": "/about/mission/",
+  "nav_order": 169,
+  "proposed_theme": "About",
+  "proposed_topic": "Mission",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Research & Policies",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Research & Policies",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/research--policies/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/research--policies.json"
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Legacy bucket",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "P-03",
+    "layer1_5_candidate_note": "Candidate: Retire standalone bucket in Layer 1.5"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p>We are constantly reimagining the boundaries of knowledge and celebrate meaningful inquiry and discovery of practical solutions to the most pressing problems facing medical learners today. We engage with experts, scholars and innovators across disciplines to explore new frontiers and engage in research with a social impact. As practitioners and educators who dare to make a difference, we value scholarship of discovery as a critical path towards knowledge and creativity.</p>\n<p><img alt=\"\" height=\"530\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/GR-mentoring.jpg\" width=\"800\"/></p>\n</div>"
+    }
+  ]
+}

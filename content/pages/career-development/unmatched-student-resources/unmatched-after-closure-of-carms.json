@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-085",
+  "title": "Unmatched After Closure of CaRMS",
+  "slug": "unmatched-after-closure-of-carms",
+  "new_draft_path": "/career-development/unmatched-student-resources/unmatched-after-closure-of-carms/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/unmatched-student-resources/",
+  "nav_order": 141,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Unmatched Student Resources",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Unmatched After Closure of CaRMS",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Unmatched Student Resources > Unmatched After Closure of CaRMS",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/unmatched-student-resources/unmatched-after-closure-of-carms/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__unmatched-student-resources__unmatched-after-closure-of-carms.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Unmatched Student Resources",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Evaluate: Keep as Level 4 subpage vs. Accordion under Unmatched"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<h2>Options for Learners who are unmatched after the second iteration of CaRMS</h2>\n<p><strong>Med8999: Advanced Career Planning</strong></p>\n<ul>\n<li>This course is offered to eligible learners after completion of the MD Program and allows participation in clinical electives and a career advising curriculum with the intent of helping unmatched learners explore alternate career paths as a means of improving the likelihood of success in the subsequent CaRMS match.</li>\n</ul>\n<p><strong>Other options after remaining unmatched:</strong><br/><br/>Some learners are able to secure research jobs/fellowships or enroll in graduate studies related to their area of clinical interest and pursue academic activities as a means of increasing their competitiveness in the subsequent match. <br/><br/>The College of Physicians and Surgeons prohibits any clinical shadowing or elective experiences for medical graduates not enrolled in the Faculty of Medicine. <br/><br/></p>\n<p> <br/><strong>Canadian Armed Forces Medical Officer Training Program for Unmatched Learners </strong><br/><br/>Depending on availability, there may be residency training positions for unmatched learners offered by the CAF.<br/>Learners should refer to the <a href=\"https://www.canada.ca/en/department-national-defence/services/caf-jobs/career-options/fields-work/health-care/medical-officer.html\">CAF website</a> for up to date information.</p>\n<p> </p>\n<p><strong>New Graduate and Master Programs at Queen’s University*</strong><br/><br/>Queen’s University has introduced new programs available for learners from any university who have graduated from medical school but have not yet matched to an accredited residency program through CaRMS, designed to enhance the clinical and research skills of medical graduates to strengthen their application to CaRMS.</p>\n<h6><em><a href=\"https://meds.queensu.ca/academics/medical_sciences/prospective_students\">The Medical Sciences programs are inactive. It is undetermined when or if they will reopen</a>*</em></h6>\n</div>"
+    }
+  ]
+}

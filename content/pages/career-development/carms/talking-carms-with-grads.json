@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-072",
+  "title": "Talking CaRMS with Grads",
+  "slug": "talking-carms-with-grads",
+  "new_draft_path": "/career-development/carms/talking-carms-with-grads/",
+  "sidebar_level": 4,
+  "parent_path": "/career-development/carms/",
+  "nav_order": 120,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "CaRMS",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Talking CaRMS with Grads",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3 > Talking CaRMS with Grads",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/talking-carms-with-grads/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__phase-3__talking-carms-with-grads.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "CaRMS -> Basics",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into CaRMS Basics accordion"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<div>Each year learners in the graduating class hold small-group sessions with other medical learners to discuss their specialty choices.<br/><br/>These enlightening sessions cover numerous topics including;</div>\n<div>specialty choices</div>\n<div>the couples match</div>\n<div>\"back up\" options</div>\n<div>pointers about the CaRMS process</div>\n<div>opportunity to ask questions</div>\n<div>and more!</div>\n</div>"
+    }
+  ]
+}

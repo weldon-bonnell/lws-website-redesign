@@ -1,0 +1,27 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><a href=\"https://www.aamc.org/cim/\"><strong>Careers in Medicine (CiM)</strong></a><span class=\"apple-converted-space\"> is a website provided by </span>The Association of American Medical Colleges (AAMC). It offers several self-assessment exercises that enable learners to determine factors like their values, interests, skills, and practice needs. A ‘Specialty Indecision Scale’ and ‘Medical Specialty Preference Inventory’ are also available.<br/><br/>These assessments can be completed online and are excellent tools in helping learners understand themselves better, thereby enabling them to choose a specialty that best fits their personality, values and skills.<span class=\"apple-converted-space\"> </span><br/><br/>In order to access this site, MUN medical learners will receive a password by email from AAMC after our office has submitted the names of all registered learners.<br/><br/><a href=\"mailto:anders.jensen@mun.ca\"><em><strong>Need a username/password?</strong></em></a></p>\n</div>",
+  "body_markdown": "[**Careers in Medicine (CiM)**](https://www.aamc.org/cim/) is a website provided by The Association of American Medical Colleges (AAMC). It offers several self-assessment exercises that enable learners to determine factors like their values, interests, skills, and practice needs. A ‘Specialty Indecision Scale’ and ‘Medical Specialty Preference Inventory’ are also available.\n\nThese assessments can be completed online and are excellent tools in helping learners understand themselves better, thereby enabling them to choose a specialty that best fits their personality, values and skills. \n\nIn order to access this site, MUN medical learners will receive a password by email from AAMC after our office has submitted the names of all registered learners.\n\n[***Need a username/password?***](mailto:anders.jensen@mun.ca)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/cim-assessments/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 1 > CiM Assessments",
+  "legacy_title": "CiM Assessments",
+  "markdown_file": "markdown/career-advising__phase-1__cim-assessments.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/cim-assessments/",
+  "outbound_links": [
+    {
+      "href": "https://www.aamc.org/cim/",
+      "kind": "external",
+      "text": "Careers in Medicine (CiM)"
+    },
+    {
+      "href": "mailto:anders.jensen@mun.ca",
+      "kind": "mailto",
+      "text": "Need a username/password?"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/cim-assessments/",
+  "sidebar_occurrences": [
+    "Career Advising > Phase 1 > CiM Assessments"
+  ],
+  "snapshot_file": "pages/career-advising__phase-1__cim-assessments.json"
+}

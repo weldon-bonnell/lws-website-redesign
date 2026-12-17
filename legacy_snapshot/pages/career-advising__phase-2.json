@@ -1,0 +1,42 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><strong>Exploring Options </strong><br/><br/>Throughout the Pre-Clinical years, there will be many opportunities (including online resources, presentations, and organized sessions) for you to explore various specialties and discover what it is like to practice in those areas.  Some events are specifically targeted to learners preparing for Electives/Selectives and Core Clinical Rotations.</p>\n<ul>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/canadian-specialty-profiles/\">Canadian Specialty Profiles</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/\">Physician Shadowing</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/curriculum-vitae/\">Curriculum Vitae</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/residents--specialty-night/\">Residents and Specialty Night</a></li>\n<li><a href=\"https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/military-medicine/\">Military in Medicine</a></li>\n</ul>\n</div>",
+  "body_markdown": "**Exploring Options**\n\nThroughout the Pre-Clinical years, there will be many opportunities (including online resources, presentations, and organized sessions) for you to explore various specialties and discover what it is like to practice in those areas. Some events are specifically targeted to learners preparing for Electives/Selectives and Core Clinical Rotations.\n\n- [Canadian Specialty Profiles](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/canadian-specialty-profiles/)\n- [Physician Shadowing](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/)\n- [Curriculum Vitae](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/curriculum-vitae/)\n- [Residents and Specialty Night](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/residents--specialty-night/)\n- [Military in Medicine](https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/military-medicine/)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 2",
+  "legacy_title": "Phase 2",
+  "markdown_file": "markdown/career-advising__phase-2.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/canadian-specialty-profiles/",
+      "kind": "internal_lws",
+      "text": "Canadian Specialty Profiles"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/",
+      "kind": "internal_lws",
+      "text": "Physician Shadowing"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/curriculum-vitae/",
+      "kind": "internal_lws",
+      "text": "Curriculum Vitae"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/residents--specialty-night/",
+      "kind": "internal_lws",
+      "text": "Residents and Specialty Night"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/military-medicine/",
+      "kind": "internal_lws",
+      "text": "Military in Medicine"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/",
+  "sidebar_occurrences": [
+    "Career Advising > Phase 2"
+  ],
+  "snapshot_file": "pages/career-advising__phase-2.json"
+}

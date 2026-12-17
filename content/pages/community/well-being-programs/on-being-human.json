@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-020",
+  "title": "On Being Human: Our Stories in Medicine",
+  "slug": "on-being-human",
+  "new_draft_path": "/community/well-being-programs/on-being-human/",
+  "sidebar_level": 4,
+  "parent_path": "/community/well-being-programs/",
+  "nav_order": 179,
+  "proposed_theme": "Community",
+  "proposed_topic": "Well-Being Programs",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "On Being Human: Our Stories in Medicine",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Well-Being Initiatives > On Being Human",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/on-being-human/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/well-being__well-being-initiatives__on-being-human.json"
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Well-Being Programs",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Candidate: Fold into (+) Accordion on Well-Being Programs"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><span style=\"font-weight: 400;\">On Being Human is a bi-annual event in which physicians, postgraduate and undergraduate learners share untold stories of personal challenges, triumphs and humanness in medicine. </span></p>\n<p><br/><br/></p>\n</div>"
+    }
+  ]
+}

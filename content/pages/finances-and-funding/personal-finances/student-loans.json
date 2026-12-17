@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-093",
+  "title": "Student Loans",
+  "slug": "student-loans",
+  "new_draft_path": "/finances-and-funding/personal-finances/student-loans/",
+  "sidebar_level": 4,
+  "parent_path": "/finances-and-funding/personal-finances/",
+  "nav_order": 153,
+  "proposed_theme": "Finances and Funding",
+  "proposed_topic": "Personal Finances",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Student Loans",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Student Loans",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/student-loans/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/financial-guidance__student-loans.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL & PEI",
+    "charlotte_master_ref": "Personal Finances -> Student Loans",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep as Level 4 Subpage with NL & PEI static headings/accordions (no Level 5 pages)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p>The Office of Learner Well-Being and Success provides advice and support to learners with questions or concerns regarding their student loans. The links below provide information on financial supports and services available. If you require more information on any of these services or would like to discuss your individual financial needs, please contact the <a href=\"mailto:%20lwsfinancial@mun.ca\">Office of Learner Well-Being and Succes​s.</a></p>\n<p> </p>\n<p><a href=\"https://www.gov.nl.ca/education/studentaid/\"><strong>Newfoundland Student Aid Web Site</strong></a></p>\n<p>This site provides information about Student loans and the <a href=\"https://www.gov.nl.ca/education/studentaid/repay/nl-debt-relief/\">Debt Reduction Grants</a>. It also provides a way to <a href=\"https://www.gov.nl.ca/education/studentaid/full-time-students/how-to-apply/\">apply for your loan online</a>.</p>\n<p> </p>\n<p><strong><a href=\"https://www.princeedwardisland.ca/en/topic/student-loans-bursaries-grants-and-awards\">PEI Student Aid Web Site</a></strong></p>\n<p>This site provides information about Student loans and how to <a href=\"https://www.princeedwardisland.ca/en/service/apply-for-a-student-loan-and-check-your-student-loan-status\">apply for your loan online</a>.</p>\n<p> </p>\n<p> </p>\n<p> </p>\n<p> </p>\n<p><strong><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/STUDENT-FINANCIAL-ASSISTANCE-FAQ-July-2020.pdf\">MUN Medicine Student Aid FAQ</a></strong></p>\n<p>This site provides information about Student loans and how they are handled at Memorial Medicine.</p>\n</div>"
+    }
+  ]
+}

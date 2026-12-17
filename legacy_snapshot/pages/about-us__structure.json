@@ -1,0 +1,22 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Org chart LWS w PEI August 2026.pptx\">The Office of Learner Well-Being &amp; Success Organizational Chart</a></p>\n</div>",
+  "body_markdown": "[The Office of Learner Well-Being & Success Organizational Chart](https://www.mun.ca/medicine/media/production/medicine/images/lws/Org chart LWS w PEI August 2026.pptx)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/structure/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > About Us > Structure",
+  "legacy_title": "Structure",
+  "markdown_file": "markdown/about-us__structure.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/structure/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/images/lws/Org chart LWS w PEI August 2026.pptx",
+      "kind": "document",
+      "text": "The Office of Learner Well-Being & Success Organizational Chart"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/structure/",
+  "sidebar_occurrences": [
+    "About Us > Structure"
+  ],
+  "snapshot_file": "pages/about-us__structure.json"
+}

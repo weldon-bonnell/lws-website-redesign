@@ -1,0 +1,37 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p>There are a number of policies that learners should be aware of.<br/><br/>These include Blood Borne Pathogens Policy, Exam Deferral Policy, Physician Shadowing Policy, Respectful Learning Environment for Medical Education Policy &amp; more.<br/><br/>Please review the full list of <a href=\"https://www.mun.ca/medicine/about-us/policies-and-procedures/\">Policies and Procedures</a>, or for more information contact the <a href=\"mailto:lws@mun.ca\">Office of Learner Well-Being and Success</a>.<br/><br/><br/><strong>Professionalism</strong><br/><br/>Learners are expected to behave in a manner appropriate to the medical profession. Since all Memorial medical learners are listed on the Educational Register of the College of Physicians &amp; Surgeons of Newfoundland &amp; Labrador (CPSNL), learners are advised to review the ethics requirements of the College in addition to relevant policies of Memorial University and the Faculty of Medicine. Currently, the College has adopted in whole, the Code of Ethics of the Canadian Medical Association, which is available below.<br/><br/><a href=\"https://www.cma.ca/cma-code-ethics-and-professionalism\">CMA Code of Ethics</a><br/><br/><a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Statement-of-Professional-Attributes-April-2-2013-3.pdf\">Memorial University Faculty of Medicine Statement of Professional Attributes</a></p>\n</div>",
+  "body_markdown": "There are a number of policies that learners should be aware of.\n\nThese include Blood Borne Pathogens Policy, Exam Deferral Policy, Physician Shadowing Policy, Respectful Learning Environment for Medical Education Policy & more.\n\nPlease review the full list of [Policies and Procedures](https://www.mun.ca/medicine/about-us/policies-and-procedures/), or for more information contact the [Office of Learner Well-Being and Success](mailto:lws@mun.ca).\n\n**Professionalism**\n\nLearners are expected to behave in a manner appropriate to the medical profession. Since all Memorial medical learners are listed on the Educational Register of the College of Physicians & Surgeons of Newfoundland & Labrador (CPSNL), learners are advised to review the ethics requirements of the College in addition to relevant policies of Memorial University and the Faculty of Medicine. Currently, the College has adopted in whole, the Code of Ethics of the Canadian Medical Association, which is available below.\n\n[CMA Code of Ethics](https://www.cma.ca/cma-code-ethics-and-professionalism)\n\n[Memorial University Faculty of Medicine Statement of Professional Attributes](https://www.mun.ca/medicine/media/production/medicine/documents/lws/Statement-of-Professional-Attributes-April-2-2013-3.pdf)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/policies-procedures-and-professionalism/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Policies, Procedures and Professionalism",
+  "legacy_title": "Policies, Procedures and Professionalism",
+  "markdown_file": "markdown/new-learners__policies-procedures-and-professionalism.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/policies-procedures-and-professionalism/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/medicine/about-us/policies-and-procedures/",
+      "kind": "internal_mun",
+      "text": "Policies and Procedures"
+    },
+    {
+      "href": "mailto:lws@mun.ca",
+      "kind": "mailto",
+      "text": "Office of Learner Well-Being and Success"
+    },
+    {
+      "href": "https://www.cma.ca/cma-code-ethics-and-professionalism",
+      "kind": "external",
+      "text": "CMA Code of Ethics"
+    },
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/Statement-of-Professional-Attributes-April-2-2013-3.pdf",
+      "kind": "document",
+      "text": "Memorial University Faculty of Medicine Statement of Professional Attributes"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/policies-procedures-and-professionalism/",
+  "sidebar_occurrences": [
+    "New Learners > Policies, Procedures and Professionalism"
+  ],
+  "snapshot_file": "pages/new-learners__policies-procedures-and-professionalism.json"
+}

@@ -1,0 +1,27 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<ul>\n<li>Transfers should NOT be used as an approach to subvert the match.</li>\n<li>Success rate is low and unpredictable.</li>\n<li>May only be considered for a transfer after completing PGY1.</li>\n<li>First point of contact is the PGME office at the home university to be added to the transfer list.\n<ul>\n<li>Inter-Provincial Transfers</li>\n</ul>\n</li>\n<li>Guidelines exist: <a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/national-transfer-guidelines_en.pdf\">AFMC National Transfer Guidelines</a></li>\n<li>Please review the <a href=\"https://www.afmc.ca/resources-data/education/residency-post-graduate-students/\">AFMC Resident Transfer Program</a> webpage for more information.</li>\n</ul>\n</div>",
+  "body_markdown": "- Transfers should NOT be used as an approach to subvert the match.\n- Success rate is low and unpredictable.\n- May only be considered for a transfer after completing PGY1.\n- First point of contact is the PGME office at the home university to be added to the transfer list.\n  - Inter-Provincial Transfers\n- Guidelines exist: [AFMC National Transfer Guidelines](https://www.mun.ca/medicine/media/production/medicine/documents/lws/national-transfer-guidelines_en.pdf)\n- Please review the [AFMC Resident Transfer Program](https://www.afmc.ca/resources-data/education/residency-post-graduate-students/) webpage for more information.",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/unmatched-student-resources/program-transfers/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Unmatched Student Resources > Program Transfers",
+  "legacy_title": "Program Transfers",
+  "markdown_file": "markdown/career-advising__unmatched-student-resources__program-transfers.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/unmatched-student-resources/program-transfers/",
+  "outbound_links": [
+    {
+      "href": "https://www.mun.ca/medicine/media/production/medicine/documents/lws/national-transfer-guidelines_en.pdf",
+      "kind": "document",
+      "text": "AFMC National Transfer Guidelines"
+    },
+    {
+      "href": "https://www.afmc.ca/resources-data/education/residency-post-graduate-students/",
+      "kind": "external",
+      "text": "AFMC Resident Transfer Program"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/unmatched-student-resources/program-transfers/",
+  "sidebar_occurrences": [
+    "Career Advising > Unmatched Student Resources > Program Transfers"
+  ],
+  "snapshot_file": "pages/career-advising__unmatched-student-resources__program-transfers.json"
+}

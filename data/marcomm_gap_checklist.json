@@ -1,0 +1,193 @@
+{
+  "schema_version": "0.2.0",
+  "source": "Master Specification v1.6 — Section 6 (Internal MarComm Coverage Checklist)",
+  "items": [
+    {
+      "gap_id": "GAP-HOME-01",
+      "theme_slug": "",
+      "topic_slug": "",
+      "target_path": "/",
+      "natural_heading": "Verified Urgent and After-Hours Contacts (NL and PEI)",
+      "audience_scope": "All / Multi-Campus",
+      "detection_keywords": ["988", "811", "pei", "after-hours", "crisis line"],
+      "min_matches": 3,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Confirm verified Newfoundland and Labrador and Prince Edward Island urgent/after-hours emergency phone numbers and links for the uncollapsed Homepage callout.]"
+    },
+    {
+      "gap_id": "GAP-COM-01",
+      "theme_slug": "community",
+      "topic_slug": "get-ready-for-med-school",
+      "target_path": "/community/get-ready-for-med-school/",
+      "natural_heading": "Campus Parking and Relocation Tips for Families",
+      "audience_scope": "All / Multi-Campus",
+      "detection_keywords": ["parking", "schools for kids", "childcare", "pets", "new to nl"],
+      "min_matches": 2,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Add practical parking guidance, tips for learners relocating to NL or PEI, and family/childcare/pet-friendly housing pointers.]"
+    },
+    {
+      "gap_id": "GAP-COM-02",
+      "theme_slug": "community",
+      "topic_slug": "orientation",
+      "target_path": "/community/orientation/",
+      "natural_heading": "Orientation Materials (D2L) and Late-Start Guidance",
+      "audience_scope": "All / Multi-Campus",
+      "detection_keywords": ["d2l", "brightspace", "unable to attend", "late start"],
+      "min_matches": 2,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Clarify where Orientation materials live in D2L/Brightspace and what learners should do if unable to attend or starting late.]"
+    },
+    {
+      "gap_id": "GAP-COM-03",
+      "theme_slug": "community",
+      "topic_slug": "interest-groups",
+      "target_path": "/community/interest-groups/",
+      "natural_heading": "UPEI Interest Groups and Class Representatives",
+      "audience_scope": "PEI",
+      "detection_keywords": ["upei", "prince edward island", "class rep", "instagram", "promote"],
+      "min_matches": 2,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Add UPEI/PEI interest groups, class representative info, how to host/promote student events, and official LWS Instagram link.]"
+    },
+    {
+      "gap_id": "GAP-COM-04",
+      "theme_slug": "community",
+      "topic_slug": "events",
+      "target_path": "/community/events/",
+      "natural_heading": "Signature LWS and Faculty of Medicine Events",
+      "audience_scope": "All / Multi-Campus",
+      "detection_keywords": ["white coat", "shingles night", "research forum"],
+      "min_matches": 2,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Add signature event summaries and dates/links for Orientation Week, White Coat Ceremony, Shingles Night, Medical Student Research Forum, and LWS Wellness Events.]"
+    },
+    {
+      "gap_id": "GAP-AWB-01",
+      "theme_slug": "academics-and-well-being",
+      "topic_slug": "academic-supports",
+      "target_path": "/academics-and-well-being/academic-supports/",
+      "natural_heading": "Strengths-Based Coaching (NL and PEI)",
+      "audience_scope": "All / Multi-Campus",
+      "detection_keywords": ["strengths", "cliftonstrengths", "pei", "coaching"],
+      "min_matches": 2,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Add Strengths-based coaching details and booking links for both Newfoundland and Labrador and Prince Edward Island campuses.]"
+    },
+    {
+      "gap_id": "GAP-AWB-02",
+      "theme_slug": "academics-and-well-being",
+      "topic_slug": "academic-supports",
+      "target_path": "/academics-and-well-being/academic-supports/",
+      "natural_heading": "Accommodations for PEI and Resident Learners",
+      "audience_scope": "PEI",
+      "detection_keywords": ["upei", "pei", "resident", "pgme", "letter of accommodation"],
+      "min_matches": 3,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Confirm explicit Letter of Accommodation steps for PEI/UPEI medical students and PGME residents alongside NL UGME steps.]"
+    },
+    {
+      "gap_id": "GAP-AWB-03",
+      "theme_slug": "academics-and-well-being",
+      "topic_slug": "health-and-well-being",
+      "target_path": "/academics-and-well-being/health-and-well-being/",
+      "natural_heading": "Prince Edward Island (UPEI) Well-Being and Counselling Pathways",
+      "audience_scope": "PEI",
+      "detection_keywords": ["upei", "prince edward island", "charlottetown"],
+      "min_matches": 2,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Add explicit PEI/UPEI counselling, after-hours crisis contacts, and physician/nursing access pathways.]"
+    },
+    {
+      "gap_id": "GAP-AWB-04",
+      "theme_slug": "academics-and-well-being",
+      "topic_slug": "health-and-well-being",
+      "target_path": "/academics-and-well-being/health-and-well-being/",
+      "natural_heading": "Resident (PGME) Well-Being, Triggering Events, and Leave Guidance",
+      "audience_scope": "Residents",
+      "detection_keywords": ["resident", "pgme", "triggering event", "leave of absence", "time away"],
+      "min_matches": 3,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Add explicit Resident/PGME counselling pathways, clinical/classroom triggering-event supports, and taking time away / leave guidance.]"
+    },
+    {
+      "gap_id": "GAP-AWB-05",
+      "theme_slug": "academics-and-well-being",
+      "topic_slug": "mistreatment",
+      "target_path": "/academics-and-well-being/mistreatment/",
+      "natural_heading": "Reporting Pathways and Faculty Witness/Disclosure Steps",
+      "audience_scope": "Faculty and Staff",
+      "detection_keywords": ["anonymous", "disclosure", "witness", "faculty", "mistreatment"],
+      "min_matches": 3,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Confirm uncollapsed formal and anonymous reporting links plus clear steps for Faculty and Staff witnessing mistreatment or receiving a learner disclosure.]"
+    },
+    {
+      "gap_id": "GAP-CAR-01",
+      "theme_slug": "career-development",
+      "topic_slug": "professional-development",
+      "target_path": "/career-development/professional-development/",
+      "natural_heading": "Strive Training and Faculty Career Referral Pathway",
+      "audience_scope": "Faculty and Staff",
+      "detection_keywords": ["strive", "triggering", "faculty", "refer a learner"],
+      "min_matches": 2,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Add Strive (triggering-event training) overview/registration details and concise instructions for Faculty and Staff referring learners for career advice.]"
+    },
+    {
+      "gap_id": "GAP-CAR-02",
+      "theme_slug": "career-development",
+      "topic_slug": "carms",
+      "target_path": "/career-development/carms/",
+      "natural_heading": "CaRMS 101 Overview, Evergreen Timeline, and Couples Match",
+      "audience_scope": "All / Multi-Campus",
+      "detection_keywords": ["couples match", "carms 101", "evergreen", "timeline"],
+      "min_matches": 2,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Add evergreen CaRMS 101 overview, current cycle timeline (replacing retired CaRMS 2024), and Couples Match guidance.]"
+    },
+    {
+      "gap_id": "GAP-FIN-01",
+      "theme_slug": "finances-and-funding",
+      "topic_slug": "personal-finances",
+      "target_path": "/finances-and-funding/personal-finances/",
+      "natural_heading": "PEI Student Aid, Disability Insurance, and Transition to Residency",
+      "audience_scope": "Residents",
+      "detection_keywords": ["pei", "disability insurance", "transition to residency", "resident financial"],
+      "min_matches": 3,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Add PEI student loan specifics, disability insurance guidance, UGME and Resident financial advising booking info, and transition-to-residency debt/moving planning.]"
+    },
+    {
+      "gap_id": "GAP-FIN-02",
+      "theme_slug": "finances-and-funding",
+      "topic_slug": "scholarships-and-funding",
+      "target_path": "/finances-and-funding/scholarships-and-funding/",
+      "natural_heading": "PEI Scholarships, Bursaries, and Direct Scholarship Inquiries",
+      "audience_scope": "PEI",
+      "detection_keywords": ["scholarshipsugme@mun.ca", "upei", "pei"],
+      "min_matches": 2,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Confirm explicit NL and PEI scholarship/bursary eligibility guidance and prominent scholarshipsUGME@mun.ca contact details.]"
+    },
+    {
+      "gap_id": "GAP-ABT-01",
+      "theme_slug": "about",
+      "topic_slug": "mission",
+      "target_path": "/about/mission/",
+      "natural_heading": "LWS Mandate and Confidentiality Boundaries",
+      "audience_scope": "General",
+      "detection_keywords": ["confidential", "mandate", "scope"],
+      "min_matches": 2,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Add concise 'What is LWS?' mandate statement, confidentiality boundaries, and confirmed NL/PEI/Resident structure charts.]"
+    },
+    {
+      "gap_id": "GAP-ABT-02",
+      "theme_slug": "about",
+      "topic_slug": "staff",
+      "target_path": "/about/staff/",
+      "natural_heading": "Prince Edward Island (PEI) LWS Staff Directory",
+      "audience_scope": "PEI",
+      "detection_keywords": ["pei staff", "charlottetown", "upei"],
+      "min_matches": 2,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Verify complete PEI Campus LWS staff listings alongside NL staff in Finance-style Name / Title / Portfolio / T|E|O blocks.]"
+    },
+    {
+      "gap_id": "GAP-ABT-03",
+      "theme_slug": "about",
+      "topic_slug": "contact",
+      "target_path": "/about/contact/",
+      "natural_heading": "PEI Campus Contact Details, Office Hours, and LWS Bookings",
+      "audience_scope": "PEI",
+      "detection_keywords": ["pei", "charlottetown", "bookings", "confidentiality"],
+      "min_matches": 3,
+      "placeholder_prompt": "[LWS TO CONFIRM: Missing content — Confirm PEI Campus office location, hours, phone/email, direct LWS Bookings URL, and appointment confidentiality policy.]"
+    }
+  ]
+}

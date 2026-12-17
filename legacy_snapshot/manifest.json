@@ -1,0 +1,1226 @@
+{
+  "schema_version": "0.1.0",
+  "root_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/",
+  "scraped_at": "2026-12-17T16:02:55.677028+00:00",
+  "total_pages_crawled": 97,
+  "duplicate_sidebar_urls": {
+    "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/": [
+      "Career Advising > Phase 1 > Physician Shadowing",
+      "Career Advising > Phase 2 > Physician Shadowing",
+      "Career Advising > Phase 3 > Physician Shadowing",
+      "Career Advising > Physician Shadowing"
+    ]
+  },
+  "external_sidebar_pointers": [
+    {
+      "title": "Mentorship",
+      "url": "https://www.mun.ca/medicine/faculty-and-staff-resources/mentorship/",
+      "menu_path": "Mentorship",
+      "menu_paths": [
+        "Mentorship"
+      ]
+    },
+    {
+      "title": "Campus Events",
+      "url": "https://gazette.mun.ca/events/",
+      "menu_path": "News & Events > Campus Events",
+      "menu_paths": [
+        "News & Events > Campus Events"
+      ]
+    },
+    {
+      "title": "MUNMed Events Calendar",
+      "url": "https://www.mun.ca/medicine/events/",
+      "menu_path": "News & Events > MUNMed Events Calendar",
+      "menu_paths": [
+        "News & Events > MUNMed Events Calendar"
+      ]
+    },
+    {
+      "title": "Student Life Events",
+      "url": "https://www.mun.ca/student/events.php",
+      "menu_path": "News & Events > Student Life Events",
+      "menu_paths": [
+        "News & Events > Student Life Events"
+      ]
+    },
+    {
+      "title": "Policies & Procedures",
+      "url": "https://www.mun.ca/medicine/about-us/policies-and-procedures/",
+      "menu_path": "Research & Policies > Policies & Procedures",
+      "menu_paths": [
+        "Research & Policies > Policies & Procedures"
+      ]
+    },
+    {
+      "title": "Professionalism & Mistreatment",
+      "url": "https://www.mun.ca/medicine/current-learners/professionalism-and-mistreatment/",
+      "menu_path": "Research & Policies > Professionalism & Mistreatment",
+      "menu_paths": [
+        "Research & Policies > Professionalism & Mistreatment"
+      ]
+    }
+  ],
+  "errors_or_redirects": [],
+  "pages": [
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/",
+      "legacy_title": "Learner Well-Being and Success",
+      "legacy_breadcrumb": "Learner Well-Being and Success",
+      "http_status": 200,
+      "sidebar_occurrences": [],
+      "outbound_link_count": 9,
+      "snapshot_file": "pages/index.json",
+      "markdown_file": "markdown/index.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/",
+      "legacy_title": "About Us",
+      "legacy_breadcrumb": "Learner Well-Being and Success > About Us",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "About Us"
+      ],
+      "outbound_link_count": 10,
+      "snapshot_file": "pages/about-us.json",
+      "markdown_file": "markdown/about-us.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/pei-campus/",
+      "legacy_title": "PEI Campus",
+      "legacy_breadcrumb": "Learner Well-Being and Success > About Us > PEI Campus",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "About Us > PEI Campus"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/about-us__pei-campus.json",
+      "markdown_file": "markdown/about-us__pei-campus.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/strategy/",
+      "legacy_title": "Strategy",
+      "legacy_breadcrumb": "Learner Well-Being and Success > About Us > Strategy",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "About Us > Strategy"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/about-us__strategy.json",
+      "markdown_file": "markdown/about-us__strategy.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/structure/",
+      "legacy_title": "Structure",
+      "legacy_breadcrumb": "Learner Well-Being and Success > About Us > Structure",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "About Us > Structure"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/about-us__structure.json",
+      "markdown_file": "markdown/about-us__structure.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/",
+      "legacy_title": "Career Advising",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/career-advising.json",
+      "markdown_file": "markdown/career-advising.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/future-ready/",
+      "legacy_title": "Future Ready",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Future Ready",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Future Ready"
+      ],
+      "outbound_link_count": 4,
+      "snapshot_file": "pages/career-advising__future-ready.json",
+      "markdown_file": "markdown/career-advising__future-ready.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/introduction/",
+      "legacy_title": "Introduction",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Introduction",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Introduction"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/career-advising__introduction.json",
+      "markdown_file": "markdown/career-advising__introduction.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/military-medicine/",
+      "legacy_title": "Military Medicine",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Military Medicine",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Military Medicine"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/career-advising__military-medicine.json",
+      "markdown_file": "markdown/career-advising__military-medicine.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/",
+      "legacy_title": "Phase 1",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 1",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 1"
+      ],
+      "outbound_link_count": 6,
+      "snapshot_file": "pages/career-advising__phase-1.json",
+      "markdown_file": "markdown/career-advising__phase-1.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/choosing-the-right-career/",
+      "legacy_title": "Choosing the RIGHT Career",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 1 > Choosing the RIGHT Career",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 1 > Choosing the RIGHT Career"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/career-advising__phase-1__choosing-the-right-career.json",
+      "markdown_file": "markdown/career-advising__phase-1__choosing-the-right-career.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/cim-assessments/",
+      "legacy_title": "CiM Assessments",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 1 > CiM Assessments",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 1 > CiM Assessments"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/career-advising__phase-1__cim-assessments.json",
+      "markdown_file": "markdown/career-advising__phase-1__cim-assessments.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-1/personality-in-practice/",
+      "legacy_title": "Personality in Practice",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 1 > Personality in Practice",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 1 > Personality in Practice"
+      ],
+      "outbound_link_count": 5,
+      "snapshot_file": "pages/career-advising__phase-1__personality-in-practice.json",
+      "markdown_file": "markdown/career-advising__phase-1__personality-in-practice.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/",
+      "legacy_title": "Phase 2",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 2",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 2"
+      ],
+      "outbound_link_count": 5,
+      "snapshot_file": "pages/career-advising__phase-2.json",
+      "markdown_file": "markdown/career-advising__phase-2.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/canadian-specialty-profiles/",
+      "legacy_title": "Canadian Specialty Profiles",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 2 > Canadian Specialty Profiles",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 2 > Canadian Specialty Profiles"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/career-advising__phase-2__canadian-specialty-profiles.json",
+      "markdown_file": "markdown/career-advising__phase-2__canadian-specialty-profiles.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/curriculum-vitae/",
+      "legacy_title": "Curriculum Vitae",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 2 > Curriculum Vitae",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 2 > Curriculum Vitae"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/career-advising__phase-2__curriculum-vitae.json",
+      "markdown_file": "markdown/career-advising__phase-2__curriculum-vitae.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-2/residents--specialty-night/",
+      "legacy_title": "Residents & Specialty Night",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 2 > Residents & Specialty Night",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 2 > Residents & Specialty Night"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/career-advising__phase-2__residents--specialty-night.json",
+      "markdown_file": "markdown/career-advising__phase-2__residents--specialty-night.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/",
+      "legacy_title": "Phase 3",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 3"
+      ],
+      "outbound_link_count": 4,
+      "snapshot_file": "pages/career-advising__phase-3.json",
+      "markdown_file": "markdown/career-advising__phase-3.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/",
+      "legacy_title": "CaRMS Documents",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3 > CaRMS Documents",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 3 > CaRMS Documents"
+      ],
+      "outbound_link_count": 5,
+      "snapshot_file": "pages/career-advising__phase-3__carms-documents.json",
+      "markdown_file": "markdown/career-advising__phase-3__carms-documents.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/personal-letter/",
+      "legacy_title": "Personal Letter",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3 > CaRMS Documents > Personal Letter",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 3 > CaRMS Documents > Personal Letter"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/career-advising__phase-3__carms-documents__personal-letter.json",
+      "markdown_file": "markdown/career-advising__phase-3__carms-documents__personal-letter.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/reference-letter/",
+      "legacy_title": "Reference Letter",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3 > CaRMS Documents > Reference Letter",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 3 > CaRMS Documents > Reference Letter"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/career-advising__phase-3__carms-documents__reference-letter.json",
+      "markdown_file": "markdown/career-advising__phase-3__carms-documents__reference-letter.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/carms-documents/resume/",
+      "legacy_title": "Résumé",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3 > CaRMS Documents > Résumé",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 3 > CaRMS Documents > Résumé"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/career-advising__phase-3__carms-documents__resume.json",
+      "markdown_file": "markdown/career-advising__phase-3__carms-documents__resume.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/early-match-preparation/",
+      "legacy_title": "Early MATCH Preparation",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3 > Early MATCH Preparation",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 3 > Early MATCH Preparation"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/career-advising__phase-3__early-match-preparation.json",
+      "markdown_file": "markdown/career-advising__phase-3__early-match-preparation.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-3/talking-carms-with-grads/",
+      "legacy_title": "Talking CaRMS with Grads",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 3 > Talking CaRMS with Grads",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 3 > Talking CaRMS with Grads"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/career-advising__phase-3__talking-carms-with-grads.json",
+      "markdown_file": "markdown/career-advising__phase-3__talking-carms-with-grads.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/",
+      "legacy_title": "Phase 4",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 4"
+      ],
+      "outbound_link_count": 7,
+      "snapshot_file": "pages/career-advising__phase-4.json",
+      "markdown_file": "markdown/career-advising__phase-4.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/carms-preparation/",
+      "legacy_title": "CaRMS Preparation",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > CaRMS Preparation",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 4 > CaRMS Preparation"
+      ],
+      "outbound_link_count": 9,
+      "snapshot_file": "pages/career-advising__phase-4__carms-preparation.json",
+      "markdown_file": "markdown/career-advising__phase-4__carms-preparation.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/carms-preparation/carms-2024/",
+      "legacy_title": "CaRMS 2024",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > CaRMS Preparation > CaRMS 2024",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 4 > CaRMS Preparation > CaRMS 2024"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/career-advising__phase-4__carms-preparation__carms-2024.json",
+      "markdown_file": "markdown/career-advising__phase-4__carms-preparation__carms-2024.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/electives/",
+      "legacy_title": "Electives",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > Electives",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 4 > Electives"
+      ],
+      "outbound_link_count": 8,
+      "snapshot_file": "pages/career-advising__phase-4__electives.json",
+      "markdown_file": "markdown/career-advising__phase-4__electives.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/electives/electives-portal-videos/",
+      "legacy_title": "Elective's Portal Videos",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > Electives > Elective's Portal Videos",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 4 > Electives > Elective's Portal Videos"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/career-advising__phase-4__electives__electives-portal-videos.json",
+      "markdown_file": "markdown/career-advising__phase-4__electives__electives-portal-videos.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/",
+      "legacy_title": "Interviews",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > Interviews",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 4 > Interviews"
+      ],
+      "outbound_link_count": 8,
+      "snapshot_file": "pages/career-advising__phase-4__interviews.json",
+      "markdown_file": "markdown/career-advising__phase-4__interviews.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/interview-tips/",
+      "legacy_title": "Interview Tips",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > Interviews > Interview Tips",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 4 > Interviews > Interview Tips"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/career-advising__phase-4__interviews__interview-tips.json",
+      "markdown_file": "markdown/career-advising__phase-4__interviews__interview-tips.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/interviews/sample-questions/",
+      "legacy_title": "Sample Questions",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > Interviews > Sample Questions",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 4 > Interviews > Sample Questions"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/career-advising__phase-4__interviews__sample-questions.json",
+      "markdown_file": "markdown/career-advising__phase-4__interviews__sample-questions.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/the-us-national-residency-matching-program/",
+      "legacy_title": "The US National Residency Matching Program",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > The US National Residency Matching Program",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 4 > The US National Residency Matching Program"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/career-advising__phase-4__the-us-national-residency-matching-program.json",
+      "markdown_file": "markdown/career-advising__phase-4__the-us-national-residency-matching-program.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/virtual-opportunities-to-support-career-planning/",
+      "legacy_title": "Virtual Opportunities to Support Career Planning",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > Virtual Opportunities to Support Career Planning",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 4 > Virtual Opportunities to Support Career Planning"
+      ],
+      "outbound_link_count": 5,
+      "snapshot_file": "pages/career-advising__phase-4__virtual-opportunities-to-support-career-planning.json",
+      "markdown_file": "markdown/career-advising__phase-4__virtual-opportunities-to-support-career-planning.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/",
+      "legacy_title": "Physician Shadowing",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Physician Shadowing",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Phase 1 > Physician Shadowing",
+        "Career Advising > Phase 2 > Physician Shadowing",
+        "Career Advising > Phase 3 > Physician Shadowing",
+        "Career Advising > Physician Shadowing"
+      ],
+      "outbound_link_count": 3,
+      "snapshot_file": "pages/career-advising__physician-shadowing.json",
+      "markdown_file": "markdown/career-advising__physician-shadowing.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/contact/",
+      "legacy_title": "Contact",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Physician Shadowing > Contact",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Physician Shadowing > Contact"
+      ],
+      "outbound_link_count": 6,
+      "snapshot_file": "pages/career-advising__physician-shadowing__contact.json",
+      "markdown_file": "markdown/career-advising__physician-shadowing__contact.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/important-documents/",
+      "legacy_title": "Important Documents",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Physician Shadowing > Important Documents",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Physician Shadowing > Important Documents"
+      ],
+      "outbound_link_count": 6,
+      "snapshot_file": "pages/career-advising__physician-shadowing__important-documents.json",
+      "markdown_file": "markdown/career-advising__physician-shadowing__important-documents.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/learner-faqs/",
+      "legacy_title": "Learner FAQs",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Physician Shadowing > Learner FAQs",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Physician Shadowing > Learner FAQs"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/career-advising__physician-shadowing__learner-faqs.json",
+      "markdown_file": "markdown/career-advising__physician-shadowing__learner-faqs.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/physician-faqs/",
+      "legacy_title": "Physician FAQs",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Physician Shadowing > Physician FAQs",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Physician Shadowing > Physician FAQs"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/career-advising__physician-shadowing__physician-faqs.json",
+      "markdown_file": "markdown/career-advising__physician-shadowing__physician-faqs.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/program-timeline/",
+      "legacy_title": "Program Timeline",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Physician Shadowing > Program Timeline",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Physician Shadowing > Program Timeline"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/career-advising__physician-shadowing__program-timeline.json",
+      "markdown_file": "markdown/career-advising__physician-shadowing__program-timeline.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/physician-shadowing/shadowing-coordinators/",
+      "legacy_title": "Shadowing Coordinators",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Physician Shadowing > Shadowing Coordinators",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Physician Shadowing > Shadowing Coordinators"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/career-advising__physician-shadowing__shadowing-coordinators.json",
+      "markdown_file": "markdown/career-advising__physician-shadowing__shadowing-coordinators.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/recruitment-and-career-opportunities/",
+      "legacy_title": "Recruitment and Career Opportunities",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Recruitment and Career Opportunities",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Recruitment and Career Opportunities"
+      ],
+      "outbound_link_count": 12,
+      "snapshot_file": "pages/career-advising__recruitment-and-career-opportunities.json",
+      "markdown_file": "markdown/career-advising__recruitment-and-career-opportunities.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/unmatched-student-resources/",
+      "legacy_title": "Unmatched Student Resources",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Unmatched Student Resources",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Unmatched Student Resources"
+      ],
+      "outbound_link_count": 5,
+      "snapshot_file": "pages/career-advising__unmatched-student-resources.json",
+      "markdown_file": "markdown/career-advising__unmatched-student-resources.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/unmatched-student-resources/canadian-armed-forces-motp-residency-positions/",
+      "legacy_title": "Canadian Armed Forces MOTP Residency Positions",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Unmatched Student Resources > Canadian Armed Forces MOTP Residency Positions",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Unmatched Student Resources > Canadian Armed Forces MOTP Residency Positions"
+      ],
+      "outbound_link_count": 3,
+      "snapshot_file": "pages/career-advising__unmatched-student-resources__canadian-armed-forces-motp-residency-positions.json",
+      "markdown_file": "markdown/career-advising__unmatched-student-resources__canadian-armed-forces-motp-residency-positions.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/unmatched-student-resources/preparing-for-the-second-iteration-of-carms/",
+      "legacy_title": "Preparing for the Second Iteration of CaRMS",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Unmatched Student Resources > Preparing for the Second Iteration of CaRMS",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Unmatched Student Resources > Preparing for the Second Iteration of CaRMS"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/career-advising__unmatched-student-resources__preparing-for-the-second-iteration-of-carms.json",
+      "markdown_file": "markdown/career-advising__unmatched-student-resources__preparing-for-the-second-iteration-of-carms.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/unmatched-student-resources/program-transfers/",
+      "legacy_title": "Program Transfers",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Unmatched Student Resources > Program Transfers",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Unmatched Student Resources > Program Transfers"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/career-advising__unmatched-student-resources__program-transfers.json",
+      "markdown_file": "markdown/career-advising__unmatched-student-resources__program-transfers.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/unmatched-student-resources/unmatched-after-closure-of-carms/",
+      "legacy_title": "Unmatched After Closure of CaRMS",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Unmatched Student Resources > Unmatched After Closure of CaRMS",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Unmatched Student Resources > Unmatched After Closure of CaRMS"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/career-advising__unmatched-student-resources__unmatched-after-closure-of-carms.json",
+      "markdown_file": "markdown/career-advising__unmatched-student-resources__unmatched-after-closure-of-carms.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/unmatched-student-resources/unmatched-after-closure-of-carms/med-8999/",
+      "legacy_title": "Med 8999",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Unmatched Student Resources > Unmatched After Closure of CaRMS > Med 8999",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Career Advising > Unmatched Student Resources > Unmatched After Closure of CaRMS > Med 8999"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/career-advising__unmatched-student-resources__unmatched-after-closure-of-carms__med-8999.json",
+      "markdown_file": "markdown/career-advising__unmatched-student-resources__unmatched-after-closure-of-carms__med-8999.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/",
+      "legacy_title": "Financial Guidance",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/financial-guidance.json",
+      "markdown_file": "markdown/financial-guidance.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/academic-awards/",
+      "legacy_title": "Academic Awards",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Academic Awards",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance > Academic Awards"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/financial-guidance__academic-awards.json",
+      "markdown_file": "markdown/financial-guidance__academic-awards.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/cost-of-medical-school/",
+      "legacy_title": "Cost of Medical School",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Cost of Medical School",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance > Cost of Medical School"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/financial-guidance__cost-of-medical-school.json",
+      "markdown_file": "markdown/financial-guidance__cost-of-medical-school.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/financial-resources-video-series/",
+      "legacy_title": "Financial Resources Video Series",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Financial Resources Video Series",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance > Financial Resources Video Series"
+      ],
+      "outbound_link_count": 8,
+      "snapshot_file": "pages/financial-guidance__financial-resources-video-series.json",
+      "markdown_file": "markdown/financial-guidance__financial-resources-video-series.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/health-insurance/",
+      "legacy_title": "Health Insurance",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Health Insurance",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance > Health Insurance"
+      ],
+      "outbound_link_count": 7,
+      "snapshot_file": "pages/financial-guidance__health-insurance.json",
+      "markdown_file": "markdown/financial-guidance__health-insurance.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/housing/",
+      "legacy_title": "Housing",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Housing",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance > Housing"
+      ],
+      "outbound_link_count": 5,
+      "snapshot_file": "pages/financial-guidance__housing.json",
+      "markdown_file": "markdown/financial-guidance__housing.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/learner-travel-guidelines/",
+      "legacy_title": "Learner Travel Guidelines",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Learner Travel Guidelines",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance > Learner Travel Guidelines"
+      ],
+      "outbound_link_count": 9,
+      "snapshot_file": "pages/financial-guidance__learner-travel-guidelines.json",
+      "markdown_file": "markdown/financial-guidance__learner-travel-guidelines.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/personal-lines-of-credit/",
+      "legacy_title": "Personal Lines of Credit",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Personal Lines of Credit",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance > Personal Lines of Credit"
+      ],
+      "outbound_link_count": 6,
+      "snapshot_file": "pages/financial-guidance__personal-lines-of-credit.json",
+      "markdown_file": "markdown/financial-guidance__personal-lines-of-credit.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/refund-guidelines/",
+      "legacy_title": "Refund Guidelines",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Refund Guidelines",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance > Refund Guidelines"
+      ],
+      "outbound_link_count": 12,
+      "snapshot_file": "pages/financial-guidance__refund-guidelines.json",
+      "markdown_file": "markdown/financial-guidance__refund-guidelines.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/scholarships--bursaries/",
+      "legacy_title": "Scholarships & Bursaries",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Scholarships & Bursaries",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance > Scholarships & Bursaries"
+      ],
+      "outbound_link_count": 7,
+      "snapshot_file": "pages/financial-guidance__scholarships--bursaries.json",
+      "markdown_file": "markdown/financial-guidance__scholarships--bursaries.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/scholarships--bursaries/bursaries/",
+      "legacy_title": "Bursaries",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Scholarships & Bursaries > Bursaries",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance > Scholarships & Bursaries > Bursaries"
+      ],
+      "outbound_link_count": 9,
+      "snapshot_file": "pages/financial-guidance__scholarships--bursaries__bursaries.json",
+      "markdown_file": "markdown/financial-guidance__scholarships--bursaries__bursaries.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/scholarships--bursaries/scholarships/",
+      "legacy_title": "Scholarships",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Scholarships & Bursaries > Scholarships",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance > Scholarships & Bursaries > Scholarships"
+      ],
+      "outbound_link_count": 36,
+      "snapshot_file": "pages/financial-guidance__scholarships--bursaries__scholarships.json",
+      "markdown_file": "markdown/financial-guidance__scholarships--bursaries__scholarships.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/student-loans/",
+      "legacy_title": "Student Loans",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Student Loans",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Financial Guidance > Student Loans"
+      ],
+      "outbound_link_count": 7,
+      "snapshot_file": "pages/financial-guidance__student-loans.json",
+      "markdown_file": "markdown/financial-guidance__student-loans.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/for-faculty--staff/",
+      "legacy_title": "For Faculty & Staff",
+      "legacy_breadcrumb": "Learner Well-Being and Success > For Faculty & Staff",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "For Faculty & Staff"
+      ],
+      "outbound_link_count": 16,
+      "snapshot_file": "pages/for-faculty--staff.json",
+      "markdown_file": "markdown/for-faculty--staff.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/",
+      "legacy_title": "Interest Groups",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Interest Groups",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Interest Groups"
+      ],
+      "outbound_link_count": 31,
+      "snapshot_file": "pages/interest-groups.json",
+      "markdown_file": "markdown/interest-groups.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/community-initiatives/",
+      "legacy_title": "Community Initiatives",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Interest Groups > Community Initiatives",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Interest Groups > Community Initiatives"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/interest-groups__community-initiatives.json",
+      "markdown_file": "markdown/interest-groups__community-initiatives.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/medsoc/",
+      "legacy_title": "MedSoc",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Interest Groups > MedSoc",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Interest Groups > MedSoc"
+      ],
+      "outbound_link_count": 4,
+      "snapshot_file": "pages/interest-groups__medsoc.json",
+      "markdown_file": "markdown/interest-groups__medsoc.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/interest-groups/monte-carlo/",
+      "legacy_title": "Monte Carlo",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Interest Groups > Monte Carlo",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Interest Groups > Monte Carlo"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/interest-groups__monte-carlo.json",
+      "markdown_file": "markdown/interest-groups__monte-carlo.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/",
+      "legacy_title": "New Learners",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "New Learners"
+      ],
+      "outbound_link_count": 9,
+      "snapshot_file": "pages/new-learners.json",
+      "markdown_file": "markdown/new-learners.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/bls-course/",
+      "legacy_title": "BLS Course",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > BLS Course",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "New Learners > BLS Course"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/new-learners__bls-course.json",
+      "markdown_file": "markdown/new-learners__bls-course.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/contact-us/",
+      "legacy_title": "Contact Us",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Contact Us",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "New Learners > Contact Us"
+      ],
+      "outbound_link_count": 4,
+      "snapshot_file": "pages/new-learners__contact-us.json",
+      "markdown_file": "markdown/new-learners__contact-us.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/enrollment-fees/",
+      "legacy_title": "Enrollment Fees",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Enrollment Fees",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "New Learners > Enrollment Fees"
+      ],
+      "outbound_link_count": 4,
+      "snapshot_file": "pages/new-learners__enrollment-fees.json",
+      "markdown_file": "markdown/new-learners__enrollment-fees.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/immunization-information/",
+      "legacy_title": "Immunization Information",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Immunization Information",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "New Learners > Immunization Information"
+      ],
+      "outbound_link_count": 4,
+      "snapshot_file": "pages/new-learners__immunization-information.json",
+      "markdown_file": "markdown/new-learners__immunization-information.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/incoming-learners-faq/",
+      "legacy_title": "Incoming Learners FAQ",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Incoming Learners FAQ",
+      "http_status": 200,
+      "sidebar_occurrences": [],
+      "outbound_link_count": 7,
+      "snapshot_file": "pages/new-learners__incoming-learners-faq.json",
+      "markdown_file": "markdown/new-learners__incoming-learners-faq.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/learner-support/",
+      "legacy_title": "Learner Support",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Learner Support",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "New Learners > Learner Support"
+      ],
+      "outbound_link_count": 6,
+      "snapshot_file": "pages/new-learners__learner-support.json",
+      "markdown_file": "markdown/new-learners__learner-support.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/medical-instruments/",
+      "legacy_title": "Medical Instruments",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Medical Instruments",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "New Learners > Medical Instruments"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/new-learners__medical-instruments.json",
+      "markdown_file": "markdown/new-learners__medical-instruments.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/orientation/",
+      "legacy_title": "Orientation",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Orientation",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "New Learners > Orientation"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/new-learners__orientation.json",
+      "markdown_file": "markdown/new-learners__orientation.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/policies-procedures-and-professionalism/",
+      "legacy_title": "Policies, Procedures and Professionalism",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Policies, Procedures and Professionalism",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "New Learners > Policies, Procedures and Professionalism"
+      ],
+      "outbound_link_count": 4,
+      "snapshot_file": "pages/new-learners__policies-procedures-and-professionalism.json",
+      "markdown_file": "markdown/new-learners__policies-procedures-and-professionalism.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/purchase-white-coats-and-surgical-greens/",
+      "legacy_title": "Purchase White Coats and Surgical Greens",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Purchase White Coats and Surgical Greens",
+      "http_status": 200,
+      "sidebar_occurrences": [],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/new-learners__purchase-white-coats-and-surgical-greens.json",
+      "markdown_file": "markdown/new-learners__purchase-white-coats-and-surgical-greens.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/registration/",
+      "legacy_title": "Registration",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Registration",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "New Learners > Registration"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/new-learners__registration.json",
+      "markdown_file": "markdown/new-learners__registration.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/new-learners/survival-guide/",
+      "legacy_title": "Survival Guide",
+      "legacy_breadcrumb": "Learner Well-Being and Success > New Learners > Survival Guide",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "New Learners > Survival Guide"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/new-learners__survival-guide.json",
+      "markdown_file": "markdown/new-learners__survival-guide.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/news--events/",
+      "legacy_title": "Events",
+      "legacy_breadcrumb": "Learner Well-Being and Success > News & Events",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "News & Events"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/news--events.json",
+      "markdown_file": "markdown/news--events.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/research--policies/",
+      "legacy_title": "Research & Policies",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Research & Policies",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Research & Policies"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/research--policies.json",
+      "markdown_file": "markdown/research--policies.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/research--policies/links/",
+      "legacy_title": "Links",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Research & Policies > Links",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Research & Policies > Links"
+      ],
+      "outbound_link_count": 15,
+      "snapshot_file": "pages/research--policies__links.json",
+      "markdown_file": "markdown/research--policies__links.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/research--policies/research-opportunities/",
+      "legacy_title": "Research Opportunities",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Research & Policies > Research Opportunities",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Research & Policies > Research Opportunities"
+      ],
+      "outbound_link_count": 4,
+      "snapshot_file": "pages/research--policies__research-opportunities.json",
+      "markdown_file": "markdown/research--policies__research-opportunities.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/",
+      "legacy_title": "Well-Being",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being"
+      ],
+      "outbound_link_count": 14,
+      "snapshot_file": "pages/well-being.json",
+      "markdown_file": "markdown/well-being.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/academic-success/",
+      "legacy_title": "Academic Success",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Academic Success",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being > Academic Success"
+      ],
+      "outbound_link_count": 3,
+      "snapshot_file": "pages/well-being__academic-success.json",
+      "markdown_file": "markdown/well-being__academic-success.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/accommodations/",
+      "legacy_title": "Accommodations",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Accommodations",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being > Accommodations"
+      ],
+      "outbound_link_count": 3,
+      "snapshot_file": "pages/well-being__accommodations.json",
+      "markdown_file": "markdown/well-being__accommodations.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/book-a-consultation/",
+      "legacy_title": "Book a Consultation",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Book a Consultation",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being > Book a Consultation"
+      ],
+      "outbound_link_count": 3,
+      "snapshot_file": "pages/well-being__book-a-consultation.json",
+      "markdown_file": "markdown/well-being__book-a-consultation.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/counselling-services/",
+      "legacy_title": "Counselling Services",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Counselling Services",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being > Counselling Services"
+      ],
+      "outbound_link_count": 6,
+      "snapshot_file": "pages/well-being__counselling-services.json",
+      "markdown_file": "markdown/well-being__counselling-services.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/counselling-services/for-distressed-learners/",
+      "legacy_title": "For Distressed Learners",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Counselling Services > For Distressed Learners",
+      "http_status": 200,
+      "sidebar_occurrences": [],
+      "outbound_link_count": 18,
+      "snapshot_file": "pages/well-being__counselling-services__for-distressed-learners.json",
+      "markdown_file": "markdown/well-being__counselling-services__for-distressed-learners.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/diversity-and-inclusion/",
+      "legacy_title": "Diversity and Inclusion",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Diversity and Inclusion",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being > Diversity and Inclusion"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/well-being__diversity-and-inclusion.json",
+      "markdown_file": "markdown/well-being__diversity-and-inclusion.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/physician-and-nursing-services/",
+      "legacy_title": "Physician and Nursing Services",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Physician and Nursing Services",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being > Physician and Nursing Services"
+      ],
+      "outbound_link_count": 4,
+      "snapshot_file": "pages/well-being__physician-and-nursing-services.json",
+      "markdown_file": "markdown/well-being__physician-and-nursing-services.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/",
+      "legacy_title": "Well-Being Initiatives",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Well-Being Initiatives",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being > Well-Being Initiatives"
+      ],
+      "outbound_link_count": 4,
+      "snapshot_file": "pages/well-being__well-being-initiatives.json",
+      "markdown_file": "markdown/well-being__well-being-initiatives.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/mug-up-podcast/",
+      "legacy_title": "Mug Up Podcast",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Well-Being Initiatives > Mug Up Podcast",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being > Well-Being Initiatives > Mug Up Podcast"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/well-being__well-being-initiatives__mug-up-podcast.json",
+      "markdown_file": "markdown/well-being__well-being-initiatives__mug-up-podcast.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/on-being-human/",
+      "legacy_title": "On Being Human: Our Stories in Medicine",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Well-Being Initiatives > On Being Human",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being > Well-Being Initiatives > On Being Human"
+      ],
+      "outbound_link_count": 0,
+      "snapshot_file": "pages/well-being__well-being-initiatives__on-being-human.json",
+      "markdown_file": "markdown/well-being__well-being-initiatives__on-being-human.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/the-gathering-rounds/",
+      "legacy_title": "The Gathering Rounds",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Well-Being Initiatives > The Gathering Rounds",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being > Well-Being Initiatives > The Gathering Rounds"
+      ],
+      "outbound_link_count": 1,
+      "snapshot_file": "pages/well-being__well-being-initiatives__the-gathering-rounds.json",
+      "markdown_file": "markdown/well-being__well-being-initiatives__the-gathering-rounds.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-initiatives/well-being-enthusiast-program/",
+      "legacy_title": "Well-Being Enthusiast Program",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Well-Being Initiatives > Well-Being Enthusiast Program",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being > Well-Being Initiatives > Well-Being Enthusiast Program"
+      ],
+      "outbound_link_count": 2,
+      "snapshot_file": "pages/well-being__well-being-initiatives__well-being-enthusiast-program.json",
+      "markdown_file": "markdown/well-being__well-being-initiatives__well-being-enthusiast-program.md"
+    },
+    {
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/well-being-resources/",
+      "legacy_title": "Well-Being Resources",
+      "legacy_breadcrumb": "Learner Well-Being and Success > Well-Being > Well-Being Resources",
+      "http_status": 200,
+      "sidebar_occurrences": [
+        "Well-Being > Well-Being Resources"
+      ],
+      "outbound_link_count": 12,
+      "snapshot_file": "pages/well-being__well-being-resources.json",
+      "markdown_file": "markdown/well-being__well-being-resources.md"
+    }
+  ]
+}

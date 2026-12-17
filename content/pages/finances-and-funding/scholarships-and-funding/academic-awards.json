@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-095",
+  "title": "Academic Awards",
+  "slug": "academic-awards",
+  "new_draft_path": "/finances-and-funding/scholarships-and-funding/academic-awards/",
+  "sidebar_level": 4,
+  "parent_path": "/finances-and-funding/scholarships-and-funding/",
+  "nav_order": 143,
+  "proposed_theme": "Finances and Funding",
+  "proposed_topic": "Scholarships and Funding",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Academic Awards",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Financial Guidance > Academic Awards",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/academic-awards/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/financial-guidance__academic-awards.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "NL / PEI (UGME)",
+    "charlotte_master_ref": "Scholarships & Funding -> Awards",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Keep cleanly grouped with Scholarships & Bursaries"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><span style=\"text-decoration: underline;\"><strong>University Medals for Academic Excellence </strong></span><img alt=\"\"/><br/><br/>The University Medals are awarded on the basis of academic excellence. Only one medal may be awarded in any discipline, in any academic year. The academic year, for the purpose of these regulations, included the Spring and immediately preceding Fall Convocations. The medals are awarded by the Senate Committee on Undergraduate Scholarships, Bursaries and Awards and if, in any year, no candidate in a discipline is considered deserving, no medal will be awarded in that discipline.<br/> <br/>The following criteria will govern the awarding of University Medals:</p>\n<p>In the Faculty of Medicine, a learner must:</p>\n<ul>\n<li>be a candidate for the professional degree of the Faculty or School;</li>\n<li>not already hold a baccalaureate or its equivalent in the same subject area from this or another institution of higher learning.</li>\n<li>have completed, as a student at this University, at least 50% of the courses required for the degree;</li>\n<li>be judged to be an outstanding student in the professional studies of the Faculty or School, and be nominated to the Senate Committee on Undergraduate Scholarship, Bursaries and Awards by the Dean, Director or Department Head, as appropriate.</li>\n</ul>\n<p>This medal is distributed during the main campus Convocation Ceremony each year. </p>\n<p> </p>\n<p><span style=\"text-decoration: underline;\"><strong>Dean’s List</strong></span></p>\n<p>Learners in all four phases of medical school are automatically eligible and considered for the Dean's List, so long as they meet the following criteria: </p>\n<ul>\n<li>Place in the top 10% of their class overall average</li>\n<li>Have demonstrated professionalism in their program</li>\n<li>Completed all courses in their phase</li>\n<li>Obtained a GPA of 3.50 or higher and a final numeric average grade of no less than 80.00%. Grades are examined to the second decimal place.</li>\n<li>Have not committed an academic offense, as outlined in <em>6.12 Academic Misconduct</em></li>\n</ul>\n<p>A notation will be placed on the learner’s transcript indicating that the learner has been placed on the Dean’s List.</p>\n</div>"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "page_id": "LWS-100",
+  "title": "Mission",
+  "slug": "mission",
+  "new_draft_path": "/about/mission/",
+  "sidebar_level": 3,
+  "parent_path": "/about/",
+  "nav_order": 1,
+  "proposed_theme": "About",
+  "proposed_topic": "Mission",
+  "working_alt": "",
+  "is_hub": true,
+  "is_relocated_legacy": false,
+  "legacy": {
+    "legacy_title": "",
+    "legacy_breadcrumb": "",
+    "old_live_url": "",
+    "duplicate_menu_paths": [],
+    "snapshot_file": ""
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "About -> Mission",
+    "layer1_status": "New Theme/Topic Hub",
+    "priority_flag": "Low",
+    "layer1_5_candidate_note": "Mandate, scope, confidentiality boundaries, Strategy, Structure Charts (NL, PEI, Residents), and PEI Campus overview (P-04)."
+  },
+  "blocks": []
+}

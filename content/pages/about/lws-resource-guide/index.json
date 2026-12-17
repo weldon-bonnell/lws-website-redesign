@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-111",
+  "title": "LWS Resource Guide",
+  "slug": "lws-resource-guide",
+  "new_draft_path": "/about/lws-resource-guide/",
+  "sidebar_level": 3,
+  "parent_path": "/about/",
+  "nav_order": 4,
+  "proposed_theme": "About",
+  "proposed_topic": "LWS Resource Guide",
+  "working_alt": "",
+  "is_hub": false,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "LWS Resource Guide (Homepage Element)",
+    "legacy_breadcrumb": "Learner Well-Being and Success > LWS Resource Guide (Homepage Element)",
+    "old_live_url": "https://www.mun.ca/medicine/media/production/medicine/images/lws/Resource Guide - Final (7).pdf",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/index.json"
+  },
+  "metadata": {
+    "audience_scope": "All / Multi-Campus",
+    "audience_note": "",
+    "charlotte_master_ref": "About -> LWS Resource Guide (L3)",
+    "layer1_status": "Homepage Element",
+    "priority_flag": "P-10",
+    "layer1_5_candidate_note": "Confirm standalone Level 3 page under About (cross-link from Events / Academic Supports)"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<p><a href=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/Resource Guide - Final (7).pdf\">LWS Resource Guide</a></p>\n<p>The Office of Learner Well-Being and Success has created this guide that lists presentations we provide to help enhance well-being and success for undergraduate and postgraduate learners in the Faculty of Medicine. For postgraduate learners, this document is not encompassing of all sessions that may be provided at the discipline level. Sessions can be customized to meet your needs. Please click on the graphic to find the list of resources. If you want to book a presentation, please click on the ‘click here to register’ button which can be found at the bottom of each page.</p>"
+    }
+  ]
+}

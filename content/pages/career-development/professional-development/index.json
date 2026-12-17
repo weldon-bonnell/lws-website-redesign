@@ -1,0 +1,35 @@
+{
+  "page_id": "LWS-041",
+  "title": "Professional Development",
+  "slug": "professional-development",
+  "new_draft_path": "/career-development/professional-development/",
+  "sidebar_level": 3,
+  "parent_path": "/career-development/",
+  "nav_order": 1,
+  "proposed_theme": "Career Development",
+  "proposed_topic": "Professional Development",
+  "working_alt": "Career Advising",
+  "is_hub": true,
+  "is_relocated_legacy": true,
+  "legacy": {
+    "legacy_title": "Introduction",
+    "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Introduction",
+    "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/introduction/",
+    "duplicate_menu_paths": [],
+    "snapshot_file": "pages/career-advising__introduction.json"
+  },
+  "metadata": {
+    "audience_scope": "General",
+    "audience_note": "",
+    "charlotte_master_ref": "Career Development -> Career Advising",
+    "layer1_status": "Relocated 1-to-1",
+    "priority_flag": "P-02",
+    "layer1_5_candidate_note": "Confirm Level 3 label: Professional Development vs. Career Advising"
+  },
+  "blocks": [
+    {
+      "type": "legacy_html",
+      "html": "<div class=\"memorial-basic-content\">\n<p><img alt=\"\" height=\"1887\" src=\"https://www.mun.ca/medicine/media/production/medicine/images/lws/MedCAREERS-timelines.jpg\" width=\"2630\"/></p>\n<p>Phase 1: Knowing yourself<br/>Phase 2: Exploring your options<br/>Phase 3: Choosing specialties<br/>Phase 4: Preparing for the Match<br/><br/>The <a href=\"https://www.mun.ca/medicine/media/production/medicine/documents/lws/Intro to CAP 2023.pptx\">linked presentation</a> provides an overview of our program.</p>\n</div>"
+    }
+  ]
+}

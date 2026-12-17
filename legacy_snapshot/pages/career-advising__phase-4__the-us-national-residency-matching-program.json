@@ -1,0 +1,22 @@
+{
+  "body_html": "<div class=\"memorial-basic-content\">\n<p><a href=\"https://www.carms.ca/the-match/application-to-the-us-eras/\">Application to the US</a></p>\n</div>",
+  "body_markdown": "[Application to the US](https://www.carms.ca/the-match/application-to-the-us-eras/)",
+  "final_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/the-us-national-residency-matching-program/",
+  "http_status": 200,
+  "legacy_breadcrumb": "Learner Well-Being and Success > Career Advising > Phase 4 > The US National Residency Matching Program",
+  "legacy_title": "The US National Residency Matching Program",
+  "markdown_file": "markdown/career-advising__phase-4__the-us-national-residency-matching-program.md",
+  "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/the-us-national-residency-matching-program/",
+  "outbound_links": [
+    {
+      "href": "https://www.carms.ca/the-match/application-to-the-us-eras/",
+      "kind": "external",
+      "text": "Application to the US"
+    }
+  ],
+  "requested_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/the-us-national-residency-matching-program/",
+  "sidebar_occurrences": [
+    "Career Advising > Phase 4 > The US National Residency Matching Program"
+  ],
+  "snapshot_file": "pages/career-advising__phase-4__the-us-national-residency-matching-program.json"
+}

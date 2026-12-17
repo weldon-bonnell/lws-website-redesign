@@ -1,0 +1,1331 @@
+{
+  "schema_version": "0.1.0",
+  "themes": [
+    {
+      "slug": "community",
+      "title": "Community",
+      "working_alt": "Student Life / Learner Life",
+      "priority_flag": "P-01",
+      "nav_order": 1,
+      "topics": [
+        {
+          "slug": "get-ready-for-med-school",
+          "title": "Get Ready for Med School",
+          "nav_order": 1,
+          "gap_checklist": "Pre-entry onboarding (Registration, Immunization, BLS, Instruments/scrubs/books, Enrollment Fees, Survival Guide); tips for being new to NL; housing for learners/families/kids/pets; schools for kids; parking."
+        },
+        {
+          "slug": "orientation",
+          "title": "Orientation",
+          "nav_order": 2,
+          "gap_checklist": "Where orientation materials live (D2L); what to do if unable to attend or starting late."
+        },
+        {
+          "slug": "interest-groups",
+          "title": "Interest Groups",
+          "nav_order": 3,
+          "gap_checklist": "Joining or starting an interest group; UPEI interest groups; MedSoc; class reps; peer support; student initiatives (Monte Carlo, Community Initiatives); hosting and promoting student events; Instagram."
+        },
+        {
+          "slug": "well-being-programs",
+          "title": "Well-Being Programs",
+          "nav_order": 4,
+          "gap_checklist": "The Gathering Rounds, On Being Human, Mug Up Podcast, Well-Being Enthusiast Program; active status and schedule/registration links; cross-link to Health and Well-Being."
+        },
+        {
+          "slug": "events",
+          "title": "Events",
+          "nav_order": 5,
+          "gap_checklist": "LWS wellness events, MUNMed Events Calendar, Orientation Week, White Coat Ceremony, Shingles Night, Medical Student Research Forum."
+        }
+      ]
+    },
+    {
+      "slug": "academics-and-well-being",
+      "title": "Academics and Well-Being",
+      "working_alt": "",
+      "priority_flag": "Low",
+      "nav_order": 2,
+      "topics": [
+        {
+          "slug": "academic-supports",
+          "title": "Academic Supports",
+          "nav_order": 1,
+          "gap_checklist": "Academic/clinical struggle supports; study skills; Strengths-based coaching (NL and PEI); schedule info; requesting a Letter of Accommodation (NL, PEI, Residents); For Faculty and Staff referral pathway."
+        },
+        {
+          "slug": "health-and-well-being",
+          "title": "Health and Well-Being",
+          "nav_order": 2,
+          "gap_checklist": "Uncollapsed Urgent/After-Hours Callout (NL and PEI); personal struggles; distress pathways; triggering events; counselling, physician and nursing services; leave/time away; explicit NL, PEI and Resident pathways; Diversity and Inclusion."
+        },
+        {
+          "slug": "mistreatment",
+          "title": "Mistreatment",
+          "nav_order": 3,
+          "priority_flag": "P-03",
+          "gap_checklist": "Accreditation-critical Level 3 home; uncollapsed primary reporting pathway; anonymous reporting; Professionalism and direct FoM Policy Repository links; For Faculty and Staff witness/disclosure steps."
+        }
+      ]
+    },
+    {
+      "slug": "career-development",
+      "title": "Career Development",
+      "working_alt": "",
+      "priority_flag": "Low",
+      "nav_order": 3,
+      "topics": [
+        {
+          "slug": "professional-development",
+          "title": "Professional Development",
+          "working_alt": "Career Advising",
+          "priority_flag": "P-02",
+          "nav_order": 1,
+          "gap_checklist": "Specialty exploration and self-assessment (CiM, Specialty Profiles, Residents Night); coaching; mentorship; Strive (triggering-event training); recruitment; active status audit (Med 8999, Future Ready, Military Medicine); For Faculty and Staff referrals."
+        },
+        {
+          "slug": "carms",
+          "title": "CaRMS",
+          "nav_order": 2,
+          "gap_checklist": "CaRMS 101; timeline; couples match; CV, personal and reference letters; electives; interview preparation; research options; US NRMP; retire dated CaRMS 2024."
+        },
+        {
+          "slug": "physician-shadowing",
+          "title": "Physician Shadowing",
+          "nav_order": 3,
+          "gap_checklist": "Program timeline, important documents, learner FAQs, physician FAQs, shadowing coordinators and contact (deduplicated from 4 legacy Phase menus)."
+        },
+        {
+          "slug": "unmatched-student-resources",
+          "title": "Unmatched Student Resources",
+          "nav_order": 4,
+          "gap_checklist": "Second Iteration prep, Program Transfers, CAF MOTP, Unmatched after closure; destigmatized next steps and cross-link to Personal Finances."
+        }
+      ]
+    },
+    {
+      "slug": "finances-and-funding",
+      "title": "Finances and Funding",
+      "working_alt": "",
+      "priority_flag": "Low",
+      "nav_order": 4,
+      "topics": [
+        {
+          "slug": "personal-finances",
+          "title": "Personal Finances",
+          "nav_order": 1,
+          "gap_checklist": "Cost of medical school; refund guidelines; NL and PEI student loans; personal lines of credit; budgeting; health and disability insurance; video series currency audit; UGME and Resident financial advising; transition to residency."
+        },
+        {
+          "slug": "scholarships-and-funding",
+          "title": "Scholarships and Funding",
+          "nav_order": 2,
+          "gap_checklist": "Travel Funding (Learner Travel Guidelines); NL and PEI Scholarships; NL and PEI Bursaries; Academic Awards; scholarshipsUGME@mun.ca contact."
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "working_alt": "",
+      "priority_flag": "Low",
+      "nav_order": 5,
+      "topics": [
+        {
+          "slug": "mission",
+          "title": "Mission",
+          "nav_order": 1,
+          "gap_checklist": "Mandate, scope, confidentiality boundaries, Strategy, Structure Charts (NL, PEI, Residents), and PEI Campus overview (P-04)."
+        },
+        {
+          "slug": "staff",
+          "title": "Staff",
+          "nav_order": 2,
+          "gap_checklist": "Finance-style structured staff directory blocks grouped cleanly under NL Staff and PEI Staff."
+        },
+        {
+          "slug": "contact",
+          "title": "Contact",
+          "nav_order": 3,
+          "gap_checklist": "Admissions-style contact block (Winter/Summer hours, Room M2M115 and PEI details, phone/email, LWS Bookings, confidentiality policy)."
+        },
+        {
+          "slug": "lws-resource-guide",
+          "title": "LWS Resource Guide",
+          "priority_flag": "P-10",
+          "nav_order": 4,
+          "gap_checklist": "Presentation/workshop catalogue and booking links; confirm standalone Level 3 vs. combined in Layer 1.5."
+        },
+        {
+          "slug": "list-of-acronyms",
+          "title": "List of Acronyms",
+          "priority_flag": "P-10",
+          "nav_order": 5,
+          "gap_checklist": "Medical school and LWS acronyms reference; verify currency and confirm standalone Level 3 vs. accordion in Layer 1.5."
+        }
+      ]
+    }
+  ],
+  "priority_decisions": [
+    {
+      "priority_id": "P-01",
+      "decision_topic": "Theme 1 Name: Community vs. Student Life vs. Learner Life",
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/",
+      "draft_path": "/community/",
+      "proposed_strawman": "Community (Working Alt: Student Life / Learner Life) — confirm PGME resident inclusivity."
+    },
+    {
+      "priority_id": "P-02",
+      "decision_topic": "Theme 3 Exploration Topic Name: Professional Development vs. Career Advising",
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/",
+      "draft_path": "/career-development/professional-development/",
+      "proposed_strawman": "Professional Development (Working Alt: Career Advising) covering specialty exploration, mentorship, coaching, and Strive."
+    },
+    {
+      "priority_id": "P-03",
+      "decision_topic": "Mistreatment, Professionalism and FoM Policies",
+      "old_live_url": "https://www.mun.ca/medicine/current-learners/professionalism-and-mistreatment/",
+      "draft_path": "/academics-and-well-being/mistreatment/",
+      "proposed_strawman": "Keep Mistreatment at Level 3 under Academics and Well-Being (accreditation-critical); inspect Policies & Procedures under About -> Mission in L1."
+    },
+    {
+      "priority_id": "P-04",
+      "decision_topic": "PEI Campus Overview vs. Embedded PEI Content",
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/about-us/pei-campus/",
+      "draft_path": "/about/mission/pei-campus/",
+      "proposed_strawman": "Relocate 1-to-1 under About -> Mission (Audience Scope: PEI); confirm whether PEI learners also want a dedicated L4 overview page."
+    },
+    {
+      "priority_id": "P-05",
+      "decision_topic": "Housing (Missing from Charlotte's MASTER)",
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/financial-guidance/housing/",
+      "draft_path": "/community/get-ready-for-med-school/housing/",
+      "proposed_strawman": "Move Housing from Financial Guidance to Community -> Get Ready for Med School (All / Multi-Campus) + cross-link from Personal Finances."
+    },
+    {
+      "priority_id": "P-06",
+      "decision_topic": "Mentorship (Missing from Charlotte's MASTER)",
+      "old_live_url": "https://www.mun.ca/medicine/faculty-and-staff-resources/mentorship/",
+      "draft_path": "/career-development/professional-development/mentorship/",
+      "proposed_strawman": "Canonical home under Career Development -> Professional Development (+ cross-link from Interest Groups if peer mentorship applies)."
+    },
+    {
+      "priority_id": "P-07",
+      "decision_topic": "For Faculty and Staff (Missing from Charlotte's MASTER)",
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/for-faculty--staff/",
+      "draft_path": "/academics-and-well-being/academic-supports/for-faculty-and-staff/",
+      "proposed_strawman": "Relocate 1-to-1 under Academics and Well-Being -> Academic Supports (Faculty and Staff) for L1 inspection; decide in L1.5 whether to distribute across Topics."
+    },
+    {
+      "priority_id": "P-08",
+      "decision_topic": "Diversity and Inclusion (Missing from Charlotte's MASTER)",
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/well-being/diversity-and-inclusion/",
+      "draft_path": "/academics-and-well-being/health-and-well-being/diversity-and-inclusion/",
+      "proposed_strawman": "Academics and Well-Being -> Health and Well-Being (or About -> Mission); confirm canonical home and cross-links."
+    },
+    {
+      "priority_id": "P-09",
+      "decision_topic": "Research Opportunities (Missing from Charlotte's MASTER)",
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/research--policies/research-opportunities/",
+      "draft_path": "/career-development/carms/research-opportunities/",
+      "proposed_strawman": "Career Development -> CaRMS (or Professional Development); confirm canonical home vs. accordion linking to FoM Research & Grad Studies."
+    },
+    {
+      "priority_id": "P-10",
+      "decision_topic": "Currency Audit Items (CaRMS 2024, Video Series, Med 8999, Future Ready, Military Medicine, Resource Guide, Acronyms, Links)",
+      "old_live_url": "https://www.mun.ca/medicine/administrative-departments/learner-well-being-and-success/career-advising/phase-4/carms-preparation/carms-2024/",
+      "draft_path": "/career-development/carms/carms-2024/",
+      "proposed_strawman": "Relocate 1-to-1 intact in Layer 1 for text inspection; confirm Keep vs. Fold vs. Retire in Layer 1.5."
+    }
+  ],
+  "exact_rel_path_rules": {
+    "": {
+      "target_path": "/",
+      "theme": "LWS Home",
+      "topic": "LWS Home",
+      "level": 1,
+      "audience_scope": "General",
+      "charlotte_ref": "Homepage",
+      "priority_flag": "Low",
+      "l1_5_note": "Short intro + Uncollapsed Urgent Callout + Priority Actions + Mobile Theme Directory"
+    },
+    "about-us/": {
+      "target_path": "/about/staff/",
+      "theme": "About",
+      "topic": "Staff",
+      "level": 3,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "About -> Staff",
+      "priority_flag": "Low",
+      "l1_5_note": "Live About Us page contains full LWS Staff directory; format as Finance-style NL & PEI staff blocks"
+    },
+    "about-us/structure/": {
+      "target_path": "/about/mission/structure/",
+      "theme": "About",
+      "topic": "Mission",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "About -> Structure Charts",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep Structure Charts (NL, PEI, Residents) cleanly under Mission or dedicated Level 4 subpage"
+    },
+    "about-us/strategy/": {
+      "target_path": "/about/mission/strategy/",
+      "theme": "About",
+      "topic": "Mission",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "About -> Mission",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Mission section / PDF link"
+    },
+    "about-us/pei-campus/": {
+      "target_path": "/about/mission/pei-campus/",
+      "theme": "About",
+      "topic": "Mission",
+      "level": 4,
+      "audience_scope": "PEI",
+      "charlotte_ref": "Distributed across PEI boxes",
+      "priority_flag": "P-04",
+      "l1_5_note": "Evaluate: Keep dedicated PEI Level 4 subpage vs. distribute across Topics"
+    },
+    "well-being/": {
+      "target_path": "/academics-and-well-being/health-and-well-being/",
+      "theme": "Academics and Well-Being",
+      "topic": "Health and Well-Being",
+      "level": 3,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Academics & Well-Being -> Health and Well-Being",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Core Topic Page (+ uncollapsed Urgent Callout)"
+    },
+    "well-being/book-a-consultation/": {
+      "target_path": "/about/contact/book-a-consultation/",
+      "theme": "About",
+      "topic": "Contact",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "About -> Contact / Bookings",
+      "priority_flag": "Low",
+      "l1_5_note": "Consolidate into single booking pathway (LWS Bookings + NL/PEI/Resident notes)"
+    },
+    "well-being/counselling-services/": {
+      "target_path": "/academics-and-well-being/health-and-well-being/counselling-services/",
+      "theme": "Academics and Well-Being",
+      "topic": "Health and Well-Being",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Health and Well-Being -> Counselling",
+      "priority_flag": "Low",
+      "l1_5_note": "Organize cleanly with NL / PEI / Resident static headings or accordions (no Level 5 nesting)"
+    },
+    "well-being/counselling-services/for-distressed-learners/": {
+      "target_path": "/academics-and-well-being/health-and-well-being/for-distressed-learners/",
+      "theme": "Academics and Well-Being",
+      "topic": "Health and Well-Being",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Urgent / Crisis Support",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep urgent/crisis pathways uncollapsed at top of Homepage and Health and Well-Being"
+    },
+    "well-being/physician-and-nursing-services/": {
+      "target_path": "/academics-and-well-being/health-and-well-being/physician-and-nursing-services/",
+      "theme": "Academics and Well-Being",
+      "topic": "Health and Well-Being",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Omitted in MASTER (Restored)",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Level 4 subpage or grouped accordion clarifying NL, PEI & Resident access"
+    },
+    "well-being/well-being-resources/": {
+      "target_path": "/academics-and-well-being/health-and-well-being/well-being-resources/",
+      "theme": "Academics and Well-Being",
+      "topic": "Health and Well-Being",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Health and Well-Being -> Resources",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep urgent/crisis links uncollapsed; group non-urgent resources by NL / PEI / Residents"
+    },
+    "well-being/well-being-initiatives/": {
+      "target_path": "/community/well-being-programs/",
+      "theme": "Community",
+      "topic": "Well-Being Programs",
+      "level": 3,
+      "audience_scope": "General",
+      "charlotte_ref": "Student Life -> Well-Being Programs (L3)",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Level 3 Topic Hub under Theme 1"
+    },
+    "well-being/well-being-initiatives/the-gathering-rounds/": {
+      "target_path": "/community/well-being-programs/the-gathering-rounds/",
+      "theme": "Community",
+      "topic": "Well-Being Programs",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Well-Being Programs",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into (+) Accordion on Well-Being Programs"
+    },
+    "well-being/well-being-initiatives/on-being-human/": {
+      "target_path": "/community/well-being-programs/on-being-human/",
+      "theme": "Community",
+      "topic": "Well-Being Programs",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Well-Being Programs",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into (+) Accordion on Well-Being Programs"
+    },
+    "well-being/well-being-initiatives/mug-up-podcast/": {
+      "target_path": "/community/well-being-programs/mug-up-podcast/",
+      "theme": "Community",
+      "topic": "Well-Being Programs",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Well-Being Programs",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into (+) Accordion on Well-Being Programs (+ cross-link Interest Groups)"
+    },
+    "well-being/well-being-initiatives/well-being-enthusiast-program/": {
+      "target_path": "/community/well-being-programs/well-being-enthusiast-program/",
+      "theme": "Community",
+      "topic": "Well-Being Programs",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Well-Being Programs",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into (+) Accordion on Well-Being Programs"
+    },
+    "well-being/academic-success/": {
+      "target_path": "/academics-and-well-being/academic-supports/",
+      "theme": "Academics and Well-Being",
+      "topic": "Academic Supports",
+      "level": 3,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Academics & Well-Being -> Academic Supports",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Core Topic Page (+ Strengths-based coaching for NL & PEI)"
+    },
+    "well-being/accommodations/": {
+      "target_path": "/academics-and-well-being/academic-supports/accommodations/",
+      "theme": "Academics and Well-Being",
+      "topic": "Academic Supports",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Academic Supports -> Accommodations",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Dedicated Level 4 Subpage with NL / PEI / Resident headings or accordions"
+    },
+    "well-being/diversity-and-inclusion/": {
+      "target_path": "/academics-and-well-being/health-and-well-being/diversity-and-inclusion/",
+      "theme": "Academics and Well-Being",
+      "topic": "Health and Well-Being",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Omitted in MASTER (Restored)",
+      "priority_flag": "P-08",
+      "l1_5_note": "Confirm primary home + cross-links in Layer 1.5"
+    },
+    "career-advising/": {
+      "target_path": "/career-development/",
+      "theme": "Career Development",
+      "topic": "Career Development",
+      "level": 2,
+      "audience_scope": "General",
+      "charlotte_ref": "Career Development (L2)",
+      "priority_flag": "P-02",
+      "l1_5_note": "Keep concise intro on hub + overview on Level 3 (confirm label P-02)"
+    },
+    "career-advising/introduction/": {
+      "target_path": "/career-development/professional-development/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 3,
+      "audience_scope": "General",
+      "charlotte_ref": "Career Development -> Career Advising",
+      "priority_flag": "P-02",
+      "l1_5_note": "Confirm Level 3 label: Professional Development vs. Career Advising"
+    },
+    "career-advising/phase-1/": {
+      "target_path": "/career-development/professional-development/phase-1/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Career Advising -> Phase 1",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold/combine into Phase 1 Exploration subpage or accordion"
+    },
+    "career-advising/phase-1/cim-assessments/": {
+      "target_path": "/career-development/professional-development/cim-assessments/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Career Advising -> Phase 1",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Combine into Phase 1 / Exploration subpage or accordion"
+    },
+    "career-advising/phase-1/choosing-the-right-career/": {
+      "target_path": "/career-development/professional-development/choosing-the-right-career/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Career Advising -> Phase 1",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Combine into Phase 1 / Exploration subpage or accordion"
+    },
+    "career-advising/phase-1/personality-in-practice/": {
+      "target_path": "/career-development/professional-development/personality-in-practice/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Career Advising -> Phase 1",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Combine into Phase 1 / Coaching accordion"
+    },
+    "career-advising/phase-2/": {
+      "target_path": "/career-development/professional-development/phase-2/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Career Advising -> Phase 2",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold/combine into Phase 2 Exploration subpage or accordion"
+    },
+    "career-advising/phase-2/canadian-specialty-profiles/": {
+      "target_path": "/career-development/professional-development/canadian-specialty-profiles/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Career Advising -> Phase 2",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Combine into Phase 2 / Exploration subpage or accordion"
+    },
+    "career-advising/phase-2/curriculum-vitae/": {
+      "target_path": "/career-development/carms/curriculum-vitae/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Application Documents",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Combine with CaRMS Application Documents (Level 4 subpage or accordion)"
+    },
+    "career-advising/phase-2/residents--specialty-night/": {
+      "target_path": "/career-development/professional-development/residents-and-specialty-night/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Career Advising -> Phase 2",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Accordion + cross-link Events"
+    },
+    "career-advising/phase-3/": {
+      "target_path": "/career-development/carms/phase-3/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Career Advising -> Phase 3",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into CaRMS Early Planning overview or retire wrapper"
+    },
+    "career-advising/phase-3/early-match-preparation/": {
+      "target_path": "/career-development/carms/early-match-preparation/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Early Planning",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into CaRMS Early Planning accordion"
+    },
+    "career-advising/phase-3/carms-documents/": {
+      "target_path": "/career-development/carms/carms-documents/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Documents",
+      "priority_flag": "Low",
+      "l1_5_note": "Evaluate: Keep as 1 combined Level 4 Subpage (CaRMS Application Documents)"
+    },
+    "career-advising/phase-3/carms-documents/personal-letter/": {
+      "target_path": "/career-development/carms/personal-letter/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Documents",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Combine into Level 4 CaRMS Application Documents subpage"
+    },
+    "career-advising/phase-3/carms-documents/reference-letter/": {
+      "target_path": "/career-development/carms/reference-letter/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Documents",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Combine into Level 4 CaRMS Application Documents subpage"
+    },
+    "career-advising/phase-3/carms-documents/resume/": {
+      "target_path": "/career-development/carms/resume/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Documents",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Combine into Level 4 CaRMS Application Documents subpage"
+    },
+    "career-advising/phase-3/talking-carms-with-grads/": {
+      "target_path": "/career-development/carms/talking-carms-with-grads/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Basics",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into CaRMS Basics accordion"
+    },
+    "career-advising/phase-4/": {
+      "target_path": "/career-development/carms/phase-4/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Career Advising -> Phase 4",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Consolidate wrapper into CaRMS Topic Hub"
+    },
+    "career-advising/phase-4/electives/": {
+      "target_path": "/career-development/carms/electives/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Electives",
+      "priority_flag": "Low",
+      "l1_5_note": "Evaluate: Keep as Level 4 Subpage vs. Accordion"
+    },
+    "career-advising/phase-4/electives/electives-portal-videos/": {
+      "target_path": "/career-development/carms/electives-portal-videos/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Electives",
+      "priority_flag": "Low",
+      "l1_5_note": "Audit video currency; merge into Electives subpage or accordion"
+    },
+    "career-advising/phase-4/carms-preparation/": {
+      "target_path": "/career-development/carms/carms-preparation/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Preparation",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into CaRMS hub / evergreen timeline"
+    },
+    "career-advising/phase-4/carms-preparation/carms-2024/": {
+      "target_path": "/career-development/carms/carms-2024/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Dated cycle page",
+      "priority_flag": "P-10",
+      "l1_5_note": "Candidate: Retire/Replace dated CaRMS 2024 with evergreen CaRMS content"
+    },
+    "career-advising/phase-4/interviews/": {
+      "target_path": "/career-development/carms/interviews/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Interviews",
+      "priority_flag": "Low",
+      "l1_5_note": "Evaluate: Keep as Level 4 Subpage (CaRMS Interviews) vs. Accordions"
+    },
+    "career-advising/phase-4/interviews/interview-tips/": {
+      "target_path": "/career-development/carms/interview-tips/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Interviews",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Combine into Level 4 CaRMS Interviews subpage"
+    },
+    "career-advising/phase-4/interviews/sample-questions/": {
+      "target_path": "/career-development/carms/sample-questions/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> Interviews",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Combine into Level 4 CaRMS Interviews subpage"
+    },
+    "career-advising/phase-4/the-us-national-residency-matching-program/": {
+      "target_path": "/career-development/carms/the-us-national-residency-matching-program/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "CaRMS -> US NRMP",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into CaRMS Matching Options accordion"
+    },
+    "career-advising/phase-4/virtual-opportunities-to-support-career-planning/": {
+      "target_path": "/career-development/professional-development/virtual-opportunities-to-support-career-planning/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Audit currency",
+      "priority_flag": "P-10",
+      "l1_5_note": "Candidate: Audit currency -> Fold into accordion or retire"
+    },
+    "career-advising/physician-shadowing/": {
+      "target_path": "/career-development/physician-shadowing/",
+      "theme": "Career Development",
+      "topic": "Physician Shadowing",
+      "level": 3,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Career Development -> Physician Shadowing (L3)",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep Level 3 Topic Hub (canonical copy; 3 duplicate Phase pointers deduplicated)"
+    },
+    "career-advising/physician-shadowing/program-timeline/": {
+      "target_path": "/career-development/physician-shadowing/program-timeline/",
+      "theme": "Career Development",
+      "topic": "Physician Shadowing",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Physician Shadowing",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Level 4 subpage or fold into Physician Shadowing grouped accordion"
+    },
+    "career-advising/physician-shadowing/important-documents/": {
+      "target_path": "/career-development/physician-shadowing/important-documents/",
+      "theme": "Career Development",
+      "topic": "Physician Shadowing",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Physician Shadowing",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Level 4 subpage or fold into Physician Shadowing grouped accordion"
+    },
+    "career-advising/physician-shadowing/learner-faqs/": {
+      "target_path": "/career-development/physician-shadowing/learner-faqs/",
+      "theme": "Career Development",
+      "topic": "Physician Shadowing",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Physician Shadowing",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Level 4 subpage or grouped accordion"
+    },
+    "career-advising/physician-shadowing/physician-faqs/": {
+      "target_path": "/career-development/physician-shadowing/physician-faqs/",
+      "theme": "Career Development",
+      "topic": "Physician Shadowing",
+      "level": 4,
+      "audience_scope": "Faculty and Staff",
+      "charlotte_ref": "Physician Shadowing",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Level 4 subpage or grouped accordion"
+    },
+    "career-advising/physician-shadowing/shadowing-coordinators/": {
+      "target_path": "/career-development/physician-shadowing/shadowing-coordinators/",
+      "theme": "Career Development",
+      "topic": "Physician Shadowing",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Physician Shadowing",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Physician Shadowing contacts accordion"
+    },
+    "career-advising/physician-shadowing/contact/": {
+      "target_path": "/career-development/physician-shadowing/contact/",
+      "theme": "Career Development",
+      "topic": "Physician Shadowing",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Physician Shadowing",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Physician Shadowing contacts or link About -> Contact"
+    },
+    "career-advising/unmatched-student-resources/": {
+      "target_path": "/career-development/unmatched-student-resources/",
+      "theme": "Career Development",
+      "topic": "Unmatched Student Resources",
+      "level": 3,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Career Development -> Unmatched (L3)",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep Level 3 Topic Hub with grouped accordions or concise L4 subpages + cross-link Personal Finances"
+    },
+    "career-advising/unmatched-student-resources/preparing-for-the-second-iteration-of-carms/": {
+      "target_path": "/career-development/unmatched-student-resources/preparing-for-the-second-iteration-of-carms/",
+      "theme": "Career Development",
+      "topic": "Unmatched Student Resources",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Unmatched Student Resources",
+      "priority_flag": "Low",
+      "l1_5_note": "Evaluate: Keep as Level 4 subpage vs. Accordion under Unmatched"
+    },
+    "career-advising/unmatched-student-resources/second-iteration/": {
+      "target_path": "/career-development/unmatched-student-resources/second-iteration/",
+      "theme": "Career Development",
+      "topic": "Unmatched Student Resources",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Unmatched Student Resources",
+      "priority_flag": "Low",
+      "l1_5_note": "Evaluate: Keep as Level 4 subpage vs. Accordion under Unmatched"
+    },
+    "career-advising/unmatched-student-resources/program-transfers/": {
+      "target_path": "/career-development/unmatched-student-resources/program-transfers/",
+      "theme": "Career Development",
+      "topic": "Unmatched Student Resources",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Unmatched Student Resources",
+      "priority_flag": "Low",
+      "l1_5_note": "Evaluate: Keep as Level 4 subpage vs. Accordion under Unmatched"
+    },
+    "career-advising/unmatched-student-resources/canadian-armed-forces-motp-residency-positions/": {
+      "target_path": "/career-development/unmatched-student-resources/canadian-armed-forces-motp-residency-positions/",
+      "theme": "Career Development",
+      "topic": "Unmatched Student Resources",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Unmatched Student Resources",
+      "priority_flag": "Low",
+      "l1_5_note": "Evaluate: Keep as Level 4 subpage vs. Accordion (+ cross-link Military Medicine)"
+    },
+    "career-advising/unmatched-student-resources/unmatched-after-closure-of-carms/": {
+      "target_path": "/career-development/unmatched-student-resources/unmatched-after-closure-of-carms/",
+      "theme": "Career Development",
+      "topic": "Unmatched Student Resources",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Unmatched Student Resources",
+      "priority_flag": "Low",
+      "l1_5_note": "Evaluate: Keep as Level 4 subpage vs. Accordion under Unmatched"
+    },
+    "career-advising/unmatched-student-resources/unmatched-after-closure-of-carms/med-8999/": {
+      "target_path": "/career-development/professional-development/med-8999/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Audit ownership (LWS vs UGME)",
+      "priority_flag": "P-10",
+      "l1_5_note": "Audit whether LWS or UGME/Brightspace owns Med 8999 (flattened from Level 5)"
+    },
+    "career-advising/future-ready/": {
+      "target_path": "/career-development/professional-development/future-ready/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Audit currency",
+      "priority_flag": "P-10",
+      "l1_5_note": "Audit currency -> Fold into Accordion or Retire"
+    },
+    "career-advising/military-medicine/": {
+      "target_path": "/career-development/professional-development/military-medicine/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Audit currency",
+      "priority_flag": "P-10",
+      "l1_5_note": "Audit currency -> Fold into Accordion (+ cross-link MOTP under Unmatched)"
+    },
+    "career-advising/recruitment-and-career-opportunities/": {
+      "target_path": "/career-development/professional-development/recruitment-and-career-opportunities/",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Career Advising -> Recruitment",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Accordion or Keep as Level 4 Subpage"
+    },
+    "financial-guidance/": {
+      "target_path": "/finances-and-funding/",
+      "theme": "Finances and Funding",
+      "topic": "Finances and Funding",
+      "level": 2,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Finances and Funding (L2)",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep concise hub intro (+ financial advising pointer)"
+    },
+    "financial-guidance/cost-of-medical-school/": {
+      "target_path": "/finances-and-funding/personal-finances/cost-of-medical-school/",
+      "theme": "Finances and Funding",
+      "topic": "Personal Finances",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Personal Finances -> Cost of Med School",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Level 4 Subpage (tables) — Redirect Alert: Admissions FAQs link directly here"
+    },
+    "financial-guidance/refund-guidelines/": {
+      "target_path": "/finances-and-funding/personal-finances/refund-guidelines/",
+      "theme": "Finances and Funding",
+      "topic": "Personal Finances",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Personal Finances -> Refunds",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Costs/Tuition accordion"
+    },
+    "financial-guidance/financial-resources-video-series/": {
+      "target_path": "/finances-and-funding/personal-finances/financial-resources-video-series/",
+      "theme": "Finances and Funding",
+      "topic": "Personal Finances",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Audit currency",
+      "priority_flag": "P-10",
+      "l1_5_note": "Audit currency -> Fold into Accordion or Retire"
+    },
+    "financial-guidance/student-loans/": {
+      "target_path": "/finances-and-funding/personal-finances/student-loans/",
+      "theme": "Finances and Funding",
+      "topic": "Personal Finances",
+      "level": 4,
+      "audience_scope": "NL & PEI",
+      "charlotte_ref": "Personal Finances -> Student Loans",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Level 4 Subpage with NL & PEI static headings/accordions (no Level 5 pages)"
+    },
+    "financial-guidance/personal-lines-of-credit/": {
+      "target_path": "/finances-and-funding/personal-finances/personal-lines-of-credit/",
+      "theme": "Finances and Funding",
+      "topic": "Personal Finances",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Personal Finances -> LOC",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Financing accordion (or Level 4 subpage)"
+    },
+    "financial-guidance/health-insurance/": {
+      "target_path": "/finances-and-funding/personal-finances/health-insurance/",
+      "theme": "Finances and Funding",
+      "topic": "Personal Finances",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Personal Finances -> Insurance",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Insurance accordion (+ add disability insurance)"
+    },
+    "financial-guidance/academic-awards/": {
+      "target_path": "/finances-and-funding/scholarships-and-funding/academic-awards/",
+      "theme": "Finances and Funding",
+      "topic": "Scholarships and Funding",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Scholarships & Funding -> Awards",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep cleanly grouped with Scholarships & Bursaries"
+    },
+    "financial-guidance/scholarships--bursaries/": {
+      "target_path": "/finances-and-funding/scholarships-and-funding/",
+      "theme": "Finances and Funding",
+      "topic": "Scholarships and Funding",
+      "level": 3,
+      "audience_scope": "NL & PEI",
+      "charlotte_ref": "Finances -> Scholarships and Funding (L3)",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep Level 3 Topic Hub with NL & PEI guidance"
+    },
+    "financial-guidance/scholarships--bursaries/scholarships/": {
+      "target_path": "/finances-and-funding/scholarships-and-funding/scholarships/",
+      "theme": "Finances and Funding",
+      "topic": "Scholarships and Funding",
+      "level": 4,
+      "audience_scope": "NL & PEI",
+      "charlotte_ref": "Scholarships & Funding -> Scholarships",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Level 4 subpage with NL/PEI headings or accordions (avoids Level 5 nesting)"
+    },
+    "financial-guidance/scholarships--bursaries/bursaries/": {
+      "target_path": "/finances-and-funding/scholarships-and-funding/bursaries/",
+      "theme": "Finances and Funding",
+      "topic": "Scholarships and Funding",
+      "level": 4,
+      "audience_scope": "NL & PEI",
+      "charlotte_ref": "Scholarships & Funding -> Bursaries",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Level 4 subpage with NL/PEI headings or accordions (avoids Level 5 nesting)"
+    },
+    "financial-guidance/learner-travel-guidelines/": {
+      "target_path": "/finances-and-funding/scholarships-and-funding/learner-travel-guidelines/",
+      "theme": "Finances and Funding",
+      "topic": "Scholarships and Funding",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Scholarships & Funding -> Travel Funding",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Level 4 Travel Funding subpage (+ cross-link from Professional Development)"
+    },
+    "financial-guidance/housing/": {
+      "target_path": "/community/get-ready-for-med-school/housing/",
+      "theme": "Community",
+      "topic": "Get Ready for Med School",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Omitted in MASTER (Restored)",
+      "priority_flag": "P-05",
+      "l1_5_note": "Keep as Level 4 Subpage vs. Accordion (+ cross-link from Personal Finances)"
+    },
+    "news--events/": {
+      "target_path": "/community/events/",
+      "theme": "Community",
+      "topic": "Events",
+      "level": 3,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Student Life -> Events (L3)",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Core Topic Page (+ add White Coat, Shingles Night, Medical Student Research Forum)"
+    },
+    "new-learners/": {
+      "target_path": "/community/get-ready-for-med-school/",
+      "theme": "Community",
+      "topic": "Get Ready for Med School",
+      "level": 3,
+      "audience_scope": "NL / PEI (Incoming)",
+      "charlotte_ref": "Student Life -> Get Ready for Med School",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Core Topic Hub (alt subtitle: New Learners Q&A)"
+    },
+    "new-learners/registration/": {
+      "target_path": "/community/get-ready-for-med-school/registration/",
+      "theme": "Community",
+      "topic": "Get Ready for Med School",
+      "level": 4,
+      "audience_scope": "NL / PEI (Incoming)",
+      "charlotte_ref": "Get Ready -> Registration",
+      "priority_flag": "Low",
+      "l1_5_note": "Evaluate: Keep as Level 4 Subpage vs. Accordion — Redirect Alert: Admissions links directly here"
+    },
+    "new-learners/orientation/": {
+      "target_path": "/community/orientation/",
+      "theme": "Community",
+      "topic": "Orientation",
+      "level": 3,
+      "audience_scope": "NL / PEI (Incoming)",
+      "charlotte_ref": "Student Life -> Orientation (L3)",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Core Topic Page (+ cross-link Events)"
+    },
+    "new-learners/immunization-information/": {
+      "target_path": "/community/get-ready-for-med-school/immunization-information/",
+      "theme": "Community",
+      "topic": "Get Ready for Med School",
+      "level": 4,
+      "audience_scope": "NL / PEI (Incoming)",
+      "charlotte_ref": "Get Ready -> Immunization",
+      "priority_flag": "Low",
+      "l1_5_note": "Evaluate: Keep as Level 4 Subpage (if detailed forms/deadlines) vs. Accordion"
+    },
+    "new-learners/bls-course/": {
+      "target_path": "/community/get-ready-for-med-school/bls-course/",
+      "theme": "Community",
+      "topic": "Get Ready for Med School",
+      "level": 4,
+      "audience_scope": "NL / PEI (Incoming)",
+      "charlotte_ref": "Get Ready -> BLS",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Pre-Entry Requirements accordion"
+    },
+    "new-learners/medical-instruments/": {
+      "target_path": "/community/get-ready-for-med-school/medical-instruments/",
+      "theme": "Community",
+      "topic": "Get Ready for Med School",
+      "level": 4,
+      "audience_scope": "NL / PEI (Incoming)",
+      "charlotte_ref": "Get Ready -> Supplies",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Supplies & Equipment accordion"
+    },
+    "new-learners/purchase-white-coats-and-surgical-greens/": {
+      "target_path": "/community/get-ready-for-med-school/purchase-white-coats-and-surgical-greens/",
+      "theme": "Community",
+      "topic": "Get Ready for Med School",
+      "level": 4,
+      "audience_scope": "NL / PEI (Incoming)",
+      "charlotte_ref": "Get Ready -> Scrubs/Supplies",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Supplies & Equipment accordion"
+    },
+    "new-learners/enrollment-fees/": {
+      "target_path": "/community/get-ready-for-med-school/enrollment-fees/",
+      "theme": "Community",
+      "topic": "Get Ready for Med School",
+      "level": 4,
+      "audience_scope": "NL / PEI (Incoming)",
+      "charlotte_ref": "Get Ready -> Onboarding",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Onboarding accordion + cross-link Personal Finances"
+    },
+    "new-learners/survival-guide/": {
+      "target_path": "/community/get-ready-for-med-school/survival-guide/",
+      "theme": "Community",
+      "topic": "Get Ready for Med School",
+      "level": 4,
+      "audience_scope": "NL / PEI (Incoming)",
+      "charlotte_ref": "Get Ready -> Survival Guide",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Link PDF / concise NL & PEI tips accordion (cross-link Interest Groups)"
+    },
+    "new-learners/incoming-learners-faq/": {
+      "target_path": "/community/get-ready-for-med-school/incoming-learners-faq/",
+      "theme": "Community",
+      "topic": "Get Ready for Med School",
+      "level": 4,
+      "audience_scope": "NL / PEI (Incoming)",
+      "charlotte_ref": "Get Ready -> New Learners Q&A",
+      "priority_flag": "Low",
+      "l1_5_note": "Evaluate: Keep as Level 4 FAQ or fold into grouped onboarding accordions"
+    },
+    "new-learners/policies-procedures-and-professionalism/": {
+      "target_path": "/academics-and-well-being/mistreatment/policies-procedures-and-professionalism/",
+      "theme": "Academics and Well-Being",
+      "topic": "Mistreatment",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Policies & Professionalism",
+      "priority_flag": "P-03",
+      "l1_5_note": "Consolidate & link directly to FoM Policy Repository"
+    },
+    "new-learners/learner-support/": {
+      "target_path": "/academics-and-well-being/health-and-well-being/learner-support/",
+      "theme": "Academics and Well-Being",
+      "topic": "Health and Well-Being",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Redundant overview",
+      "priority_flag": "P-10",
+      "l1_5_note": "Candidate: Retire redundant overview page in Layer 1.5"
+    },
+    "new-learners/contact-us/": {
+      "target_path": "/about/contact/new-learners-contact-us/",
+      "theme": "About",
+      "topic": "Contact",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Duplicate Contact",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Retire duplicate contact page (Say It Once)"
+    },
+    "interest-groups/": {
+      "target_path": "/community/interest-groups/",
+      "theme": "Community",
+      "topic": "Interest Groups",
+      "level": 3,
+      "audience_scope": "NL & PEI (UGME)",
+      "charlotte_ref": "Student Life -> Interest Groups (L3)",
+      "priority_flag": "Low",
+      "l1_5_note": "Keep as Core Topic Page (+ add UPEI groups, class reps, hosting/promoting events)"
+    },
+    "interest-groups/monte-carlo/": {
+      "target_path": "/community/interest-groups/monte-carlo/",
+      "theme": "Community",
+      "topic": "Interest Groups",
+      "level": 4,
+      "audience_scope": "NL",
+      "charlotte_ref": "Interest Groups -> Initiatives",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Student Initiatives accordion + cross-link Events"
+    },
+    "interest-groups/medsoc/": {
+      "target_path": "/community/interest-groups/medsoc/",
+      "theme": "Community",
+      "topic": "Interest Groups",
+      "level": 4,
+      "audience_scope": "NL & PEI (UGME)",
+      "charlotte_ref": "Interest Groups -> Organizations",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Student Organizations accordion"
+    },
+    "interest-groups/community-initiatives/": {
+      "target_path": "/community/interest-groups/community-initiatives/",
+      "theme": "Community",
+      "topic": "Interest Groups",
+      "level": 4,
+      "audience_scope": "NL & PEI (UGME)",
+      "charlotte_ref": "Interest Groups -> Initiatives",
+      "priority_flag": "Low",
+      "l1_5_note": "Candidate: Fold into Student Initiatives accordion"
+    },
+    "for-faculty--staff/": {
+      "target_path": "/academics-and-well-being/academic-supports/for-faculty-and-staff/",
+      "theme": "Academics and Well-Being",
+      "topic": "Academic Supports",
+      "level": 4,
+      "audience_scope": "Faculty and Staff",
+      "charlotte_ref": "Omitted in MASTER (Restored)",
+      "priority_flag": "P-07",
+      "l1_5_note": "Distribute into labelled For Faculty and Staff sections on Academic Supports, Mistreatment, and Professional Development (or retain concise referral page)"
+    },
+    "research--policies/": {
+      "target_path": "/about/mission/research-and-policies/",
+      "theme": "About",
+      "topic": "Mission",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Legacy bucket",
+      "priority_flag": "P-03",
+      "l1_5_note": "Candidate: Retire standalone bucket in Layer 1.5"
+    },
+    "research--policies/research-opportunities/": {
+      "target_path": "/career-development/carms/research-opportunities/",
+      "theme": "Career Development",
+      "topic": "CaRMS",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Omitted in MASTER (Restored)",
+      "priority_flag": "P-09",
+      "l1_5_note": "Candidate: Fold into Accordion + link to FoM Research & Grad Studies"
+    },
+    "research--policies/policies-and-procedures/": {
+      "target_path": "/about/mission/policies-and-procedures/",
+      "theme": "About",
+      "topic": "Mission",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Link directly to FoM Repository",
+      "priority_flag": "P-03",
+      "l1_5_note": "Candidate: Link directly to FoM Policy Repository / Policy Consultations"
+    },
+    "research--policies/professionalism-and-mistreatment/": {
+      "target_path": "/academics-and-well-being/mistreatment/",
+      "theme": "Academics and Well-Being",
+      "topic": "Mistreatment",
+      "level": 3,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Restored to L3 (Accreditation)",
+      "priority_flag": "P-03",
+      "l1_5_note": "Keep at Level 3 + Homepage Priority Action (accreditation-critical)"
+    },
+    "research--policies/links/": {
+      "target_path": "/about/mission/links/",
+      "theme": "About",
+      "topic": "Mission",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Legacy Links page",
+      "priority_flag": "P-10",
+      "l1_5_note": "Candidate: Retire Links dumping ground -> place useful links inline on relevant Topic pages"
+    }
+  },
+  "external_sidebar_rules": {
+    "https://www.mun.ca/medicine/faculty-and-staff-resources/mentorship/": {
+      "target_path": "/career-development/professional-development/mentorship/",
+      "title": "Mentorship",
+      "theme": "Career Development",
+      "topic": "Professional Development",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Omitted in MASTER (Restored)",
+      "priority_flag": "P-06",
+      "l1_5_note": "External FoM sidebar pointer — confirm canonical home under Career Development vs. Community"
+    },
+    "https://www.mun.ca/medicine/current-learners/professionalism-and-mistreatment/": {
+      "target_path": "/academics-and-well-being/mistreatment/",
+      "title": "Mistreatment",
+      "theme": "Academics and Well-Being",
+      "topic": "Mistreatment",
+      "level": 3,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Restored to L3 (Accreditation)",
+      "priority_flag": "P-03",
+      "l1_5_note": "External FoM sidebar pointer — keep Mistreatment prominently at Level 3 and on Homepage"
+    },
+    "https://www.mun.ca/medicine/about-us/policies-and-procedures/": {
+      "target_path": "/about/mission/policies-and-procedures/",
+      "title": "Policies and Procedures",
+      "theme": "About",
+      "topic": "Mission",
+      "level": 4,
+      "audience_scope": "General",
+      "charlotte_ref": "Link directly to FoM Repository",
+      "priority_flag": "P-03",
+      "l1_5_note": "External FoM Policy Repository pointer — link directly rather than duplicating policy text"
+    },
+    "https://www.mun.ca/medicine/events/": {
+      "target_path": "/community/events/munmed-events-calendar/",
+      "title": "MUNMed Events Calendar",
+      "theme": "Community",
+      "topic": "Events",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Student Life -> Events",
+      "priority_flag": "Low",
+      "l1_5_note": "External sidebar pointer — Candidate: Direct link from Events (retire thin wrapper)"
+    },
+    "https://www.mun.ca/student/events.php": {
+      "target_path": "/community/events/student-life-events/",
+      "title": "Student Life Events",
+      "theme": "Community",
+      "topic": "Events",
+      "level": 4,
+      "audience_scope": "NL / PEI (UGME)",
+      "charlotte_ref": "Student Life -> Events",
+      "priority_flag": "Low",
+      "l1_5_note": "External sidebar pointer — Candidate: Consolidate link into Events"
+    },
+    "https://gazette.mun.ca/events/": {
+      "target_path": "/community/events/campus-events/",
+      "title": "Campus Events",
+      "theme": "Community",
+      "topic": "Events",
+      "level": 4,
+      "audience_scope": "All / Multi-Campus",
+      "charlotte_ref": "Student Life -> Events",
+      "priority_flag": "Low",
+      "l1_5_note": "External sidebar pointer — Candidate: Consolidate link into Events or retire if redundant"
+    }
+  },
+  "prefix_fallbacks": [
+    {"prefix": "about-us/", "theme": "About", "topic": "Mission"},
+    {"prefix": "well-being/well-being-initiatives/", "theme": "Community", "topic": "Well-Being Programs"},
+    {"prefix": "well-being/academic", "theme": "Academics and Well-Being", "topic": "Academic Supports"},
+    {"prefix": "well-being/accommodations", "theme": "Academics and Well-Being", "topic": "Academic Supports"},
+    {"prefix": "well-being/", "theme": "Academics and Well-Being", "topic": "Health and Well-Being"},
+    {"prefix": "career-advising/physician-shadowing/", "theme": "Career Development", "topic": "Physician Shadowing"},
+    {"prefix": "career-advising/unmatched-student-resources/", "theme": "Career Development", "topic": "Unmatched Student Resources"},
+    {"prefix": "career-advising/phase-3/", "theme": "Career Development", "topic": "CaRMS"},
+    {"prefix": "career-advising/phase-4/", "theme": "Career Development", "topic": "CaRMS"},
+    {"prefix": "career-advising/", "theme": "Career Development", "topic": "Professional Development"},
+    {"prefix": "financial-guidance/scholarships", "theme": "Finances and Funding", "topic": "Scholarships and Funding"},
+    {"prefix": "financial-guidance/", "theme": "Finances and Funding", "topic": "Personal Finances"},
+    {"prefix": "news--events/", "theme": "Community", "topic": "Events"},
+    {"prefix": "new-learners/orientation", "theme": "Community", "topic": "Orientation"},
+    {"prefix": "new-learners/", "theme": "Community", "topic": "Get Ready for Med School"},
+    {"prefix": "interest-groups/", "theme": "Community", "topic": "Interest Groups"},
+    {"prefix": "for-faculty", "theme": "Academics and Well-Being", "topic": "Academic Supports"},
+    {"prefix": "research--policies/", "theme": "About", "topic": "Mission"}
+  ]
+}
