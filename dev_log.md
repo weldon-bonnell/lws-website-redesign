@@ -79,3 +79,14 @@
 - **Metadata Bar Cleanup (`scripts/build_site.py`):**
   - Removed the Priority Decision pill and Audience Scope blue pill from the page-top collapsible `details.l1-meta-bar` summary (leaving just `Review Metadata`, `Page ID`, and `Show details +`), while retaining full Priority and Audience Scope metadata in `data/site_map_tracker.csv`, the Google Sheet review workbook, and `/_audit/`.
   - Updated `tests/test_tracker_and_build.py` (**13/13** passing) and pushed `v0.1.3` to GitHub `main` for automated Pages deployment.
+
+## 2026-12-17 — Streamlined Layer 1 Review Workbook (v2) & Draft Workflow Rules
+
+- **Streamlined Per-Legacy-Section Review Sheet (`scripts/generate_review_sheet_v2.py` `v0.1.0`):**
+  - Built `data/LWS_Layer1_Review_v2.xlsx` organized into **10 tabs**: `Overview` + 9 original live website categories (`Career Advising`, `Well-Being`, `New Learners`, `Financial Guidance`, `Research & Policies`, `Interest Groups`, `News & Events`, `About Us`, `Homepage & Other`).
+  - Eliminated exposed raw URLs using short clickable `=HYPERLINK(url, title)` formulas for both Current (Live MUN) and Proposed (Draft Preview) pages, preserved sort-safe hierarchy columns (`Current Section`, `Current Folder / Sub-Section`, `Proposed Theme`, `Proposed Topic`), and removed Priority Decision (`P-01`–`P-10`) and MarComm Gap Check clutter.
+  - Uploaded to `wbonnell@mun.ca` Drive (`LWS Website Redesign` folder) as a new Google Sheet (`LWS Website Redesign — Layer 1 Page Mapping (v2 Draft)`, keeping v1 intact alongside it for comparison) and verified clickable links via `gsheets`.
+- **Workspace Conventions (`AGENTS.md`) & Local Drafts (`/docs/drafts/`):**
+  - Added working convention in `AGENTS.md` to keep email drafts and long documents out of chat (saved as local-only Markdown under `/docs/drafts/`).
+  - Saved revised email draft to Jill and Charlotte at `docs/drafts/email_jill_charlotte_lws_redesign_proposal.md`.
+- **Verification:** **14/14** unit and integration tests passing (`tests/test_review_sheet_v2.py` + existing suite).
