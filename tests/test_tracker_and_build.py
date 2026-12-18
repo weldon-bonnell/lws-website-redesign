@@ -134,10 +134,10 @@ class TestTrackerAndBuild(unittest.TestCase):
                 self.assertIsNotNone(meta, f"Missing robots meta on {html_file}")
                 self.assertEqual(meta.get("content"), "noindex, nofollow")
 
-                # Mandatory Layer 1 preview top banner
+                # Mandatory Step 1 preview top banner
                 banner = soup.select_one(".preview-banner")
                 self.assertIsNotNone(banner, f"Missing preview banner on {html_file}")
-                self.assertIn("LAYER 1 STRUCTURE PREVIEW", banner.get_text(" ", strip=True))
+                self.assertIn("STEP 1 PREVIEW — 1-to-1 Content Relocation Only", banner.get_text(" ", strip=True))
 
                 # Verify all relative internal links resolve to an existing file in dist_dir
                 for a in soup.find_all("a", href=True):

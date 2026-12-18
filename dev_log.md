@@ -109,3 +109,13 @@
 - **Descriptive Hyperlinks Convention (`AGENTS.md`, Process Plan Doc, Email Draft):**
   - Added rule in `AGENTS.md` to use descriptive hyperlinked titles instead of raw URLs across documents, emails, and spreadsheets; updated `docs/drafts/email_jill_charlotte_lws_redesign_proposal.md` and synced `docs/lws_website_redesign_team_process_collaboration_plan.md` into the live Google Doc (`15BKe6A_NszJpp5qeIcFnGRNzKeB2z1-Qy3FXI6yYjf4`), logging decisions `D-11` and `D-12` in `docs/decision_and_change_log.md`.
 - **Verification:** **14/14** unit and integration tests passing.
+
+## 2026-12-17 — Plain-English Pre-Launch / Post-Launch & Steps 1–5 Naming (`v0.1.5`)
+
+- **Website Preview Banner & Footer Update (`scripts/build_site.py`):**
+  - Updated team-facing preview banners and footer notices from `LAYER 1 STRUCTURE PREVIEW` / `LAYER 1.5` to plain-English **`STEP 1 PREVIEW — 1-to-1 Content Relocation Only`** (and `STEP 2 PREVIEW — Page Structure & Right-Sizing` for Step 2), removing `Priority Decisions (P-01–P-10)` and `Phase/Layer` jargon.
+- **Synced Roadmap Doc, Google Sheet & Email Draft:**
+  - Rewrote `docs/lws_website_redesign_team_process_collaboration_plan.md` around **Pre-Launch (Steps 1–4)** and **Post-Launch (Step 5)** with **mobile-first design**, omitted Roles and Check-In Questions sections, removed all GitHub references, and synced into the live Google Doc (`LWS Website Redesign — Proposed Process & Roadmap`).
+  - Renamed active Google Sheet cleanly to `LWS Website Redesign — Step 1 Page Mapping` and updated `Overview!A1` to `LWS Website Redesign — Step 1: 1-to-1 Page Mapping` (matching `scripts/generate_review_sheet_v2.py`).
+  - Moved the 3 immediate alignment questions into `docs/drafts/email_jill_charlotte_lws_redesign_proposal.md` and logged decisions `D-13` and `D-14` in `docs/decision_and_change_log.md`.
+- **Verification & Deployment:** **14/14** tests passing; tagged `v0.1.5` and pushed to `main` for automated Pages deployment.

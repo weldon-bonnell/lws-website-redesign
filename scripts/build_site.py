@@ -1560,17 +1560,17 @@ def _render_html_shell(
     safe_title = html_lib.escape(title)
 
     if stage == "layer1.5":
-        banner_strong = "LAYER 1.5 RIGHT-SIZING PREVIEW (v0.2) — Subpages, Single-Level (+) Accordions &amp; Gap Audit"
-        banner_sub = "(Non-live draft in MUN FoM frame)"
-        audit_label = "Layer 1.5 Audit, Redirect Map &amp; Gap Report"
-        title_suffix = "Faculty of Medicine | Memorial University (LWS Layer 1.5 Draft)"
-        footer_ver = "v0.2 · Phase 1, Layer 1.5"
+        banner_strong = "STEP 2 PREVIEW — Page Structure &amp; Right-Sizing"
+        banner_sub = "(Non-live draft preview)"
+        audit_label = "Step 2 Audit &amp; Redirect Summary"
+        title_suffix = "Faculty of Medicine | Memorial University (LWS Draft Preview)"
+        footer_ver = "Pre-Launch · Step 2 — Page Structure &amp; Right-Sizing"
     else:
-        banner_strong = "LAYER 1 STRUCTURE PREVIEW — 1-to-1 Content Relocation Only"
-        banner_sub = "(Non-live draft in MUN FoM frame)"
-        audit_label = "Review Summary &amp; Priority Decisions (P-01–P-10)"
-        title_suffix = "Faculty of Medicine | Memorial University (LWS Layer 1 Draft)"
-        footer_ver = "v0.1.4 · Phase 1, Layer 1"
+        banner_strong = "STEP 1 PREVIEW — 1-to-1 Content Relocation Only"
+        banner_sub = "(Non-live draft preview)"
+        audit_label = "Review &amp; Audit Summary"
+        title_suffix = "Faculty of Medicine | Memorial University (LWS Draft Preview)"
+        footer_ver = "Pre-Launch · Step 1 — 1-to-1 Content Relocation"
 
     return f"""<!DOCTYPE html>
 <html lang="en-CA">
@@ -1858,9 +1858,9 @@ def _render_audit_page(
         )
 
     heading_title = (
-        "Layer 1.5 Right-Sizing, Redirect &amp; Gap Audit (v0.2)"
+        "Step 2 Page Structure, Redirect &amp; Gap Summary"
         if stage == "layer1.5"
-        else "Layer 1 Review Summary &amp; Audit"
+        else "Step 1 Review &amp; Audit Summary"
     )
     page_heading_html = f'<h1 class="page-title">{heading_title}</h1>'
     main_html = (

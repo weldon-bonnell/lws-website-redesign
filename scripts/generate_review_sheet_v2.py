@@ -212,7 +212,7 @@ def export_streamlined_review_xlsx(
     ws_ov.views.sheetView[0].showGridLines = True
 
     ws_ov.merge_cells("A1:E1")
-    ws_ov["A1"] = "LWS Website Redesign — Layer 1 Page-by-Page Review"
+    ws_ov["A1"] = "LWS Website Redesign — Step 1: 1-to-1 Page Mapping"
     ws_ov["A1"].fill = CLARET_HDR
     ws_ov["A1"].font = TITLE_FONT
     ws_ov["A1"].alignment = Alignment(vertical="center", indent=1)

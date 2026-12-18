@@ -230,7 +230,7 @@ class TestLayer15RightSizing(unittest.TestCase):
                 meta = soup.find("meta", attrs={"name": "robots"})
                 self.assertEqual(meta.get("content"), "noindex, nofollow")
                 banner = soup.select_one(".preview-banner")
-                self.assertIn("LAYER 1.5 RIGHT-SIZING PREVIEW", banner.get_text(" ", strip=True))
+                self.assertIn("STEP 2 PREVIEW", banner.get_text(" ", strip=True))
                 # Zero nested <details>
                 for det in soup.find_all("details"):
                     self.assertIsNone(
